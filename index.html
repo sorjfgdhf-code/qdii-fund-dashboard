@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>指数投资估值仪表盘</title>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="QDII仪表盘">
+<style>
+@font-face{font-family:"Smiley Sans";src:local("Smiley Sans"),local("得意黑");font-display:swap}
+:root{--bg:#000;--card:#111;--card2:#1a1a1a;--text:#fff;--muted:#fff;--border:#262626;--pill:#222;--pill-on:#fff;--pill-on-text:#000;--green:#22c55e;--red:#f43f5e;--hover:rgba(255,255,255,.08)}
+[data-theme="light"]{--bg:#fff;--card:#f5f5f5;--card2:#eee;--text:#000;--muted:#000;--border:#e2e2e2;--pill:#e8e8e8;--pill-on:#000;--pill-on-text:#fff;--hover:rgba(0,0,0,.06)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"Microsoft YaHei","PingFang SC",sans-serif;transition:background .4s,color .4s;padding:16px;max-width:1400px;margin:0 auto}
+h1,h2,.title{font-family:"Smiley Sans","Microsoft YaHei",sans-serif;font-weight:400}
+.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:12px;flex-wrap:wrap}
+h1{font-size:28px}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer;font-size:18px;transition:transform .25s,background .25s;display:inline-flex;align-items:center;justify-content:center}
+.icon-btn:hover{transform:scale(1.08);background:var(--hover)}
+.theme-logo{width:22px;height:22px;border-radius:50%;background:linear-gradient(90deg,#fff 50%,#000 50%);border:1px solid #888;transition:transform .5s}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:18px;height:520px;display:flex;flex-direction:column;overflow:hidden}
+.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px}
+.card-head h2{font-size:22px}
+.scroll{overflow-y:auto;flex:1;scrollbar-gutter:stable;padding-right:4px;
+ -webkit-mask-image:linear-gradient(transparent,#000 24px,#000 calc(100% - 24px),transparent);
+ mask-image:linear-gradient(transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.scroll::-webkit-scrollbar{width:8px}
+.scroll::-webkit-scrollbar-thumb{background:#555;border-radius:8px}
+.scroll:hover::-webkit-scrollbar-thumb{background:#888}
+.pill{border:none;background:var(--pill);color:var(--text);padding:7px 16px;border-radius:999px;cursor:pointer;font-size:14px;transition:transform .2s,background .2s,opacity .2s}
+.pill:hover{transform:scale(1.05);opacity:.85}
+.pill.on{background:var(--pill-on);color:var(--pill-on-text)}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 8px;border-bottom:1px solid var(--border);border-radius:12px;transition:background .2s}
+.row:hover{background:var(--hover)}
+.fund-name{font-weight:500}
+.code{font-size:12px;opacity:.75}
+.up{color:var(--green)} .down{color:var(--red)}
+input[type=search]{background:var(--pill);border:none;color:var(--text);border-radius:999px;padding:8px 16px;outline:none;transition:box-shadow .2s}
+input[type=search]:hover,input[type=search]:focus{box-shadow:0 0 0 2px var(--border)}
+select{background:var(--pill);color:var(--text);border:none;border-radius:999px;padding:8px 32px 8px 16px;cursor:pointer}
+select:hover{opacity:.85}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
+.src-pill{font-size:12px;padding:2px 10px;border-radius:999px;color:#000}
+.src-金十{background:#a8d8f0}.src-老虎{background:#f5c542}.src-基金公告{background:#ccc}
+.modal-mask{position:fixed;inset:0;background:rgba(0,0,0,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:none;align-items:center;justify-content:center;z-index:50}
+.modal-mask.open{display:flex}
+.modal{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px;max-width:min(92vw,440px);max-height:84vh;overflow:auto;animation:pop .3s cubic-bezier(.2,1.4,.4,1);position:relative}
+@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+.modal .x{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;border:none;background:var(--pill);color:var(--text);cursor:pointer;transition:transform .2s}
+.modal .x:hover{transform:scale(1.15) rotate(90deg)}
+#backTop{position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:#000;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:40}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px) scale(1.08)}
+.val-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.val-card{background:var(--card2);border-radius:16px;padding:16px;transition:transform .25s}
+.val-card:hover{transform:scale(1.03)}
+.bar{height:8px;background:var(--pill);border-radius:99px;position:relative;margin:14px 6px}
+.bar i{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--text);transform:translate(-50%,-50%)}
+.info-btn{width:24px;height:24px;border-radius:50%;border:1px solid var(--border);background:none;color:var(--text);cursor:pointer;transition:transform .2s;flex:none}
+.info-btn:hover{transform:scale(1.2)}
+.totals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px}
+.total{background:var(--card2);border-radius:14px;padding:10px;text-align:center}
+canvas#trend{width:100%;flex:1;touch-action:none;cursor:grab}
+.rule{font-family:"Smiley Sans","Microsoft YaHei",sans-serif;font-size:18px;line-height:1.75;padding:14px 4px;border-bottom:1px solid var(--border)}
+.gauge-wrap{text-align:center}
+.legend span{margin-right:14px}
+table{width:100%;border-collapse:collapse}
+td,th{padding:6px 4px;text-align:right}
+td:first-child,th:first-child{text-align:left}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>指数投资估值仪表盘</h1><div id="updated" class="num"></div></div>
+  <div style="display:flex;gap:10px">
+    <button class="icon-btn" id="themeBtn" title="黑白切换"><span class="theme-logo" id="themeLogo"></span></button>
+    <button class="icon-btn" id="reloadBtn" title="重新读取 data.json">↻</button>
+  </div>
+</header>
+<div class="grid" id="grid"></div>
+<button id="backTop" title="返回顶部">↑</button>
+<div class="modal-mask" id="mask"><div class="modal"><button class="x" id="modalX">✕</button><div id="modalBody"></div></div></div>
+<script>
+let D=null;
+const $=s=>document.querySelector(s);
+const fmtDate=s=>{if(!s)return"";const m=String(s).match(/(\d{4})-(\d{2})-(\d{2})/);return m?`${+m[2]}.${m[3]}`:s};
+const cls=v=>v==null?"":v>=0?"up":"down";
+const sign=v=>v==null?"—":(v>=0?"+":"")+v.toFixed(2)+"%";
+function openModal(html){$("#modalBody").innerHTML=html;$("#mask").classList.add("open");document.body.style.overflow="hidden"}
+function closeModal(){$("#mask").classList.remove("open");document.body.style.overflow=""}
+$("#modalX").onclick=closeModal;$("#mask").onclick=e=>{if(e.target.id==="mask")closeModal()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
+$("#themeBtn").onclick=()=>{const h=document.documentElement;const next=h.dataset.theme==="dark"?"light":"dark";h.dataset.theme=next;localStorage.theme=next;$("#themeLogo").style.transform=next==="light"?"rotate(180deg)":"";drawTrend()};
+if(localStorage.theme){document.documentElement.dataset.theme=localStorage.theme}
+$("#reloadBtn").onclick=()=>load(true);
+addEventListener("scroll",()=>$("#backTop").classList.toggle("show",scrollY>400),{passive:true});
+$("#backTop").onclick=()=>scrollTo({top:0,behavior:"smooth"});
+
+function card(title,body,id){return `<section class="card" id="${id||""}"><div class="card-head"><h2>${title}</h2></div>${body}</section>`}
+
+function gauge(v){
+  const zones=[[0,25,"EXTREME FEAR","#dc2626"],[25,45,"FEAR","#f97316"],[45,56,"NEUTRAL","#eab308"],[56,75,"GREED","#22c55e"],[75,100,"EXTREME GREED","#0d9488"]];
+  const cx=160,cy=150,r=120;let paths="";
+  for(const[a,b,label,color]of zones){
+    const a1=Math.PI-(a/100)*Math.PI,a2=Math.PI-(b/100)*Math.PI;
+    const active=v>=a&&v<b||(b===100&&v===100);
+    const rr=active?r+10:r;
+    paths+=`<path d="M ${cx+rr*Math.cos(a1)} ${cy-rr*Math.sin(a1)} A ${rr} ${rr} 0 0 1 ${cx+rr*Math.cos(a2)} ${cy-rr*Math.sin(a2)} L ${cx+70*Math.cos(a2)} ${cy-70*Math.sin(a2)} A 70 70 0 0 0 ${cx+70*Math.cos(a1)} ${cy-70*Math.sin(a1)} Z" fill="${active?color:"#3a3a3a"}" stroke="${active?color:"none"}" stroke-width="2"/>`;
+    const mid=(a1+a2)/2,tx=cx+95*Math.cos(mid),ty=cy-95*Math.sin(mid);
+    paths+=`<text x="${tx}" y="${ty}" fill="#fff" font-size="10" text-anchor="middle" transform="rotate(${90-mid*180/Math.PI} ${tx} ${ty})">${label}</text>`;
+  }
+  const na=Math.PI-(v/100)*Math.PI;
+  const fs=v<10?44:v>=100?29:38;
+  return `<svg viewBox="0 0 320 190" width="100%">${paths}
+    <line x1="${cx+55*Math.cos(na)}" y1="${cy-55*Math.sin(na)}" x2="${cx+105*Math.cos(na)}" y2="${cy-105*Math.sin(na)}" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+    <text x="${cx}" y="${cy+8}" text-anchor="middle" font-size="${fs}" fill="currentColor" class="num">${v}</text></svg>`;
+}
+
+function render(){
+  $("#updated").textContent=D.updated_at?D.updated_at.slice(5).replace("-",".")+" 更新":"";
+  const fg=D.fear_greed, val=D.valuation;
+  let html="";
+  html+=card("CNN 恐慌贪婪指数", fg?`<div class="gauge-wrap">${gauge(fg.value)}
+    <div>${fmtDate(fg.date)} · 来源 ${fg.source}</div>
+    ${fg.previous_close!=null?`<div class="row"><span>Previous close</span><b class="num">${fg.previous_close}</b></div>
+    <div class="row"><span>1 week ago</span><b class="num">${fg.week_ago??"—"}</b></div>
+    <div class="row"><span>1 month ago</span><b class="num">${fg.month_ago??"—"}</b></div>
+    <div class="row"><span>1 year ago</span><b class="num">${fg.year_ago??"—"}</b></div>`:""}
+    </div>`:"<p>暂无数据</p>");
+  html+=card("指数估值", val?`<div class="val-cards">${Object.entries(val.items).map(([n,i])=>`
+    <div class="val-card"><div class="fund-name">${n}${n==="半导体"?' <small>SOXX 口径</small>':n==="信息科技"?' <small>板块口径</small>':""}</div>
+    <div class="num" style="font-size:34px">${i.pe.toFixed(2)}<small>×</small></div>
+    <div class="bar"><i style="left:${Math.min(98,Math.max(2,i.percentile))}%"></i></div>
+    <div>5年分位 <span class="num">${i.percentile}%</span></div>
+    <div>中位 <span class="num">${i.median.toFixed(2)}×</span></div></div>`).join("")}</div>
+    <p style="margin-top:12px">${fmtDate(val.date)} · 来源 Dollar Liquidity
+    <button class="info-btn" onclick="openModal('<h3>什么是远期市盈率</h3><p>股价除以未来12个月预期盈利。越低越便宜，分位越低越处在近五年低位。</p>')">i</button></p>`:"<p>暂无数据</p>");
+  html+=card("新闻",`<div class="controls" id="newsTabs">${["全部","金十","老虎","基金公告"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-src="${t}">${t}</button>`).join("")}</div>
+    <div class="scroll" id="newsList"></div>`);
+  html+=card("QDII 场内溢价排行",`<div class="controls" id="premCats">${["纳指","标普","美国50","道指","纳科"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-cat="${t}">${t}</button>`).join("")}
+    <input type="search" id="premSearch" placeholder="搜索">
+    <select id="premSort"><option value="asc">筛选：低→高</option><option value="desc">筛选：高→低</option></select></div>
+    <div class="scroll" id="premList"></div>`);
+  html+=card("场外 QDII 申购额度",`<div class="totals">
+    <div class="total"><span class="num" style="font-size:22px">${D.limits_totals.agency} 元/日</span> 支付宝</div>
+    <div class="total"><span class="num" style="font-size:22px">${D.limits_totals.direct} 元/日</span> 基金公司直销</div></div>
+    <div class="controls" id="limitCats">${["全部","纳指","标普","纳科"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-cat="${t}">${t}</button>`).join("")}
+    <button class="pill" data-chan="agency">支付宝</button><button class="pill" data-chan="direct">直销</button>
+    <input type="search" id="limitSearch" placeholder="搜索">
+    <button class="info-btn" onclick="openModal('<h3>注意事项</h3><p>只包含普通人可用人民币申购的纯指数份额，不包含投顾专用T类、美元份额、等权等风味基金。支付宝为代销口径。</p>')">i</button></div>
+    <div class="scroll" id="limitList"></div><div>日报 ${fmtDate(D.limits?.date)}</div>`);
+  html+=card("近一年走势",`<canvas id="trend"></canvas>
+    <div class="legend"><span style="color:#fff">● QQQ</span><span style="color:#9ca3af">● SPY</span><span style="color:#f59e0b">● DIA</span><span style="color:#38bdf8">● VGT</span></div>
+    <div id="trendStats"></div><div>起点=100 · 双指缩放 · 拖动查看</div>`);
+  html+=card("关注标的",`<div class="controls" id="watchTabs">${["ETF","个股"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-g="${t}">${t}</button>`).join("")}
+    <span>绿涨红跌</span></div><div class="scroll" id="watchList"></div>`);
+  html+=card("我的定投规则 🐳",`<div class="scroll">
+    <div class="rule">只买指数基金，长期定投，不碰个股。</div>
+    <div class="rule">持仓：纳指100博时（场内）、美国50易方达（场内）、支付宝场外纳指100。</div>
+    <div class="rule">新钱只买场外限额基金；已有场内仓位不卖——溢价是结构性的，卖了难低溢价买回，持有的是稀缺通道。</div>
+    <div class="rule">估值分位、溢价、恐慌指数只作定投节奏参考，不做短线买卖信号。</div>
+    <p style="margin-top:16px">数据来源：Dollar Liquidity（估值）、CNN（恐慌贪婪）、腾讯/天天基金（溢价）、QDII额度日报（场外额度）、金十数据（新闻）。仅供参考，不构成投资建议。</p>
+    ${D.errors?.length?`<p style="margin-top:10px">本次缺失：${D.errors.join("；")}</p>`:""}
+    </div>`);
+  $("#grid").innerHTML=html;
+  bindNews();bindPremium();bindLimits();bindWatch();initTrend();
+}
+
+function bindTabs(id,fn){document.querySelectorAll(`#${id} .pill`).forEach(b=>b.onclick=()=>{document.querySelectorAll(`#${id} .pill`).forEach(x=>x.classList.remove("on"));b.classList.add("on");fn(b)})}
+function bindNews(){
+  const draw=src=>{$("#newsList").innerHTML=(D.news||[]).filter(n=>src==="全部"||n.source===src)
+    .map(n=>`<div class="row" style="align-items:flex-start"><div><span class="src-pill src-${n.source}">${n.source}</span>
+    <span class="num">${fmtDate(n.time)} ${n.time?.slice(11,16)||""}</span><div>${n.title}</div></div></div>`).join("")||"<p>暂无</p>"};
+  draw("全部");bindTabs("newsTabs",b=>draw(b.dataset.src));
+}
+function bindPremium(){
+  let cat="纳指";
+  const draw=()=>{const q=$("#premSearch").value,asc=$("#premSort").value==="asc";
+    const items=(D.premium||[]).filter(i=>i.category===cat&&i.name.includes(q))
+      .sort((a,b)=>asc?(a.premium??99)-(b.premium??99):(b.premium??-99)-(a.premium??-99));
+    $("#premList").innerHTML=items.map(i=>`<div class="row"><div><div class="fund-name">${i.name} ${i.hold?"· 持有":""}</div>
+      <div class="code num">${i.code} • ${i.nav??"—"} • <span class="${cls(i.change_pct)}">${sign(i.change_pct)}</span></div></div>
+      <b class="num ${i.premium>10?"down":""}">${i.premium==null?"—":"+"+i.premium.toFixed(2)+"%"}</b></div>`).join("")||"<p>暂无</p>"};
+  draw();bindTabs("premCats",b=>{cat=b.dataset.cat;draw()});
+  $("#premSearch").oninput=draw;$("#premSort").onchange=draw;
+}
+function bindLimits(){
+  let cat="全部",chan=null;
+  const draw=()=>{const q=$("#limitSearch").value;
+    let items=(D.limits?.items||[]).filter(i=>(cat==="全部"||i.category===cat)&&i.name.includes(q));
+    if(chan)items=items.filter(i=>(i[chan]||0)>0);
+    items.sort((a,b)=>Math.max(b.agency||0,b.direct||0)-Math.max(a.agency||0,a.direct||0));
+    const amt=v=>v==null?"—":v===0?"暂停":v+"元";
+    $("#limitList").innerHTML=items.map((i,idx)=>`<div class="row"><div><div class="fund-name">${i.name}</div>
+      <div class="code num">${i.code}</div></div>
+      ${chan?`<b class="num">${amt(i[chan])}</b>`:`<span class="num">${amt(i.agency)}</span><span class="num">${amt(i.direct)}</span>`}
+      <button class="info-btn" data-i="${idx}">i</button></div>`).join("")||"<p>暂无</p>";
+    document.querySelectorAll("#limitList .info-btn").forEach(b=>b.onclick=()=>{const i=items[+b.dataset.i];
+      openModal(`<h3>${i.name}</h3><p>代销（第三方平台）：${amt(i.agency)}</p><p>直销（官网/APP）：${amt(i.direct)}</p><p>${i.note||""}</p><p>日报 ${fmtDate(D.limits.date)}</p>`)})};
+  draw();
+  document.querySelectorAll("#limitCats .pill").forEach(b=>b.onclick=()=>{
+    if(b.dataset.cat){cat=b.dataset.cat;document.querySelectorAll("#limitCats [data-cat]").forEach(x=>x.classList.toggle("on",x===b))}
+    else{chan=chan===b.dataset.chan?null:b.dataset.chan;b.classList.toggle("on",!!chan);
+      document.querySelectorAll("#limitCats [data-chan]").forEach(x=>{if(x!==b)x.classList.remove("on")})}
+    draw()});
+  $("#limitSearch").oninput=draw;
+}
+function bindWatch(){
+  const draw=g=>{$("#watchList").innerHTML=(D.watchlist||[]).filter(i=>i.group===g).map(i=>
+    `<div class="row"><div><div class="fund-name">${i.name}</div><div class="code num">${i.code}</div></div>
+    <span class="num">${i.price??"暂无数据"}</span><span class="num ${cls(i.change_pct)}">${sign(i.change_pct)}</span></div>`).join("")};
+  draw("ETF");bindTabs("watchTabs",b=>draw(b.dataset.g));
+}
+
+/* 走势图：Canvas 自绘，滚轮/双指缩放、拖动平移、悬停十字线 */
+let view={start:0,end:1},hoverIdx=null;
+const COLORS={QQQ:"#ffffff",SPY:"#9ca3af",DIA:"#f59e0b",VGT:"#38bdf8"};
+function trendData(){return D?.trend||{}}
+function drawTrend(){
+  const c=$("#trend");if(!c)return;
+  const dpr=devicePixelRatio||1,W=c.clientWidth,H=c.clientHeight||260;
+  c.width=W*dpr;c.height=H*dpr;const x=c.getContext("2d");x.scale(dpr,dpr);
+  const series=trendData(),codes=Object.keys(series);if(!codes.length)return;
+  const n=Math.max(...codes.map(k=>series[k].length));
+  const i0=Math.floor(view.start*(n-1)),i1=Math.ceil(view.end*(n-1));
+  let lo=1e9,hi=-1e9;
+  codes.forEach(k=>series[k].slice(i0,i1+1).forEach(p=>{lo=Math.min(lo,p.value);hi=Math.max(hi,p.value)}));
+  const pad=(hi-lo)*.08||1;lo-=pad;hi+=pad;
+  const X=i=>40+(i-i0)/Math.max(1,i1-i0)*(W-60),Y=v=>H-30-(v-lo)/(hi-lo)*(H-50);
+  x.strokeStyle="rgba(128,128,128,.3)";x.fillStyle=getComputedStyle(document.body).color;x.font="11px JetBrains Mono";
+  [lo,(lo+hi)/2,hi].forEach(v=>{x.beginPath();x.moveTo(40,Y(v));x.lineTo(W-20,Y(v));x.stroke();x.fillText(v.toFixed(0),8,Y(v)+4)});
+  codes.forEach(k=>{x.strokeStyle=COLORS[k];x.lineWidth=2;x.beginPath();
+    series[k].forEach((p,i)=>{if(i<i0||i>i1)return;i===i0?x.moveTo(X(i),Y(p.value)):x.lineTo(X(i),Y(p.value))});x.stroke()});
+  const first=series[codes[0]][i0],last=series[codes[0]][i1];
+  x.fillText(fmtDate(first?.date),40,H-8);x.fillText(fmtDate(last?.date),W-60,H-8);
+  if(hoverIdx!=null&&hoverIdx>=i0&&hoverIdx<=i1){
+    x.strokeStyle="rgba(128,128,128,.6)";x.beginPath();x.moveTo(X(hoverIdx),10);x.lineTo(X(hoverIdx),H-30);x.stroke();
+    const lines=codes.map(k=>`${k} ${series[k][hoverIdx]?.value??"—"}`);
+    x.fillStyle=document.documentElement.dataset.theme==="dark"?"#222":"#fff";
+    x.fillRect(Math.min(X(hoverIdx)+8,W-120),14,112,20+lines.length*16);
+    x.fillStyle=getComputedStyle(document.body).color;
+    x.fillText(fmtDate(series[codes[0]][hoverIdx]?.date),Math.min(X(hoverIdx)+14,W-114),30);
+    lines.forEach((l,j)=>x.fillText(l,Math.min(X(hoverIdx)+14,W-114),48+j*16));
+  }
+  const stats=codes.map(k=>{const s=series[k];const ytdBase=s.find(p=>p.date>="2026-01-01")||s[0];
+    return `<td style="color:${COLORS[k]}">${k}<br><span class="num up">+${(s[s.length-1].value-100).toFixed(1)}%</span><br><span class="num up">+${((s[s.length-1].close/ytdBase.close-1)*100).toFixed(1)}%</span></td>`}).join("");
+  $("#trendStats").innerHTML=`<table><tr><td>近一年<br>年初至今</td>${stats}</tr></table>`;
+}
+function initTrend(){
+  const c=$("#trend");let drag=null,pinch=null;
+  const clamp=()=>{const span=Math.min(1,Math.max(.08,view.end-view.start));
+    view.start=Math.max(0,Math.min(1-span,view.start));view.end=view.start+span};
+  c.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY>0?1.15:.87;
+    const mid=(view.start+view.end)/2,span=(view.end-view.start)*f;
+    view.start=mid-span/2;view.end=mid+span/2;clamp();requestAnimationFrame(drawTrend)},{passive:false});
+  c.addEventListener("pointerdown",e=>{drag={x:e.clientX,start:view.start,end:view.end};c.setPointerCapture(e.pointerId)});
+  c.addEventListener("pointermove",e=>{
+    const series=trendData(),codes=Object.keys(series);if(!codes.length)return;
+    const n=series[codes[0]].length,rect=c.getBoundingClientRect();
+    if(drag){const dx=(e.clientX-drag.x)/rect.width*(drag.end-drag.start);
+      view.start=drag.start-dx;view.end=drag.end-dx;clamp()}
+    hoverIdx=Math.round(view.start*(n-1)+(e.clientX-rect.left-40)/(rect.width-60)*(view.end-view.start)*(n-1));
+    requestAnimationFrame(drawTrend)});
+  c.addEventListener("pointerup",()=>drag=null);
+  c.addEventListener("touchmove",e=>{if(e.touches.length===2){e.preventDefault();
+    const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
+    if(pinch){const mid=(view.start+view.end)/2,span=(view.end-view.start)*pinch/d;
+      view.start=mid-span/2;view.end=mid+span/2;clamp();requestAnimationFrame(drawTrend)}
+    pinch=d}},{passive:false});
+  c.addEventListener("touchend",()=>pinch=null);
+  drawTrend();
+}
+addEventListener("resize",()=>requestAnimationFrame(drawTrend));
+async function load(bust){
+  try{
+    const r=await fetch("data.json"+(bust?"?t="+Date.now():""));
+    D=await r.json();render();
+  }catch(e){
+    $("#grid").innerHTML=`<section class="card"><h2>数据加载失败</h2><p>请先运行 python3 fetch_data.py 生成 data.json，并通过 http 服务器打开（file:// 会被浏览器拦截）。</p></section>`;
+  }
+}
+load();
+</script>
+</body>
+</html>

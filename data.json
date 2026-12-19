@@ -1,0 +1,2496 @@
+{
+ "updated_at": "2026-12-19 19:53",
+ "errors": [
+  "CNN恐慌贪婪: HTTPError HTTP Error 418: Unknown Error",
+  "老虎新闻: 无公开接口，未抓取（如实标注）"
+ ],
+ "limits_totals": {
+  "agency": 127,
+  "direct": 695
+ },
+ "valuation": {
+  "date": "2026-12-18",
+  "items": {
+   "纳指100": {
+    "pe": 18.22,
+    "median": 24.26,
+    "percentile": 2
+   },
+   "标普500": {
+    "pe": 17.15,
+    "median": 19.92,
+    "percentile": 10
+   },
+   "半导体": {
+    "pe": 13.61,
+    "median": 22.7,
+    "percentile": 5
+   },
+   "信息科技": {
+    "pe": 16.18,
+    "median": 25.38,
+    "percentile": 2
+   }
+  },
+  "source": "Dollar Liquidity"
+ },
+ "fear_greed": {
+  "value": 40,
+  "rating": "",
+  "date": "Dec 19, 2026",
+  "previous_close": null,
+  "week_ago": null,
+  "month_ago": null,
+  "year_ago": null,
+  "source": "CNN经WorldMonitor转载"
+ },
+ "watchlist": [
+  {
+   "group": "ETF",
+   "name": "纳指100ETF",
+   "code": "QQQ",
+   "price": 677.9,
+   "change_pct": 1.57,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "标普500ETF",
+   "code": "SPY",
+   "price": 727.39,
+   "change_pct": 1.48,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "道琼斯ETF",
+   "code": "DIA",
+   "price": 495.34,
+   "change_pct": 1.28,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "半导体ETF",
+   "code": "SMH",
+   "price": 470.61,
+   "change_pct": 0.5,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "内存ETF",
+   "code": "DRAM",
+   "price": 41.96,
+   "change_pct": -5.5,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "信息科技ETF",
+   "code": "VGT",
+   "price": 109.06,
+   "change_pct": 1.84,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "软件ETF",
+   "code": "IGV",
+   "price": 104.43,
+   "change_pct": 3.19,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "原油ETF",
+   "code": "USO",
+   "price": 136.62,
+   "change_pct": 0.44,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "波动率指数",
+   "code": "VIX",
+   "price": 17.39,
+   "change_pct": -14.67,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "黄金ETF",
+   "code": "GLD",
+   "price": 333.99,
+   "change_pct": -1.53,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "比特币ETF",
+   "code": "IBIT",
+   "price": 25.82,
+   "change_pct": -0.88,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "红利ETF",
+   "code": "SCHD",
+   "price": 34.19,
+   "change_pct": 1.48,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "小盘股ETF",
+   "code": "IWM",
+   "price": 266.81,
+   "change_pct": 0.71,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "ETF",
+   "name": "生物科技ETF",
+   "code": "XBI",
+   "price": 158.43,
+   "change_pct": -1.3,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "苹果",
+   "code": "AAPL",
+   "price": 337.76,
+   "change_pct": 2.75,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "英伟达",
+   "code": "NVDA",
+   "price": 141.22,
+   "change_pct": 2.5,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "微软",
+   "code": "MSFT",
+   "price": 452.15,
+   "change_pct": 2.95,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "谷歌",
+   "code": "GOOG",
+   "price": 278.61,
+   "change_pct": 1.21,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "Anthropic",
+   "code": "ANT",
+   "price": 155.07,
+   "change_pct": 12.78,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "SpaceX",
+   "code": "SPCX",
+   "price": 154.0,
+   "change_pct": 1.04,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "特斯拉",
+   "code": "TSLA",
+   "price": 393.33,
+   "change_pct": 4.6,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "美光",
+   "code": "MU",
+   "price": 806.37,
+   "change_pct": -6.22,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "亚马逊",
+   "code": "AMZN",
+   "price": 264.38,
+   "change_pct": 1.91,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "Meta",
+   "code": "META",
+   "price": 712.46,
+   "change_pct": 1.23,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "AMD",
+   "code": "AMD",
+   "price": 512.84,
+   "change_pct": 1.12,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "博通",
+   "code": "AVGO",
+   "price": 391.05,
+   "change_pct": 0.51,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "英特尔",
+   "code": "INTC",
+   "price": 58.8,
+   "change_pct": 0.36,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "台积电",
+   "code": "TSM",
+   "price": 355.06,
+   "change_pct": -0.56,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "高通",
+   "code": "QCOM",
+   "price": 168.85,
+   "change_pct": 0.5,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "闪迪",
+   "code": "SNDK",
+   "price": 92.32,
+   "change_pct": -4.38,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "SK海力士",
+   "code": "SKHY",
+   "price": 132.26,
+   "change_pct": -3.33,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "甲骨文",
+   "code": "ORCL",
+   "price": 120.46,
+   "change_pct": 0.37,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "阿斯麦",
+   "code": "ASML",
+   "price": 1434.43,
+   "change_pct": 2.74,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "Arm",
+   "code": "ARM",
+   "price": 195.25,
+   "change_pct": 1.38,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "Palantir",
+   "code": "PLTR",
+   "price": 204.26,
+   "change_pct": 4.86,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "Bloom Energy",
+   "code": "BE",
+   "price": 212.87,
+   "change_pct": 0.31,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "CoreWeave",
+   "code": "CRWV",
+   "price": 55.51,
+   "change_pct": 7.56,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "Salesforce",
+   "code": "CRM",
+   "price": 157.66,
+   "change_pct": -0.99,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "奈飞",
+   "code": "NFLX",
+   "price": 61.53,
+   "change_pct": 1.74,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "Spotify",
+   "code": "SPOT",
+   "price": 598.79,
+   "change_pct": 2.86,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "联合健康",
+   "code": "UNH",
+   "price": 347.28,
+   "change_pct": -0.54,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "礼来",
+   "code": "LLY",
+   "price": 1315.0,
+   "change_pct": -0.75,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "诺和诺德",
+   "code": "NVO",
+   "price": 38.49,
+   "change_pct": -4.28,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "安进",
+   "code": "AMGN",
+   "price": 475.54,
+   "change_pct": 0.76,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "再生元",
+   "code": "REGN",
+   "price": 1029.9,
+   "change_pct": 0.6,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "赛诺菲",
+   "code": "SNY",
+   "price": 51.56,
+   "change_pct": -0.31,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "Moderna",
+   "code": "MRNA",
+   "price": 240.76,
+   "change_pct": -0.53,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "IQVIA",
+   "code": "IQV",
+   "price": 268.91,
+   "change_pct": 0.01,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "高盛",
+   "code": "GS",
+   "price": 822.92,
+   "change_pct": 1.03,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "摩根大通",
+   "code": "JPM",
+   "price": 304.23,
+   "change_pct": 1.11,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "Circle",
+   "code": "CRCL",
+   "price": 45.58,
+   "change_pct": 1.6,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "可口可乐",
+   "code": "KO",
+   "price": 93.38,
+   "change_pct": 0.64,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "麦当劳",
+   "code": "MCD",
+   "price": 282.6,
+   "change_pct": 1.04,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "好市多",
+   "code": "COST",
+   "price": 1041.02,
+   "change_pct": 2.09,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "沃尔玛",
+   "code": "WMT",
+   "price": 121.78,
+   "change_pct": 1.38,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "拼多多",
+   "code": "PDD",
+   "price": 87.51,
+   "change_pct": 1.41,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "阿里巴巴",
+   "code": "BABA",
+   "price": 83.64,
+   "change_pct": 0.07,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "理想汽车",
+   "code": "LI",
+   "price": 11.68,
+   "change_pct": 2.64,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "小鹏汽车",
+   "code": "XPEV",
+   "price": 9.35,
+   "change_pct": 6.01,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "法拉利",
+   "code": "RACE",
+   "price": 395.89,
+   "change_pct": 2.13,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "丰田",
+   "code": "TM",
+   "price": 206.25,
+   "change_pct": 1.92,
+   "date": "2026-12-18"
+  },
+  {
+   "group": "个股",
+   "name": "皇家加勒比",
+   "code": "RCL",
+   "price": 325.23,
+   "change_pct": 5.91,
+   "date": "2026-12-18"
+  }
+ ],
+ "trend": {
+  "QQQ": [
+   {
+    "date": "2025-12-08",
+    "value": 100.0,
+    "close": 613.62
+   },
+   {
+    "date": "2025-12-15",
+    "value": 100.56,
+    "close": 617.05
+   },
+   {
+    "date": "2025-12-22",
+    "value": 101.67,
+    "close": 623.89
+   },
+   {
+    "date": "2025-12-29",
+    "value": 99.92,
+    "close": 613.12
+   },
+   {
+    "date": "2026-01-05",
+    "value": 102.12,
+    "close": 626.65
+   },
+   {
+    "date": "2026-01-12",
+    "value": 101.25,
+    "close": 621.26
+   },
+   {
+    "date": "2026-01-19",
+    "value": 101.48,
+    "close": 622.72
+   },
+   {
+    "date": "2026-01-26",
+    "value": 101.34,
+    "close": 621.87
+   },
+   {
+    "date": "2026-02-02",
+    "value": 99.35,
+    "close": 609.65
+   },
+   {
+    "date": "2026-02-09",
+    "value": 98.09,
+    "close": 601.92
+   },
+   {
+    "date": "2026-02-16",
+    "value": 99.22,
+    "close": 608.81
+   },
+   {
+    "date": "2026-02-23",
+    "value": 98.97,
+    "close": 607.29
+   },
+   {
+    "date": "2026-03-02",
+    "value": 97.74,
+    "close": 599.75
+   },
+   {
+    "date": "2026-03-09",
+    "value": 96.76,
+    "close": 593.72
+   },
+   {
+    "date": "2026-03-16",
+    "value": 94.86,
+    "close": 582.06
+   },
+   {
+    "date": "2026-03-23",
+    "value": 91.68,
+    "close": 562.58
+   },
+   {
+    "date": "2026-03-30",
+    "value": 95.33,
+    "close": 584.98
+   },
+   {
+    "date": "2026-04-06",
+    "value": 99.58,
+    "close": 611.07
+   },
+   {
+    "date": "2026-04-13",
+    "value": 105.74,
+    "close": 648.85
+   },
+   {
+    "date": "2026-04-20",
+    "value": 108.19,
+    "close": 663.88
+   },
+   {
+    "date": "2026-04-27",
+    "value": 109.86,
+    "close": 674.15
+   },
+   {
+    "date": "2026-05-04",
+    "value": 115.91,
+    "close": 711.23
+   },
+   {
+    "date": "2026-05-11",
+    "value": 115.53,
+    "close": 708.93
+   },
+   {
+    "date": "2026-05-18",
+    "value": 116.94,
+    "close": 717.54
+   },
+   {
+    "date": "2026-05-25",
+    "value": 120.32,
+    "close": 738.31
+   },
+   {
+    "date": "2026-06-01",
+    "value": 114.9,
+    "close": 705.06
+   },
+   {
+    "date": "2026-06-08",
+    "value": 117.55,
+    "close": 721.34
+   },
+   {
+    "date": "2026-06-15",
+    "value": 120.7,
+    "close": 740.62
+   },
+   {
+    "date": "2026-06-22",
+    "value": 115.14,
+    "close": 706.52
+   },
+   {
+    "date": "2026-06-29",
+    "value": 116.13,
+    "close": 712.6
+   },
+   {
+    "date": "2026-07-06",
+    "value": 118.23,
+    "close": 725.51
+   },
+   {
+    "date": "2026-07-13",
+    "value": 113.32,
+    "close": 695.33
+   },
+   {
+    "date": "2026-07-20",
+    "value": 111.51,
+    "close": 684.23
+   },
+   {
+    "date": "2026-07-27",
+    "value": 112.12,
+    "close": 687.99
+   },
+   {
+    "date": "2026-08-03",
+    "value": 117.83,
+    "close": 723.03
+   },
+   {
+    "date": "2026-08-10",
+    "value": 119.14,
+    "close": 731.07
+   },
+   {
+    "date": "2026-08-17",
+    "value": 116.27,
+    "close": 713.44
+   },
+   {
+    "date": "2026-08-24",
+    "value": 116.75,
+    "close": 716.43
+   },
+   {
+    "date": "2026-08-31",
+    "value": 117.17,
+    "close": 718.96
+   },
+   {
+    "date": "2026-09-07",
+    "value": 116.5,
+    "close": 714.88
+   },
+   {
+    "date": "2026-09-14",
+    "value": 117.57,
+    "close": 721.45
+   },
+   {
+    "date": "2026-09-21",
+    "value": 121.33,
+    "close": 744.5
+   },
+   {
+    "date": "2026-09-28",
+    "value": 122.16,
+    "close": 749.58
+   },
+   {
+    "date": "2026-10-05",
+    "value": 122.43,
+    "close": 751.27
+   },
+   {
+    "date": "2026-10-12",
+    "value": 115.67,
+    "close": 709.8
+   },
+   {
+    "date": "2026-10-19",
+    "value": 114.79,
+    "close": 704.4
+   },
+   {
+    "date": "2026-10-26",
+    "value": 112.53,
+    "close": 690.49
+   },
+   {
+    "date": "2026-11-02",
+    "value": 106.92,
+    "close": 656.1
+   },
+   {
+    "date": "2026-11-09",
+    "value": 110.8,
+    "close": 679.89
+   },
+   {
+    "date": "2026-11-16",
+    "value": 99.16,
+    "close": 608.45
+   },
+   {
+    "date": "2026-11-23",
+    "value": 106.09,
+    "close": 650.99
+   },
+   {
+    "date": "2026-11-30",
+    "value": 106.65,
+    "close": 654.41
+   },
+   {
+    "date": "2026-12-07",
+    "value": 104.39,
+    "close": 640.57
+   },
+   {
+    "date": "2026-12-14",
+    "value": 110.48,
+    "close": 677.9
+   },
+   {
+    "date": "2026-12-19",
+    "value": 110.48,
+    "close": 677.9
+   }
+  ],
+  "SPY": [
+   {
+    "date": "2025-12-08",
+    "value": 100.0,
+    "close": 681.76
+   },
+   {
+    "date": "2025-12-15",
+    "value": 99.83,
+    "close": 680.59
+   },
+   {
+    "date": "2025-12-22",
+    "value": 101.25,
+    "close": 690.31
+   },
+   {
+    "date": "2025-12-29",
+    "value": 100.21,
+    "close": 683.17
+   },
+   {
+    "date": "2026-01-05",
+    "value": 101.81,
+    "close": 694.07
+   },
+   {
+    "date": "2026-01-12",
+    "value": 101.45,
+    "close": 691.66
+   },
+   {
+    "date": "2026-01-19",
+    "value": 101.1,
+    "close": 689.23
+   },
+   {
+    "date": "2026-01-26",
+    "value": 101.5,
+    "close": 691.97
+   },
+   {
+    "date": "2026-02-02",
+    "value": 101.3,
+    "close": 690.62
+   },
+   {
+    "date": "2026-02-09",
+    "value": 100.0,
+    "close": 681.75
+   },
+   {
+    "date": "2026-02-16",
+    "value": 101.13,
+    "close": 689.43
+   },
+   {
+    "date": "2026-02-23",
+    "value": 100.62,
+    "close": 685.99
+   },
+   {
+    "date": "2026-03-02",
+    "value": 98.62,
+    "close": 672.38
+   },
+   {
+    "date": "2026-03-09",
+    "value": 97.14,
+    "close": 662.29
+   },
+   {
+    "date": "2026-03-16",
+    "value": 95.13,
+    "close": 648.57
+   },
+   {
+    "date": "2026-03-23",
+    "value": 93.01,
+    "close": 634.09
+   },
+   {
+    "date": "2026-03-30",
+    "value": 96.2,
+    "close": 655.83
+   },
+   {
+    "date": "2026-04-06",
+    "value": 99.66,
+    "close": 679.46
+   },
+   {
+    "date": "2026-04-13",
+    "value": 104.16,
+    "close": 710.14
+   },
+   {
+    "date": "2026-04-20",
+    "value": 104.72,
+    "close": 713.94
+   },
+   {
+    "date": "2026-04-27",
+    "value": 105.7,
+    "close": 720.65
+   },
+   {
+    "date": "2026-05-04",
+    "value": 108.19,
+    "close": 737.62
+   },
+   {
+    "date": "2026-05-11",
+    "value": 108.42,
+    "close": 739.17
+   },
+   {
+    "date": "2026-05-18",
+    "value": 109.37,
+    "close": 745.64
+   },
+   {
+    "date": "2026-05-25",
+    "value": 110.96,
+    "close": 756.48
+   },
+   {
+    "date": "2026-06-01",
+    "value": 108.18,
+    "close": 737.55
+   },
+   {
+    "date": "2026-06-08",
+    "value": 108.8,
+    "close": 741.75
+   },
+   {
+    "date": "2026-06-15",
+    "value": 109.53,
+    "close": 746.74
+   },
+   {
+    "date": "2026-06-22",
+    "value": 106.93,
+    "close": 728.99
+   },
+   {
+    "date": "2026-06-29",
+    "value": 109.24,
+    "close": 744.78
+   },
+   {
+    "date": "2026-07-06",
+    "value": 110.74,
+    "close": 754.95
+   },
+   {
+    "date": "2026-07-13",
+    "value": 109.03,
+    "close": 743.29
+   },
+   {
+    "date": "2026-07-20",
+    "value": 108.39,
+    "close": 738.93
+   },
+   {
+    "date": "2026-07-27",
+    "value": 109.57,
+    "close": 747.03
+   },
+   {
+    "date": "2026-08-03",
+    "value": 113.42,
+    "close": 773.26
+   },
+   {
+    "date": "2026-08-10",
+    "value": 113.87,
+    "close": 776.34
+   },
+   {
+    "date": "2026-08-17",
+    "value": 112.32,
+    "close": 765.72
+   },
+   {
+    "date": "2026-08-24",
+    "value": 112.85,
+    "close": 769.35
+   },
+   {
+    "date": "2026-08-31",
+    "value": 112.97,
+    "close": 770.19
+   },
+   {
+    "date": "2026-09-07",
+    "value": 112.11,
+    "close": 764.29
+   },
+   {
+    "date": "2026-09-14",
+    "value": 111.72,
+    "close": 761.69
+   },
+   {
+    "date": "2026-09-21",
+    "value": 113.14,
+    "close": 771.35
+   },
+   {
+    "date": "2026-09-28",
+    "value": 112.89,
+    "close": 769.64
+   },
+   {
+    "date": "2026-10-05",
+    "value": 114.2,
+    "close": 778.57
+   },
+   {
+    "date": "2026-10-12",
+    "value": 111.95,
+    "close": 763.25
+   },
+   {
+    "date": "2026-10-19",
+    "value": 111.47,
+    "close": 759.97
+   },
+   {
+    "date": "2026-10-26",
+    "value": 110.85,
+    "close": 755.72
+   },
+   {
+    "date": "2026-11-02",
+    "value": 107.85,
+    "close": 735.29
+   },
+   {
+    "date": "2026-11-09",
+    "value": 110.65,
+    "close": 754.37
+   },
+   {
+    "date": "2026-11-16",
+    "value": 101.18,
+    "close": 689.81
+   },
+   {
+    "date": "2026-11-23",
+    "value": 106.83,
+    "close": 728.32
+   },
+   {
+    "date": "2026-11-30",
+    "value": 106.79,
+    "close": 728.08
+   },
+   {
+    "date": "2026-12-07",
+    "value": 103.45,
+    "close": 705.29
+   },
+   {
+    "date": "2026-12-14",
+    "value": 106.69,
+    "close": 727.39
+   },
+   {
+    "date": "2026-12-19",
+    "value": 106.69,
+    "close": 727.39
+   }
+  ],
+  "DIA": [
+   {
+    "date": "2025-12-08",
+    "value": 100.0,
+    "close": 485.4
+   },
+   {
+    "date": "2025-12-15",
+    "value": 99.12,
+    "close": 481.15
+   },
+   {
+    "date": "2025-12-22",
+    "value": 100.34,
+    "close": 487.03
+   },
+   {
+    "date": "2025-12-29",
+    "value": 99.64,
+    "close": 483.63
+   },
+   {
+    "date": "2026-01-05",
+    "value": 101.98,
+    "close": 495.02
+   },
+   {
+    "date": "2026-01-12",
+    "value": 101.65,
+    "close": 493.42
+   },
+   {
+    "date": "2026-01-19",
+    "value": 101.14,
+    "close": 490.93
+   },
+   {
+    "date": "2026-01-26",
+    "value": 100.75,
+    "close": 489.03
+   },
+   {
+    "date": "2026-02-02",
+    "value": 103.22,
+    "close": 501.03
+   },
+   {
+    "date": "2026-02-09",
+    "value": 102.04,
+    "close": 495.28
+   },
+   {
+    "date": "2026-02-16",
+    "value": 102.2,
+    "close": 496.08
+   },
+   {
+    "date": "2026-02-23",
+    "value": 100.88,
+    "close": 489.66
+   },
+   {
+    "date": "2026-03-02",
+    "value": 97.9,
+    "close": 475.23
+   },
+   {
+    "date": "2026-03-09",
+    "value": 96.09,
+    "close": 466.41
+   },
+   {
+    "date": "2026-03-16",
+    "value": 93.92,
+    "close": 455.89
+   },
+   {
+    "date": "2026-03-23",
+    "value": 92.99,
+    "close": 451.39
+   },
+   {
+    "date": "2026-03-30",
+    "value": 95.81,
+    "close": 465.06
+   },
+   {
+    "date": "2026-04-06",
+    "value": 98.73,
+    "close": 479.25
+   },
+   {
+    "date": "2026-04-13",
+    "value": 101.82,
+    "close": 494.22
+   },
+   {
+    "date": "2026-04-20",
+    "value": 101.4,
+    "close": 492.21
+   },
+   {
+    "date": "2026-04-27",
+    "value": 101.98,
+    "close": 495.02
+   },
+   {
+    "date": "2026-05-04",
+    "value": 102.21,
+    "close": 496.13
+   },
+   {
+    "date": "2026-05-11",
+    "value": 102.05,
+    "close": 495.37
+   },
+   {
+    "date": "2026-05-18",
+    "value": 104.27,
+    "close": 506.12
+   },
+   {
+    "date": "2026-05-25",
+    "value": 105.23,
+    "close": 510.78
+   },
+   {
+    "date": "2026-06-01",
+    "value": 105.01,
+    "close": 509.7
+   },
+   {
+    "date": "2026-06-08",
+    "value": 105.7,
+    "close": 513.06
+   },
+   {
+    "date": "2026-06-15",
+    "value": 106.21,
+    "close": 515.52
+   },
+   {
+    "date": "2026-06-22",
+    "value": 106.66,
+    "close": 517.75
+   },
+   {
+    "date": "2026-06-29",
+    "value": 108.75,
+    "close": 527.88
+   },
+   {
+    "date": "2026-07-06",
+    "value": 108.32,
+    "close": 525.78
+   },
+   {
+    "date": "2026-07-13",
+    "value": 107.3,
+    "close": 520.81
+   },
+   {
+    "date": "2026-07-20",
+    "value": 106.87,
+    "close": 518.76
+   },
+   {
+    "date": "2026-07-27",
+    "value": 108.02,
+    "close": 524.32
+   },
+   {
+    "date": "2026-08-03",
+    "value": 111.17,
+    "close": 539.62
+   },
+   {
+    "date": "2026-08-10",
+    "value": 110.59,
+    "close": 536.8
+   },
+   {
+    "date": "2026-08-17",
+    "value": 109.65,
+    "close": 532.22
+   },
+   {
+    "date": "2026-08-24",
+    "value": 110.23,
+    "close": 535.06
+   },
+   {
+    "date": "2026-08-31",
+    "value": 110.03,
+    "close": 534.08
+   },
+   {
+    "date": "2026-09-07",
+    "value": 108.32,
+    "close": 525.79
+   },
+   {
+    "date": "2026-09-14",
+    "value": 106.28,
+    "close": 515.88
+   },
+   {
+    "date": "2026-09-21",
+    "value": 106.61,
+    "close": 517.49
+   },
+   {
+    "date": "2026-09-28",
+    "value": 105.29,
+    "close": 511.1
+   },
+   {
+    "date": "2026-10-05",
+    "value": 106.33,
+    "close": 516.11
+   },
+   {
+    "date": "2026-10-12",
+    "value": 106.94,
+    "close": 519.1
+   },
+   {
+    "date": "2026-10-19",
+    "value": 107.41,
+    "close": 521.37
+   },
+   {
+    "date": "2026-10-26",
+    "value": 106.54,
+    "close": 517.13
+   },
+   {
+    "date": "2026-11-02",
+    "value": 105.53,
+    "close": 512.22
+   },
+   {
+    "date": "2026-11-09",
+    "value": 107.78,
+    "close": 523.15
+   },
+   {
+    "date": "2026-11-16",
+    "value": 99.11,
+    "close": 481.08
+   },
+   {
+    "date": "2026-11-23",
+    "value": 104.57,
+    "close": 507.6
+   },
+   {
+    "date": "2026-11-30",
+    "value": 104.57,
+    "close": 507.56
+   },
+   {
+    "date": "2026-12-07",
+    "value": 100.99,
+    "close": 490.21
+   },
+   {
+    "date": "2026-12-14",
+    "value": 102.05,
+    "close": 495.34
+   },
+   {
+    "date": "2026-12-19",
+    "value": 102.05,
+    "close": 495.34
+   }
+  ],
+  "VGT": [
+   {
+    "date": "2025-12-08",
+    "value": 100.0,
+    "close": 94.24
+   },
+   {
+    "date": "2025-12-15",
+    "value": 100.21,
+    "close": 94.44
+   },
+   {
+    "date": "2025-12-22",
+    "value": 101.76,
+    "close": 95.9
+   },
+   {
+    "date": "2025-12-29",
+    "value": 100.27,
+    "close": 94.5
+   },
+   {
+    "date": "2026-01-05",
+    "value": 101.07,
+    "close": 95.25
+   },
+   {
+    "date": "2026-01-12",
+    "value": 100.67,
+    "close": 94.87
+   },
+   {
+    "date": "2026-01-19",
+    "value": 100.14,
+    "close": 94.37
+   },
+   {
+    "date": "2026-01-26",
+    "value": 99.2,
+    "close": 93.49
+   },
+   {
+    "date": "2026-02-02",
+    "value": 98.09,
+    "close": 92.44
+   },
+   {
+    "date": "2026-02-09",
+    "value": 96.93,
+    "close": 91.35
+   },
+   {
+    "date": "2026-02-16",
+    "value": 97.83,
+    "close": 92.2
+   },
+   {
+    "date": "2026-02-23",
+    "value": 96.39,
+    "close": 90.84
+   },
+   {
+    "date": "2026-03-02",
+    "value": 95.37,
+    "close": 89.88
+   },
+   {
+    "date": "2026-03-09",
+    "value": 94.76,
+    "close": 89.31
+   },
+   {
+    "date": "2026-03-16",
+    "value": 93.53,
+    "close": 88.14
+   },
+   {
+    "date": "2026-03-23",
+    "value": 90.33,
+    "close": 85.12
+   },
+   {
+    "date": "2026-03-30",
+    "value": 94.52,
+    "close": 89.08
+   },
+   {
+    "date": "2026-04-06",
+    "value": 98.59,
+    "close": 92.91
+   },
+   {
+    "date": "2026-04-13",
+    "value": 106.85,
+    "close": 100.7
+   },
+   {
+    "date": "2026-04-20",
+    "value": 110.52,
+    "close": 104.16
+   },
+   {
+    "date": "2026-04-27",
+    "value": 111.26,
+    "close": 104.85
+   },
+   {
+    "date": "2026-05-04",
+    "value": 119.31,
+    "close": 112.44
+   },
+   {
+    "date": "2026-05-11",
+    "value": 120.23,
+    "close": 113.31
+   },
+   {
+    "date": "2026-05-18",
+    "value": 122.82,
+    "close": 115.75
+   },
+   {
+    "date": "2026-05-25",
+    "value": 128.46,
+    "close": 121.06
+   },
+   {
+    "date": "2026-06-01",
+    "value": 122.32,
+    "close": 115.28
+   },
+   {
+    "date": "2026-06-08",
+    "value": 123.87,
+    "close": 116.74
+   },
+   {
+    "date": "2026-06-15",
+    "value": 127.38,
+    "close": 120.04
+   },
+   {
+    "date": "2026-06-22",
+    "value": 120.82,
+    "close": 113.86
+   },
+   {
+    "date": "2026-06-29",
+    "value": 121.65,
+    "close": 114.64
+   },
+   {
+    "date": "2026-07-06",
+    "value": 125.3,
+    "close": 118.08
+   },
+   {
+    "date": "2026-07-13",
+    "value": 120.01,
+    "close": 113.1
+   },
+   {
+    "date": "2026-07-20",
+    "value": 120.22,
+    "close": 113.3
+   },
+   {
+    "date": "2026-07-27",
+    "value": 120.06,
+    "close": 113.15
+   },
+   {
+    "date": "2026-08-03",
+    "value": 128.87,
+    "close": 121.45
+   },
+   {
+    "date": "2026-08-10",
+    "value": 130.05,
+    "close": 122.56
+   },
+   {
+    "date": "2026-08-17",
+    "value": 125.66,
+    "close": 118.42
+   },
+   {
+    "date": "2026-08-24",
+    "value": 127.41,
+    "close": 120.07
+   },
+   {
+    "date": "2026-08-31",
+    "value": 128.68,
+    "close": 121.27
+   },
+   {
+    "date": "2026-09-07",
+    "value": 128.47,
+    "close": 121.07
+   },
+   {
+    "date": "2026-09-14",
+    "value": 129.78,
+    "close": 122.31
+   },
+   {
+    "date": "2026-09-21",
+    "value": 133.88,
+    "close": 126.17
+   },
+   {
+    "date": "2026-09-28",
+    "value": 136.16,
+    "close": 128.32
+   },
+   {
+    "date": "2026-10-05",
+    "value": 135.8,
+    "close": 127.98
+   },
+   {
+    "date": "2026-10-12",
+    "value": 126.09,
+    "close": 118.83
+   },
+   {
+    "date": "2026-10-19",
+    "value": 126.45,
+    "close": 119.17
+   },
+   {
+    "date": "2026-10-26",
+    "value": 124.11,
+    "close": 116.96
+   },
+   {
+    "date": "2026-11-02",
+    "value": 115.14,
+    "close": 108.51
+   },
+   {
+    "date": "2026-11-09",
+    "value": 117.97,
+    "close": 111.18
+   },
+   {
+    "date": "2026-11-16",
+    "value": 103.61,
+    "close": 97.64
+   },
+   {
+    "date": "2026-11-23",
+    "value": 111.55,
+    "close": 105.13
+   },
+   {
+    "date": "2026-11-30",
+    "value": 111.73,
+    "close": 105.3
+   },
+   {
+    "date": "2026-12-07",
+    "value": 107.84,
+    "close": 101.63
+   },
+   {
+    "date": "2026-12-14",
+    "value": 115.72,
+    "close": 109.06
+   },
+   {
+    "date": "2026-12-19",
+    "value": 115.72,
+    "close": 109.06
+   }
+  ]
+ },
+ "premium": [
+  {
+   "category": "纳指",
+   "name": "纳指100博时",
+   "code": "513390",
+   "hold": true,
+   "price": 2.348,
+   "change_pct": 1.21,
+   "nav": 2.0553,
+   "nav_date": "2026-12-17",
+   "premium": 14.24
+  },
+  {
+   "category": "纳指",
+   "name": "纳指100大成",
+   "code": "159513",
+   "hold": false,
+   "price": 1.713,
+   "change_pct": 1.18,
+   "nav": 1.5225,
+   "nav_date": "2026-12-17",
+   "premium": 12.51
+  },
+  {
+   "category": "纳指",
+   "name": "纳指100华夏",
+   "code": "513300",
+   "hold": false,
+   "price": 2.66,
+   "change_pct": 2.15,
+   "nav": 2.2885,
+   "nav_date": "2026-12-17",
+   "premium": 16.23
+  },
+  {
+   "category": "纳指",
+   "name": "纳指100华安",
+   "code": "159632",
+   "hold": false,
+   "price": 2.36,
+   "change_pct": 1.16,
+   "nav": 2.0796,
+   "nav_date": "2026-12-17",
+   "premium": 13.48
+  },
+  {
+   "category": "纳指",
+   "name": "纳指100易方达",
+   "code": "159696",
+   "hold": false,
+   "price": 1.994,
+   "change_pct": 1.12,
+   "nav": 1.7056,
+   "nav_date": "2026-12-17",
+   "premium": 16.91
+  },
+  {
+   "category": "纳指",
+   "name": "纳指100国泰",
+   "code": "513100",
+   "hold": false,
+   "price": 2.145,
+   "change_pct": 1.76,
+   "nav": 1.8307,
+   "nav_date": "2026-12-17",
+   "premium": 17.17
+  },
+  {
+   "category": "纳指",
+   "name": "纳指100广发",
+   "code": "159941",
+   "hold": false,
+   "price": 1.582,
+   "change_pct": 0.96,
+   "nav": 1.3679,
+   "nav_date": "2026-12-17",
+   "premium": 15.65
+  },
+  {
+   "category": "纳指",
+   "name": "纳指100嘉实",
+   "code": "159501",
+   "hold": false,
+   "price": 2.005,
+   "change_pct": 1.21,
+   "nav": 1.7201,
+   "nav_date": "2026-12-17",
+   "premium": 16.56
+  },
+  {
+   "category": "标普",
+   "name": "标普500博时",
+   "code": "513500",
+   "hold": false,
+   "price": 2.52,
+   "change_pct": 0.08,
+   "nav": 2.2838,
+   "nav_date": "2026-12-17",
+   "premium": 10.34
+  },
+  {
+   "category": "标普",
+   "name": "标普500华夏",
+   "code": "159612",
+   "hold": false,
+   "price": 1.969,
+   "change_pct": 0.0,
+   "nav": 1.7914,
+   "nav_date": "2026-12-17",
+   "premium": 9.91
+  },
+  {
+   "category": "标普",
+   "name": "标普500南方",
+   "code": "513650",
+   "hold": false,
+   "price": 1.882,
+   "change_pct": 0.32,
+   "nav": 1.7402,
+   "nav_date": "2026-12-17",
+   "premium": 8.15
+  },
+  {
+   "category": "美国50",
+   "name": "美国50易方达",
+   "code": "513850",
+   "hold": true,
+   "price": 1.733,
+   "change_pct": 1.11,
+   "nav": 1.6015,
+   "nav_date": "2026-12-17",
+   "premium": 8.21
+  },
+  {
+   "category": "道指",
+   "name": "道指鹏华",
+   "code": "513400",
+   "hold": false,
+   "price": 1.213,
+   "change_pct": 1.08,
+   "nav": 1.198,
+   "nav_date": "2026-12-17",
+   "premium": 1.25
+  },
+  {
+   "category": "纳科",
+   "name": "纳指科技景顺",
+   "code": "159509",
+   "hold": false,
+   "price": 2.68,
+   "change_pct": 1.86,
+   "nav": 2.0044,
+   "nav_date": "2026-12-17",
+   "premium": 33.71
+  }
+ ],
+ "limits": {
+  "date": "2026-12-18",
+  "items": [
+   {
+    "category": "标普",
+    "name": "标普500摩根A",
+    "code": "017641",
+    "agency": 1,
+    "direct": 0,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "标普",
+    "name": "标普500博时C",
+    "code": "006075",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500天弘A",
+    "code": "007721",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500天弘C",
+    "code": "007722",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500易方达C",
+    "code": "012860",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500国泰A",
+    "code": "017028",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500国泰C",
+    "code": "017030",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500华夏",
+    "code": "018064",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500华夏C",
+    "code": "018065",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500博时",
+    "code": "018738",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500摩根C",
+    "code": "019305",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "—"
+   },
+   {
+    "category": "标普",
+    "name": "标普500天弘",
+    "code": "022523",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "2026-11-20用户腾讯理财通（腾安）APP实查：应管理人要求，单日单个投资者限额100元，可申购及定投；按指定渠道单列，不计入代销/直销合计；其他代销渠道仍按暂停计。"
+   },
+   {
+    "category": "标普",
+    "name": "标普500博时",
+    "code": "031837",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500博时A",
+    "code": "050025",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500",
+    "code": "159612",
+    "agency": null,
+    "direct": null,
+    "paused": false,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500",
+    "code": "159655",
+    "agency": null,
+    "direct": null,
+    "paused": false,
+    "note": "节假日暂停期已满，公告明示2026-11-27起恢复申赎"
+   },
+   {
+    "category": "标普",
+    "name": "标普500",
+    "code": "513500",
+    "agency": null,
+    "direct": null,
+    "paused": false,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "标普",
+    "name": "标普500",
+    "code": "513650",
+    "agency": null,
+    "direct": null,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100大成A",
+    "code": "000834",
+    "agency": 5,
+    "direct": 50,
+    "paused": false,
+    "note": "代销（第三方平台）5元；大成直销（官网/APP）50元"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100广发C",
+    "code": "006479",
+    "agency": 5,
+    "direct": 5,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100大成C",
+    "code": "008971",
+    "agency": 5,
+    "direct": 50,
+    "paused": false,
+    "note": "代销（第三方平台）5元；大成直销（官网/APP）50元"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100建信C",
+    "code": "012752",
+    "agency": 10,
+    "direct": 50,
+    "paused": false,
+    "note": "代销（第三方平台）10元；建信直销（官网/APP）50元"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100南方A",
+    "code": "016452",
+    "agency": 10,
+    "direct": 10,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100南方C",
+    "code": "016453",
+    "agency": 10,
+    "direct": 10,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100摩根A",
+    "code": "019172",
+    "agency": 1,
+    "direct": 0,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100万家A",
+    "code": "019441",
+    "agency": 5,
+    "direct": 5,
+    "paused": false,
+    "note": "代销（第三方平台）5元"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100万家C",
+    "code": "019442",
+    "agency": 5,
+    "direct": 5,
+    "paused": false,
+    "note": "代销（第三方平台）5元"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100华泰柏瑞A",
+    "code": "019524",
+    "agency": 5,
+    "direct": 5,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100华泰柏瑞C",
+    "code": "019525",
+    "agency": 5,
+    "direct": 5,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100宝盈A",
+    "code": "019736",
+    "agency": 10,
+    "direct": 10,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100宝盈C",
+    "code": "019737",
+    "agency": 10,
+    "direct": 10,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100南方I",
+    "code": "021000",
+    "agency": null,
+    "direct": 200,
+    "paused": false,
+    "note": "仅南方基金直销(APP/官网)，代销无此额度；直销200元。依据原人工渠道核验及用户2026-10-15再次确认。"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100广发F",
+    "code": "021778",
+    "agency": null,
+    "direct": 200,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100华泰柏瑞I",
+    "code": "022664",
+    "agency": 5,
+    "direct": 5,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100建信",
+    "code": "023422",
+    "agency": 10,
+    "direct": 10,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100国泰",
+    "code": "160213",
+    "agency": 10,
+    "direct": 10,
+    "paused": false,
+    "note": "代销10元；直销10元（公告未区分渠道，直销按代销同额）"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100广发A",
+    "code": "270042",
+    "agency": 5,
+    "direct": 5,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100建信A",
+    "code": "539001",
+    "agency": 10,
+    "direct": 50,
+    "paused": false,
+    "note": "代销（第三方平台）10元；建信直销（官网/APP）50元"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100易方达",
+    "code": "012870",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100华安C",
+    "code": "014978",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100华夏A",
+    "code": "015299",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100华夏C",
+    "code": "015300",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100博时A",
+    "code": "016055",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100博时C",
+    "code": "016057",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100嘉实A",
+    "code": "016532",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100嘉实C",
+    "code": "016533",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100天弘A",
+    "code": "018043",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100天弘C",
+    "code": "018044",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100汇添富A",
+    "code": "018966",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100汇添富C",
+    "code": "018967",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100摩根C",
+    "code": "019173",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100招商A",
+    "code": "019547",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100招商C",
+    "code": "019548",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100汇添富",
+    "code": "021773",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100嘉实I",
+    "code": "021838",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100天弘",
+    "code": "022525",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "2026-11-16用户京东APP实查：机构限制单日买入100元，可设置定投；2026-11-23用户通知：腾讯理财通（腾安）亦开放每日100元；2026-12-15用户支付宝App实查并经读者反馈：支付宝单日限额100元，支持日定投。三个指定渠道单列，不计入代销/直销合计；天天基金等其他代销渠道仍按暂停计（天天基金仍显示暂不销售）。"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100博时I",
+    "code": "024237",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100汇添富",
+    "code": "030574",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100广发",
+    "code": "030959",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100华安A",
+    "code": "040046",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100",
+    "code": "159513",
+    "agency": null,
+    "direct": null,
+    "paused": false,
+    "note": "节假日暂停期已满，公告明示2026-11-27起恢复申赎"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100",
+    "code": "159659",
+    "agency": null,
+    "direct": null,
+    "paused": false,
+    "note": "—"
+   },
+   {
+    "category": "纳指",
+    "name": "纳指100",
+    "code": "513390",
+    "agency": null,
+    "direct": null,
+    "paused": false,
+    "note": "公告明确暂停申购"
+   },
+   {
+    "category": "纳科",
+    "name": "纳指科技景顺A",
+    "code": "017091",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "天天基金申购状态：暂停申购"
+   },
+   {
+    "category": "纳科",
+    "name": "纳指科技景顺C",
+    "code": "017093",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "天天基金申购状态：暂停申购"
+   },
+   {
+    "category": "纳科",
+    "name": "纳指科技景顺E",
+    "code": "019118",
+    "agency": 0,
+    "direct": 0,
+    "paused": true,
+    "note": "天天基金申购状态：暂停申购"
+   }
+  ]
+ },
+ "news": [
+  {
+   "source": "金十",
+   "time": "12-19 19:49",
+   "title": "【江苏与中国东方电气集团深化战略合作】金十数据12月19日讯，据“江苏新闻”消息，12月18日，江苏与中国东方电气集团签署战略合作框架协议。江苏省委书记信长星、省长刘小涛会见中国东方电气集团董事长罗乾宜、总经理张彦军。信长星说，希望双方以此次签约为新起点，聚焦新型电力装备、新能源、船舶海工装备等领域加强合作，携手为建设制造强国贡献更大力量。",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 19:43",
+   "title": "1. 将建立人工智能供应链中断预警平台——特朗普政府计划建立一个平台，帮助美国及友好国家政府应对和克服AI供应链可能出现的中断。2. 将决定美联储理事库克去留——谈及美联储理事库克一事，美国白宫国家经济委员会主任哈塞特表示，司法部民事团队已提供相关“证据”，其团队的任务是查明事实，而非开展调查，并将很快向美国总统特朗普提交报告。库克的去留将由特朗普决定，若涉及人事问题，决定权应归总统而非联邦法院。",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 19:28",
+   "title": "【实探深圳水贝 岁末掀起“淘金热”一个手镯比年初便宜近万元】金十数据12月19日讯，临近年底，黄金消费市场迎来传统旺季。记者实探国内黄金珠宝最大集散地——深圳水贝市场发现，随着岁末婚庆与跨年“悦己”需求集中释放，叠加金价高位回落，黄金饰品消费市场逐渐升温。12月19日上午，记者在深圳水贝市场看到，多个卖场的黄金饰品零售档口前围满了前来咨询和购买黄金首饰的消费者。“还有一个多月就要回家过年了，趁现在",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 19:20",
+   "title": "【美国参议员：将严厉调查特朗普如何将美国拖入对伊朗的战争】金十数据12月19日讯，美国参议员克里斯·孔斯表示，作为美国参议院外交关系委员会的新任主席，他计划采取的首批行动之一，就是对美国总统特朗普如何将美国卷入对伊朗的战争进行深入、严厉的审查。这位来自特拉华州的参议员表示，他所接触的每一个家庭都提到了汽油和食品价格上涨的问题，并将此归咎于这场战争以及特朗普政府实施的关税政策。“我认为，这是一场以外",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 19:17",
+   "title": "【王毅会见肯尼亚内阁首席部长兼外长穆达瓦迪】金十数据12月19日讯，2026年12月19日，中共中央政治局委员、外交部长王毅在上海会见来华出席世界人工智能合作组织理事会全体会议的肯尼亚内阁首席部长兼外长穆达瓦迪。王毅说，中国是肯尼亚可以长期信赖的战略伙伴。近年来中肯关系发展势头强劲。去年4月，两国元首共同决定将双边关系定位提升为新时代中肯命运共同体。我们要以两国元首重要共识为根本遵循，继续在涉及彼",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 19:00",
+   "title": "美国资深议员克里斯·孔斯表示，预计在新一届国会初期将就伊朗战争的起因举行听证会。",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 18:58",
+   "title": "【王毅：促进人工智能技术和服务的可及性】金十数据12月19日讯，2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议并致辞。王毅表示，世界人工智能合作组织今天正式投入实体化运行。各成员国要同心聚力、接续耕耘，为了我们共同的事业而不懈努力。一是让和衷共济成为新常态。合作组织要与联合国框架内的人工智能治理进程相辅相成，致力于打造开放、公平、公正、非歧视的",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 18:54",
+   "title": "【中国航发召开2026年航空发动机现代化产业体系建设大会】金十数据12月19日讯，据中国航发消息，12月18日，中国航发召开2026年航空发动机现代化产业体系建设大会。会议强调，要牢牢把握“1+5+N”现代化产业体系的重点任务，以新目标新任务牵引突围破局。商用动力产业要坚持以客户为中心，构建一体化产业链体系；民用燃机产业要站在服务国家战略的高度统筹谋划，找准未来开发场景；通航动力产业要提升市场营销",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 18:41",
+   "title": "【美民主党拟在新一届国会优先推动AI监管立法】金十数据12月19日讯，美国国会参议院民主党领袖舒默18日表示，为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案，拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏，并推动限制数据中",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 18:38",
+   "title": "【下周将有37只个股解禁 合计解禁市值392亿元】金十数据12月19日讯，据证券时报·数据宝统计，下周将有37只个股解禁，按照最新收盘价计算，合计解禁市值392亿元。优迅股份的解禁规模最大，下周将有0.47亿股上市流通，解禁市值达70.14亿元。海看股份的解禁规模次之，下周将有2.95亿股上市流通，解禁股主要为首发原股东限售股份，解禁市值达56.21亿元。从解禁比例来看，下周面临解禁的个股中5只个",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 18:29",
+   "title": "【德国一列车与汽车相撞 造成2人死亡】金十数据12月19日讯，当地时间19日凌晨，德国勃兰登堡州一列高速列车与一辆汽车相撞，造成2人死亡。据了解，事故发生地位于波茨坦和韦尔德之间，两名死者均在汽车内。联邦警察发言人表示，列车上的约120名乘客均未受伤，列车车头脱轨，截至目前，相关线路仍然关闭。",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 18:21",
+   "title": "当地政府表示，法国赛峰工厂火灾产生烟雾，但毒性风险未升高。",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 18:20",
+   "title": "【日本计划在硫磺岛建设战斗机据点】金十数据12月19日讯，日本防卫省多位人士表示，日本计划在硫磺岛建设可部署航空自卫队战斗机的据点。具体规划包括在硫磺岛修建具备一定防护能力的机库以及设置无人机机库等。硫磺岛位于东京以南约1250公里处，地处“第二岛链”。日本方面消息称，如果该岛具备战斗机常态化进驻的条件，与从日本本土紧急起飞相比，从硫磺岛起飞的战斗机将能够更迅速地应对广阔太平洋海域发生的情况。据悉",
+   "url": "https://www.jin10.com/"
+  },
+  {
+   "source": "金十",
+   "time": "12-19 18:19",
+   "title": "法国东部赛峰集团工厂发生火灾，造成四人轻伤。",
+   "url": "https://www.jin10.com/"
+  }
+ ]
+}
