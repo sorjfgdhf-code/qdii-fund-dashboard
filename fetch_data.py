@@ -4,24 +4,31 @@
 数据源（尽量沿用 space 已验证口径，抓不到如实标注、绝不编造）：
 - 估值远期市盈率: Dollar Liquidity valuation 页
 - CNN 恐慌贪婪: CNN dataviz 接口，失败时标注缺失
-- 美股行情/关注标的: 腾讯行情 qt.gtimg.cn，VIX 用 Yahoo ^VIX 兜底
-- 近一年走势: Yahoo chart 日线周采样
+- 美股行情/关注标的: 腾讯行情 qt.gtimg.cn，VIX 用新浪 znb_VIX（Yahoo 兜底，Actions 出口 IP 上 Yahoo 易 429）
+- 近一年走势: 腾讯 usfqkline 日线周采样（Yahoo 兜底）
 - QDII 场内溢价: 腾讯场内价 + 天天基金净值（同花顺无公开稳定接口，口径一致：价/净值-1）
 - 场外申购额度: QDII额度日报归档页（anxinletech）逐只解析，过滤等权/T类/美元份额
 - 新闻: 金十快讯接口；老虎无公开接口，如实标注缺失；基金公告取额度日报变动
 输出: 同目录 data.json
 """
-import json, re, sys, time, urllib.request, urllib.error
+import html as _html, json, re, sys, time, urllib.parse, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 
 CST = timezone(timedelta(hours=8))
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 
+import threading
+_GTIMG_SEM = threading.Semaphore(3)  # 腾讯接口并发过高会被拖慢，限 3 路
 def get(url, headers=None, timeout=20, encoding="utf-8"):
     req = urllib.request.Request(url, headers={**UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode(encoding, "ignore")
+    sem = _GTIMG_SEM if "gtimg.cn" in url else None
+    if sem: sem.acquire()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read().decode(encoding, "ignore")
+    finally:
+        if sem: sem.release()
 
 def safe(fn, label, errors):
     try:
@@ -58,9 +65,12 @@ WATCHLIST = [
 def tencent_us(symbols):
     """腾讯美股行情，返回 {code:(price, change_pct, date)}"""
     out = {}
-    for i in range(0, len(symbols), 25):
-        chunk = symbols[i:i+25]
-        txt = get("https://qt.gtimg.cn/q=" + ",".join("us" + s for s in chunk), encoding="gbk")
+    chunks = [symbols]  # 一次请求全部标的，比分片快数倍
+    def _chunk(chunk):
+        return get("https://qt.gtimg.cn/q=" + ",".join("us" + s for s in chunk), encoding="gbk")
+    with ThreadPoolExecutor(len(chunks)) as ex:
+        texts = list(ex.map(_chunk, chunks))
+    for txt in texts:
         for m in re.finditer(r'v_us([A-Z.]+)="([^"]*)"', txt):
             f = m.group(2).split("~")
             try:
@@ -82,17 +92,29 @@ def yahoo_chart(symbol, range_="1y", interval="1wk"):
     meta = r.get("meta", {})
     return pts, meta
 
+def sina_vix():
+    """新浪全球指数 VIX: 名称,现价,涨跌额,涨跌幅,,,日期,时间,昨收,..."""
+    txt = get("https://hq.sinajs.cn/list=znb_VIX",
+              headers={"Referer": "https://finance.sina.com.cn/"}, encoding="gbk")
+    m = re.search(r'="([^"]+)"', txt)
+    f = m.group(1).split(",")
+    price, chg = float(f[1]), float(f[3])
+    if price <= 0:
+        raise ValueError("VIX 现价无效")
+    return price, chg, f[6]
+
 def fetch_watchlist(errors):
     codes = [c for _, _, c in WATCHLIST if c != "VIX"]
     quotes = safe(lambda: tencent_us(codes), "腾讯行情", errors) or {}
-    # VIX: Yahoo ^VIX
-    vix = None
-    def _vix():
-        pts, meta = yahoo_chart("%5EVIX", "5d", "1d")
-        price = meta.get("regularMarketPrice") or pts[-1][1]
-        prev = pts[-2][1] if len(pts) > 1 else price
-        return price, (price / prev - 1) * 100, pts[-1][0]
-    vix = safe(_vix, "Yahoo VIX", errors)
+    # VIX: 新浪优先（Yahoo 在 GitHub Actions 出口 IP 上 429），Yahoo 兜底
+    vix = safe(sina_vix, "新浪VIX", errors)
+    if not vix:
+        def _vix():
+            pts, meta = yahoo_chart("%5EVIX", "5d", "1d")
+            price = meta.get("regularMarketPrice") or pts[-1][1]
+            prev = pts[-2][1] if len(pts) > 1 else price
+            return price, (price / prev - 1) * 100, pts[-1][0]
+        vix = safe(_vix, "Yahoo VIX", errors)
     items = []
     for group, name, code in WATCHLIST:
         q = vix if code == "VIX" else quotes.get(code)
@@ -102,17 +124,41 @@ def fetch_watchlist(errors):
                       "date": q[2] if q else None})
     return items
 
+TREND_SUFFIX = {"QQQ": ".OQ", "SPY": ".AM", "DIA": ".AM", "VGT": ".AM"}
+
+def tencent_kline(code):
+    """腾讯美股日线（前复权），周采样约 55 点（每 5 个交易日取一点，末点为最近收盘）。"""
+    param = f"us{code}{TREND_SUFFIX[code]},day,,,400,qfq"
+    d = json.loads(get(f"https://web.ifzq.gtimg.cn/appstock/app/usfqkline/get?param={param}",
+                       headers={"Referer": "https://gu.qq.com/"}))
+    node = next(iter(d["data"].values()))
+    rows = node.get("qfqday") or node.get("day") or []
+    pts = [(r[0], float(r[2])) for r in rows if len(r) > 2 and float(r[2]) > 0]
+    if len(pts) < 60:
+        raise ValueError(f"腾讯日线仅 {len(pts)} 点")
+    sampled = pts[-261::5]  # 约 52 周、53 点，基期约一年前
+    if sampled[-1] != pts[-1]:
+        sampled.append(pts[-1])
+    return sampled[-54:]
+
 def fetch_trend(errors):
     series = {}
-    for code in ["QQQ", "SPY", "DIA", "VGT"]:
-        def _f(c=code):
-            pts, _ = yahoo_chart(c, "2y", "1wk")
-            return pts[-55:]
-        pts = safe(_f, f"Yahoo走势{code}", errors)
+    def _one(code):
+        # 腾讯优先（Yahoo 在 GitHub Actions 出口 IP 上 429），Yahoo 兜底
+        pts = safe(lambda c=code: tencent_kline(c), f"腾讯走势{code}", errors)
+        if not pts:
+            def _f(c=code):
+                p, _ = yahoo_chart(c, "2y", "1wk")
+                return p[-55:]
+            pts = safe(_f, f"Yahoo走势{code}", errors)
         if pts:
             base = pts[0][1]
-            series[code] = [{"date": d, "value": round(v / base * 100, 2), "close": round(v, 2)}
-                            for d, v in pts]
+            return code, [{"date": d, "value": round(v / base * 100, 2), "close": round(v, 2)}
+                          for d, v in pts]
+        return code, None
+    with ThreadPoolExecutor(4) as ex:
+        for code, pts in ex.map(_one, ["QQQ", "SPY", "DIA", "VGT"]):
+            if pts: series[code] = pts
     return series
 
 def fetch_valuation(errors):
@@ -124,10 +170,12 @@ def fetch_valuation(errors):
     pats = {"纳指100": r"Nasdaq-100", "标普500": r"S(?:&amp;|&)P 500",
             "半导体": r"Semiconductors?", "信息科技": r"Info Tech|Information Technology"}
     for name, pat in pats.items():
-        m = re.search(r"(?:" + pat + r")" + r"[^0-9]{0,40}?(\d+\.\d+)\s*×\s*[+−-]?\s*\d+\.\d+\s*\d+\.\d+\s*%\s*(\d+\.\d+)\s*×\s*(\d+)\s*%", text)
+        m = re.search(r"(?:" + pat + r")" + r"[^0-9]{0,40}?(\d+\.\d+)\s*×\s*([+\u2212-]?\s*\d+\.\d+)\s*(\d+\.\d+)\s*%\s*(\d+\.\d+)\s*×\s*(\d+)\s*%", text)
         if m:
-            rows[name] = {"pe": float(m.group(1)), "median": float(m.group(2)),
-                          "percentile": int(m.group(3))}
+            rows[name] = {"pe": float(m.group(1)),
+                          "change": float(m.group(2).replace("\u2212", "-").replace(" ", "")),
+                          "earnings_yield": float(m.group(3)),
+                          "median": float(m.group(4)), "percentile": int(m.group(5))}
     m = re.search(r"(20\d\d-\d\d-\d\d)", text)
     return {"date": m.group(1) if m else None, "items": rows,
             "source": "Dollar Liquidity"}
@@ -135,7 +183,8 @@ def fetch_valuation(errors):
 def fetch_fear_greed(errors):
     def _cnn():
         d = json.loads(get("https://production.dataviz.cnn.io/index/fearandgreed/graphdata",
-                           headers={"Referer": "https://www.cnn.com/markets/fear-and-greed"}))
+                           headers={"Referer": "https://www.cnn.com/markets/fear-and-greed",
+                                    "Origin": "https://www.cnn.com", "Accept": "application/json"}))
         fg = d["fear_and_greed"]
         hist = d.get("fear_and_greed_historical", {}).get("data", [])
         def ago(days):
@@ -146,7 +195,9 @@ def fetch_fear_greed(errors):
         return {"value": round(fg["score"]), "rating": fg.get("rating", ""),
                 "date": fg.get("timestamp", "")[:10],
                 "previous_close": round(fg["previous_close"]) if fg.get("previous_close") else None,
-                "week_ago": ago(7), "month_ago": ago(30), "year_ago": ago(365),
+                "week_ago": round(fg["previous_1_week"]) if fg.get("previous_1_week") else ago(7),
+                "month_ago": round(fg["previous_1_month"]) if fg.get("previous_1_month") else ago(30),
+                "year_ago": round(fg["previous_1_year"]) if fg.get("previous_1_year") else ago(365),
                 "source": "CNN"}
     r = safe(_cnn, "CNN恐慌贪婪", errors)
     if r: return r
@@ -167,6 +218,8 @@ PREMIUM_FUNDS = [  # (分类, 显示名, 代码, 市场前缀, 是否持有)
  ("纳指","纳指100华夏","513300","sh",False),("纳指","纳指100华安","159632","sz",False),
  ("纳指","纳指100易方达","159696","sz",False),("纳指","纳指100国泰","513100","sh",False),
  ("纳指","纳指100广发","159941","sz",False),("纳指","纳指100嘉实","159501","sz",False),
+ ("纳指","纳指100华泰柏瑞","513110","sh",False),("纳指","纳指100汇添富","159660","sz",False),
+ ("纳指","纳指100富国","513870","sh",False),
  ("标普","标普500博时","513500","sh",False),("标普","标普500华夏","159612","sz",False),
  ("标普","标普500南方","513650","sh",False),
  ("美国50","美国50易方达","513850","sh",True),
@@ -192,28 +245,27 @@ def fetch_premium(errors):
         txt = get("https://qt.gtimg.cn/q=" + codes, encoding="gbk")
         for m in re.finditer(r'v_(?:sh|sz)(\d+)="([^"]*)"', txt):
             f = m.group(2).split("~")
-            try: prices[m.group(1)] = (float(f[3]), float(f[32]))
+            try: prices[m.group(1)] = (float(f[3]), float(f[32]), float(f[81]))
             except (ValueError, IndexError): pass
     safe(_prices, "腾讯场内价", errors)
     items = []
     def one(f):
         cat, name, code, mk, hold = f
-        nav = safe(lambda: fund_nav(code), f"净值{code}", errors)
         p = prices.get(code)
+        nav = (p[2], None) if p and p[2] > 0 else safe(lambda: fund_nav(code), f"净值{code}", errors)
         premium = round((p[0] / nav[0] - 1) * 100, 2) if p and nav else None
         return {"category": cat, "name": name, "code": code, "hold": hold,
                 "price": p[0] if p else None, "change_pct": p[1] if p else None,
                 "nav": nav[0] if nav else None, "nav_date": nav[1] if nav else None,
                 "premium": premium}
-    with ThreadPoolExecutor(8) as ex:
-        items = list(ex.map(one, funds))
+    items = [one(f) for f in funds]
     return items
 
 # ---------- 场外申购额度（QDII额度日报归档） ----------
 def fetch_limits(errors):
     today = datetime.now(CST).date()
     html, used_date = None, None
-    for back in range(0, 7):
+    for back in [1, 0, 2, 3, 4, 5, 6]:  # 日报通常为昨日，先试昨天省一次404等待
         d = today - timedelta(days=back)
         try:
             html = get(f"https://anxinletech.com/qdii/{d.isoformat()}.html", timeout=15)
@@ -233,6 +285,7 @@ def fetch_limits(errors):
         m = re.search(r"(.+?)（(\d{6})）", cells[0])
         if not m: continue
         fullname, code = m.group(1).strip(), m.group(2)
+        if code.startswith(("159", "513")): continue  # 场内ETF不算场外申购额度
         # 只留纯指数人民币份额：纳指100/标普500/纳斯达克科技，排除等权/T类/美元
         if any(x in fullname for x in ["等权", "美元", "T（", ")T", "T人民币"]): continue
         if re.search(r"[（(]QDII[^）)]*[）)]\s*T\b", fullname): continue
@@ -261,17 +314,21 @@ def fetch_limits(errors):
         items.append({"category": cat, "name": f"{idx}{company}{share}", "code": code,
                       "agency": agency, "direct": direct, "paused": paused,
                       "note": cells[3] if len(cells) > 3 else ""})
-    for share, code in [("A","017091"),("C","017093"),("E","019118")]:
+    def _js(sc):
+        share, code = sc
         try:
             txt = get(f"https://api.fund.eastmoney.com/f10/lsjz?fundCode={code}&pageIndex=1&pageSize=1",
                       headers={"Referer": "https://fundf10.eastmoney.com/"})
             st = json.loads(txt)["Data"]["LSJZList"][0].get("SGZT","")
             paused = "暂停" in st
-            items.append({"category":"纳科","name":f"纳指科技景顺{share}","code":code,
-                          "agency":0 if paused else None,"direct":0 if paused else None,
-                          "paused":paused,"note":f"天天基金申购状态：{st}"})
+            return {"category":"纳科","name":f"纳指科技景顺{share}","code":code,
+                    "agency":0 if paused else None,"direct":0 if paused else None,
+                    "paused":paused,"note":f"天天基金申购状态：{st}"}
         except Exception as e:
             errors.append(f"纳科{code}: {e}")
+            return None
+    with ThreadPoolExecutor(3) as ex:
+        items.extend(x for x in ex.map(_js, [("A","017091"),("C","017093"),("E","019118")]) if x)
     # 去重
     seen, uniq = set(), []
     for it in items:
@@ -289,15 +346,78 @@ def fetch_news(errors):
             content = re.sub(r"<[^>]+>", "", it.get("data", {}).get("content", "")).strip()
             if content:
                 items.append({"source": "金十", "time": it.get("time", "")[5:16],
-                              "title": content[:200], "url": "https://www.jin10.com/"})
-    safe(_jin10, "金十快讯", errors)
-    errors.append("老虎新闻: 无公开接口，未抓取（如实标注）")
+                              "ts": it.get("time", ""), "title": content[:300],
+                              "url": f"https://flash.jin10.com/detail/{it.get('id','')}"})
+
+    def _tiger():
+        # 老虎无公开列表接口：Google News 搜索聚合 itiger.com，标注搜索日期
+        q = urllib.parse.quote("site:itiger.com 美股盘前")
+        txt = None
+        for attempt in range(3):
+            try:
+                txt = get(f"https://news.google.com/rss/search?q={q}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans")
+                break
+            except Exception:
+                if attempt == 2: raise
+                time.sleep(1 + attempt)
+        today = datetime.now(CST).strftime("%m-%d")
+        seen = set()
+        for it in re.findall(r"<item>(.*?)</item>", txt, re.S):
+            tm = re.search(r"<title>(.*?)</title>", it, re.S)
+            lm = re.search(r"<link>(.*?)</link>", it, re.S)
+            dm = re.search(r"<pubDate>(.*?)</pubDate>", it, re.S)
+            ts = ""
+            if dm:
+                try:
+                    from email.utils import parsedate_to_datetime
+                    ts = parsedate_to_datetime(dm.group(1)).astimezone(CST).strftime("%Y-%m-%d %H:%M")
+                except Exception:
+                    pass
+            if not tm: continue
+            title = _html.unescape(re.sub(r"<[^>]+>", "", tm.group(1))).strip()
+            title = re.sub(r"\s*-\s*(老虎证券\s*-\s*)?Tiger Brokers$", "", title)
+            if title in seen or len(title) < 6: continue
+            seen.add(title)
+            items.append({"source": "老虎", "time": f"搜索于 {today}", "ts": ts, "title": title,
+                          "url": _html.unescape(lm.group(1)) if lm else "https://www.itiger.com/hans/news"})
+            if len(seen) >= 8: break
+        if not seen: raise ValueError("搜索聚合无条目")
+
+    def _announcements():
+        # 天天基金公告接口：代表性 QDII 基金最新申购限额相关公告
+        codes = ["019172", "017641", "000834", "539001", "021000", "021778", "270042", "160213"]
+        found, seen = [], set()
+        def _code(code):
+            try:
+                d = json.loads(get(f"https://api.fund.eastmoney.com/f10/JJGG?fundcode={code}&pageIndex=1&pageSize=20&type=0",
+                                   headers={"Referer": "https://fundf10.eastmoney.com/"}))
+                for a in d.get("Data") or []:
+                    title = a.get("TITLE", "")
+                    if any(k in title for k in ["申购", "限额", "暂停", "恢复", "大额"]):
+                        return {"source": "基金公告", "time": a.get("PUBLISHDATEDesc", "")[5:],
+                                "ts": a.get("PUBLISHDATEDesc", ""),
+                                "title": title,
+                                "url": f"https://fundf10.eastmoney.com/jjgg_{code}.html"}
+            except Exception as e:
+                errors.append(f"基金公告{code}: {e}")
+            return None
+        with ThreadPoolExecutor(len(codes)) as ex:
+            for item in ex.map(_code, codes):
+                if item and item["title"] not in seen:
+                    seen.add(item["title"]); found.append(item)
+        found.sort(key=lambda x: x["time"], reverse=True)
+        items.extend(found[:8])
+        if not found: raise ValueError("公告接口无条目")
+    with ThreadPoolExecutor(3) as ex:
+        list(ex.map(lambda f: safe(f[0], f[1], errors),
+                    [(_jin10, "金十快讯"), (_tiger, "老虎新闻搜索聚合"), (_announcements, "基金公告")]))
+    items.sort(key=lambda x: x.get("ts", ""), reverse=True)  # 时间倒序，越新鲜越靠前
     return items
 
 def main():
     errors = []
     now = datetime.now(CST)
-    with ThreadPoolExecutor(6) as ex:
+    with ThreadPoolExecutor(7) as ex:
         futs = {
             "valuation": ex.submit(safe, lambda: fetch_valuation(errors), "估值", errors),
             "fear_greed": ex.submit(fetch_fear_greed, errors),

@@ -11,265 +11,447 @@
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="QDII仪表盘">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:"Smiley Sans";src:local("Smiley Sans"),local("得意黑");font-display:swap}
-:root{--bg:#000;--card:#111;--card2:#1a1a1a;--text:#fff;--muted:#fff;--border:#262626;--pill:#222;--pill-on:#fff;--pill-on-text:#000;--green:#22c55e;--red:#f43f5e;--hover:rgba(255,255,255,.08)}
-[data-theme="light"]{--bg:#fff;--card:#f5f5f5;--card2:#eee;--text:#000;--muted:#000;--border:#e2e2e2;--pill:#e8e8e8;--pill-on:#000;--pill-on-text:#fff;--hover:rgba(0,0,0,.06)}
+:root{--bg:#000;--card:#111;--card2:#1c1c1c;--pill:#232323;--text:#fff;--border:#262626;--hover:rgba(255,255,255,.08);--green:#22c55e;--red:#fb7185;--yellow:#f5b301}
+[data-theme="light"]{--bg:#fff;--card:#f5f5f5;--card2:#ececec;--pill:#e7e7e7;--text:#000;--border:#e0e0e0;--hover:rgba(0,0,0,.06)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:"Microsoft YaHei","PingFang SC",sans-serif;transition:background .4s,color .4s;padding:16px;max-width:1400px;margin:0 auto}
-h1,h2,.title{font-family:"Smiley Sans","Microsoft YaHei",sans-serif;font-weight:400}
-.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:12px;flex-wrap:wrap}
-h1{font-size:28px}
-.icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--card);color:var(--text);cursor:pointer;font-size:18px;transition:transform .25s,background .25s;display:inline-flex;align-items:center;justify-content:center}
+body{background:var(--bg);color:var(--text);font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,sans-serif;padding:20px;max-width:1320px;margin:0 auto;transition:background .4s,color .4s}
+h1,h2,.title,.rule{font-family:"Smiley Sans","得意黑","Microsoft YaHei","PingFang SC",sans-serif;font-weight:400}
+.num{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+button{font-family:inherit;color:var(--text)}
+header{display:flex;justify-content:space-between;align-items:center;margin:4px 4px 18px}
+#updated{font-size:15px}
+.ok{color:var(--green);margin-left:8px}.fail{color:var(--red);margin-left:8px}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:none;background:var(--card2);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .25s,background .25s}
 .icon-btn:hover{transform:scale(1.08);background:var(--hover)}
-.theme-logo{width:22px;height:22px;border-radius:50%;background:linear-gradient(90deg,#fff 50%,#000 50%);border:1px solid #888;transition:transform .5s}
-.grid{display:grid;grid-template-columns:1fr;gap:16px}
+.icon-btn svg{width:22px;height:22px}
+.spin svg{animation:rot .8s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
+.theme-logo{width:24px;height:24px;border-radius:50%;background:linear-gradient(90deg,#fff 50%,#000 50%);border:1px solid #888;transition:transform .5s}
+.grid{display:grid;grid-template-columns:1fr;gap:20px}
 @media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
-.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:18px;height:520px;display:flex;flex-direction:column;overflow:hidden}
-.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px}
-.card-head h2{font-size:22px}
-.scroll{overflow-y:auto;flex:1;scrollbar-gutter:stable;padding-right:4px;
- -webkit-mask-image:linear-gradient(transparent,#000 24px,#000 calc(100% - 24px),transparent);
- mask-image:linear-gradient(transparent,#000 24px,#000 calc(100% - 24px),transparent)}
-.scroll::-webkit-scrollbar{width:8px}
-.scroll::-webkit-scrollbar-thumb{background:#555;border-radius:8px}
-.scroll:hover::-webkit-scrollbar-thumb{background:#888}
-.pill{border:none;background:var(--pill);color:var(--text);padding:7px 16px;border-radius:999px;cursor:pointer;font-size:14px;transition:transform .2s,background .2s,opacity .2s}
+.card{background:var(--card);border-radius:24px;padding:26px;display:flex;flex-direction:column;overflow:hidden;align-self:start;width:100%}
+.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:8px}
+.card-head h2{font-size:22px;white-space:nowrap}
+.head-right{display:flex;align-items:center;gap:10px;font-size:14px;white-space:nowrap}
+.refresh-btn{width:40px;height:40px}
+.scroll-wrap{border-radius:16px;overflow:hidden}
+.scroll{overflow-y:auto;max-height:460px;scrollbar-gutter:stable;padding-right:6px;
+ -webkit-mask-image:linear-gradient(transparent,#000 26px,#000 calc(100% - 26px),transparent);
+ mask-image:linear-gradient(transparent,#000 26px,#000 calc(100% - 26px),transparent)}
+.scroll::-webkit-scrollbar{width:10px}
+.scroll::-webkit-scrollbar-thumb{background:#666;border-radius:99px;border:3px solid transparent;background-clip:padding-box}
+.scroll:hover::-webkit-scrollbar-thumb{background:#999;border-width:1px;background-clip:padding-box}
+.pill{border:none;background:var(--pill);padding:9px 20px;border-radius:999px;cursor:pointer;font-size:15px;transition:transform .2s,background .2s,opacity .2s;white-space:nowrap}
 .pill:hover{transform:scale(1.05);opacity:.85}
-.pill.on{background:var(--pill-on);color:var(--pill-on-text)}
-.row{display:flex;justify-content:space-between;align-items:center;padding:10px 8px;border-bottom:1px solid var(--border);border-radius:12px;transition:background .2s}
-.row:hover{background:var(--hover)}
-.fund-name{font-weight:500}
-.code{font-size:12px;opacity:.75}
-.up{color:var(--green)} .down{color:var(--red)}
-input[type=search]{background:var(--pill);border:none;color:var(--text);border-radius:999px;padding:8px 16px;outline:none;transition:box-shadow .2s}
+.pill.on{background:var(--text);color:var(--bg)}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.controls .spacer{flex:1}
+.search-wrap{position:relative;flex:1;min-width:140px}
+input[type=search]{background:var(--pill);border:none;color:var(--text);border-radius:999px;padding:10px 36px 10px 18px;outline:none;width:100%;font-size:15px;transition:box-shadow .2s,transform .2s}
 input[type=search]:hover,input[type=search]:focus{box-shadow:0 0 0 2px var(--border)}
-select{background:var(--pill);color:var(--text);border:none;border-radius:999px;padding:8px 32px 8px 16px;cursor:pointer}
-select:hover{opacity:.85}
-.controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
-.src-pill{font-size:12px;padding:2px 10px;border-radius:999px;color:#000}
-.src-金十{background:#a8d8f0}.src-老虎{background:#f5c542}.src-基金公告{background:#ccc}
-.modal-mask{position:fixed;inset:0;background:rgba(0,0,0,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:none;align-items:center;justify-content:center;z-index:50}
-.modal-mask.open{display:flex}
-.modal{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px;max-width:min(92vw,440px);max-height:84vh;overflow:auto;animation:pop .3s cubic-bezier(.2,1.4,.4,1);position:relative}
-@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
-.modal .x{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;border:none;background:var(--pill);color:var(--text);cursor:pointer;transition:transform .2s}
-.modal .x:hover{transform:scale(1.15) rotate(90deg)}
-#backTop{position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:#000;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:40}
+.search-x{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;border:none;background:transparent;cursor:pointer;display:none;transition:transform .2s,background .2s}
+.search-x:hover{transform:translateY(-50%) scale(1.2);background:var(--hover)}
+select{background:var(--pill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 14px center;color:var(--text);border:none;border-radius:999px;padding:10px 36px 10px 18px;cursor:pointer;appearance:none;font-size:15px;transition:transform .2s,opacity .2s}
+select:hover{transform:scale(1.04);opacity:.85}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 10px;border-bottom:1px solid var(--border);border-radius:14px;transition:background .2s}
+.row:hover{background:var(--hover)}
+.fund-name{font-weight:500;white-space:nowrap}
+.fund-name small{font-size:12px;opacity:.8;font-weight:400}
+.code{font-size:13px;opacity:.85;margin-top:3px}
+.up{color:var(--green)}.down{color:var(--red)}
+.hold-badge{background:var(--text);color:var(--bg);font-size:11px;padding:2px 9px;border-radius:999px;margin-left:8px;vertical-align:2px}
+.hold-row{background:var(--card2)}
+.premium{color:var(--yellow);font-weight:700;font-size:17px}
+.rank{width:26px;text-align:center;opacity:.9;flex:none}
+.src-pill{font-size:12px;padding:3px 11px;border-radius:999px;color:#000;font-weight:500}
+.src-金十{background:#a8d8f0}.src-老虎{background:#f5c542}.src-基金公告{background:#d4d4d4}
+.news-item{padding:12px 10px;border-bottom:1px solid var(--border);border-radius:14px;transition:background .2s;animation:fadeSlide .35s}
+.news-item:hover{background:var(--hover)}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.news-title{margin-top:8px;line-height:1.55}
+.expand-btn{background:none;border:none;cursor:pointer;padding:4px 8px;border-radius:8px;transition:transform .2s,background .2s}
+.expand-btn:hover{transform:scale(1.06);background:var(--hover)}
+.info-btn{width:24px;height:24px;border-radius:50%;border:1px solid #666;background:none;cursor:pointer;transition:transform .2s,background .2s;flex:none;font-size:13px}
+.info-btn:hover{transform:scale(1.2);background:var(--hover)}
+.foot{margin-top:16px;padding-top:16px;border-top:1px solid var(--border);display:flex;align-items:center;gap:8px}
+.val-big{font-size:58px;line-height:1.1}
+.bar{height:9px;background:linear-gradient(90deg,#444,#ddd);border-radius:99px;position:relative;margin:16px 8px}
+.bar i{position:absolute;top:50%;width:15px;height:15px;border-radius:50%;background:#fff;border:2px solid #888;transform:translate(-50%,-50%)}
+.val-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.val-card{background:var(--card2);border-radius:18px;padding:16px 14px;min-width:0;transition:transform .25s}
+.val-card:hover{transform:scale(1.03)}
+.val-card .num{font-size:30px}
+@media(max-width:560px){.val-cards{grid-template-columns:1fr}.val-big{font-size:46px}}
+.gauge-wrap{text-align:center}
+.hist-row{display:flex;align-items:center;gap:14px;padding:7px 10px;border-radius:14px;transition:background .2s}
+.hist-row:hover{background:var(--hover)}
+.hist-label{width:110px;text-align:left}
+.hist-label small{display:block;font-size:12px}
+.hist-label b{font-size:16px}
+.hist-dots{flex:1;border-bottom:1px dashed #444}
+.hist-circle{width:34px;height:34px;border-radius:50%;border:2px solid #f97316;background:#431407;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+.totals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.total{background:var(--pill);border-radius:999px;padding:11px;text-align:center;font-size:15px}
+.total .num{font-size:19px;font-weight:700}
+.limit-head,.limit-row{display:grid;grid-template-columns:1fr 86px 86px 32px;align-items:center;gap:8px}
+.limit-head{padding:6px 10px;border-bottom:1px solid var(--border);font-size:14px}
+.limit-head span:nth-child(2),.limit-head span:nth-child(3){text-align:center}
+.limit-row{padding:12px 10px;border-bottom:1px solid var(--border);border-radius:14px;transition:background .2s}
+.limit-row:hover{background:var(--hover)}
+.amt{text-align:center}
+.amt-pill{background:var(--pill);border-radius:9px;padding:5px 0;display:block}
+.paused{color:var(--red)}
+canvas#trend{width:100%;height:320px;touch-action:none;cursor:grab;display:block}
+.legend{display:flex;gap:16px;margin:10px 0;font-size:14px}
+table{width:100%;border-collapse:collapse}
+td{padding:5px 4px;text-align:right}
+td:first-child{text-align:left}
+.modal-mask{position:fixed;inset:0;background:rgba(0,0,0,.35);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:none;align-items:center;justify-content:center;z-index:60;opacity:0;transition:opacity .3s}
+.modal-mask.open{display:flex;opacity:1}
+.modal{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:26px;max-width:min(92vw,450px);max-height:84vh;overflow:auto;position:relative;transform:scale(.6);opacity:0;transition:transform .35s cubic-bezier(.2,1.35,.4,1),opacity .3s;line-height:1.7}
+.modal-mask.open .modal{transform:scale(1);opacity:1}
+.modal .x{position:absolute;top:12px;right:12px;width:32px;height:32px;border-radius:50%;border:none;background:var(--pill);cursor:pointer;transition:transform .2s,background .2s}
+.modal .x:hover{transform:scale(1.15) rotate(90deg);background:var(--hover)}
+#overlay{position:fixed;inset:0;z-index:70;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.3);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);opacity:0;transition:opacity .35s}
+#overlay.show{display:flex;opacity:1}
+.progress-card{background:var(--card);border-radius:22px;padding:28px 34px;text-align:center;transform:translateY(16px) scale(.94);transition:transform .35s cubic-bezier(.2,1.3,.4,1);width:min(84vw,340px)}
+#overlay.show .progress-card{transform:none}
+.progress-track{height:8px;background:var(--pill);border-radius:99px;overflow:hidden;margin-top:16px}
+#progressBar{height:100%;width:0;background:var(--text);border-radius:99px;transition:width .25s}
+#backTop{position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid #333;background:#000;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:40}
 #backTop.show{opacity:1;pointer-events:auto}
 #backTop:hover{transform:translateY(-3px) scale(1.08)}
-.val-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.val-card{background:var(--card2);border-radius:16px;padding:16px;transition:transform .25s}
-.val-card:hover{transform:scale(1.03)}
-.bar{height:8px;background:var(--pill);border-radius:99px;position:relative;margin:14px 6px}
-.bar i{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--text);transform:translate(-50%,-50%)}
-.info-btn{width:24px;height:24px;border-radius:50%;border:1px solid var(--border);background:none;color:var(--text);cursor:pointer;transition:transform .2s;flex:none}
-.info-btn:hover{transform:scale(1.2)}
-.totals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px}
-.total{background:var(--card2);border-radius:14px;padding:10px;text-align:center}
-canvas#trend{width:100%;flex:1;touch-action:none;cursor:grab}
-.rule{font-family:"Smiley Sans","Microsoft YaHei",sans-serif;font-size:18px;line-height:1.75;padding:14px 4px;border-bottom:1px solid var(--border)}
-.gauge-wrap{text-align:center}
-.legend span{margin-right:14px}
-table{width:100%;border-collapse:collapse}
-td,th{padding:6px 4px;text-align:right}
-td:first-child,th:first-child{text-align:left}
+.rule{display:flex;gap:22px;font-size:19px;line-height:1.75;padding:18px 6px;border-bottom:1px solid var(--border)}
+.rule .no{font-family:"JetBrains Mono",monospace;font-size:20px;padding-top:2px}
+.source-note{font-size:13px;line-height:1.7;margin-top:18px;opacity:.9}
+a{color:inherit}
 </style>
 </head>
 <body>
 <header>
-  <div><h1>指数投资估值仪表盘</h1><div id="updated" class="num"></div></div>
+  <div id="updated" class="num"></div>
   <div style="display:flex;gap:10px">
     <button class="icon-btn" id="themeBtn" title="黑白切换"><span class="theme-logo" id="themeLogo"></span></button>
-    <button class="icon-btn" id="reloadBtn" title="重新读取 data.json">↻</button>
+    <button class="icon-btn" id="reloadBtn" title="刷新"></button>
   </div>
 </header>
 <div class="grid" id="grid"></div>
 <button id="backTop" title="返回顶部">↑</button>
-<div class="modal-mask" id="mask"><div class="modal"><button class="x" id="modalX">✕</button><div id="modalBody"></div></div></div>
+<div class="modal-mask" id="mask"><div class="modal" id="modal"><button class="x" id="modalX">✕</button><div id="modalBody"></div></div></div>
+<div id="overlay"><div class="progress-card"><div class="title" style="font-size:19px">刷新中</div>
+<div class="progress-track"><div id="progressBar"></div></div><div class="num" id="progressText" style="margin-top:10px">0%</div></div></div>
 <script>
-let D=null;
+let D=null,sectionTime={};
 const $=s=>document.querySelector(s);
-const fmtDate=s=>{if(!s)return"";const m=String(s).match(/(\d{4})-(\d{2})-(\d{2})/);return m?`${+m[2]}.${m[3]}`:s};
+const REFRESH_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round"><path d="M20.5 12a8.5 8.5 0 1 1-2.5-6"/><path d="M21 3v5h-5" stroke-linejoin="round"/></svg>';
+$("#reloadBtn").innerHTML=REFRESH_SVG;
+const fmtDate=s=>{if(!s)return"";const m=String(s).match(/(\d{4})-(\d{2})-(\d{2})/);if(m)return`${+m[2]}.${m[3]}`;
+  const m2=String(s).match(/(\d{2})-(\d{2})/);return m2?`${+m2[1]}.${m2[2]}`:s};
 const cls=v=>v==null?"":v>=0?"up":"down";
 const sign=v=>v==null?"—":(v>=0?"+":"")+v.toFixed(2)+"%";
-function openModal(html){$("#modalBody").innerHTML=html;$("#mask").classList.add("open");document.body.style.overflow="hidden"}
+const updTime=()=>D?.updated_at?D.updated_at.slice(5).replace("-","."):"";
+function openModal(html,ev){$("#modalBody").innerHTML=html;const mask=$("#mask"),modal=$("#modal");
+  if(ev){const r=modal.getBoundingClientRect();modal.style.transformOrigin=`${ev.clientX-innerWidth/2+225}px ${ev.clientY-innerHeight/2+150}px`}
+  mask.classList.add("open");document.body.style.overflow="hidden"}
 function closeModal(){$("#mask").classList.remove("open");document.body.style.overflow=""}
 $("#modalX").onclick=closeModal;$("#mask").onclick=e=>{if(e.target.id==="mask")closeModal()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
-$("#themeBtn").onclick=()=>{const h=document.documentElement;const next=h.dataset.theme==="dark"?"light":"dark";h.dataset.theme=next;localStorage.theme=next;$("#themeLogo").style.transform=next==="light"?"rotate(180deg)":"";drawTrend()};
-if(localStorage.theme){document.documentElement.dataset.theme=localStorage.theme}
-$("#reloadBtn").onclick=()=>load(true);
+$("#themeBtn").onclick=()=>{const h=document.documentElement;const next=h.dataset.theme==="dark"?"light":"dark";
+  h.dataset.theme=next;localStorage.theme=next;$("#themeLogo").style.transform=next==="light"?"rotate(180deg)":"";drawTrend()};
+if(localStorage.theme){document.documentElement.dataset.theme=localStorage.theme;
+  if(localStorage.theme==="light")$("#themeLogo").style.transform="rotate(180deg)"}
 addEventListener("scroll",()=>$("#backTop").classList.toggle("show",scrollY>400),{passive:true});
 $("#backTop").onclick=()=>scrollTo({top:0,behavior:"smooth"});
 
-function card(title,body,id){return `<section class="card" id="${id||""}"><div class="card-head"><h2>${title}</h2></div>${body}</section>`}
+async function refreshWithOverlay(section){
+  const ov=$("#overlay"),bar=$("#progressBar"),txt=$("#progressText");
+  ov.classList.add("show");let p=0;
+  const timer=setInterval(()=>{p=Math.min(92,p+Math.random()*16);bar.style.width=p+"%";txt.textContent=Math.round(p)+"%"},160);
+  let ok=true;
+  try{const r=await fetch("data.json?t="+Date.now());if(!r.ok)throw 0;D=await r.json()}catch(e){ok=false}
+  clearInterval(timer);bar.style.width="100%";txt.textContent="100%";
+  if(section)sectionTime[section]=updTime();
+  render(ok);
+  setTimeout(()=>{ov.classList.remove("show");bar.style.width="0"},380);
+}
+$("#reloadBtn").onclick=()=>refreshWithOverlay();
+
+function card(title,body,id,extraHead){
+  return `<section class="card"><div class="card-head"><h2>${title}</h2>
+  <div class="head-right">${extraHead||""}<span class="num">${sectionTime[id]||updTime()}</span>
+  <button class="icon-btn refresh-btn" data-refresh="${id}" title="刷新本板块">${REFRESH_SVG}</button></div></div>${body}</section>`}
+function searchBox(id,ph){return `<div class="search-wrap"><input type="search" id="${id}" placeholder="${ph}">
+  <button class="search-x" data-clear="${id}">✕</button></div>`}
+function bindSearchX(){document.querySelectorAll("[data-clear]").forEach(b=>{
+  const inp=document.getElementById(b.dataset.clear);
+  inp.addEventListener("input",()=>b.style.display=inp.value?"block":"none");
+  b.onclick=()=>{inp.value="";b.style.display="none";inp.dispatchEvent(new Event("input"));inp.focus()}})}
 
 function gauge(v){
-  const zones=[[0,25,"EXTREME FEAR","#dc2626"],[25,45,"FEAR","#f97316"],[45,56,"NEUTRAL","#eab308"],[56,75,"GREED","#22c55e"],[75,100,"EXTREME GREED","#0d9488"]];
-  const cx=160,cy=150,r=120;let paths="";
+  const zones=[[0,25,"EXTREME FEAR","#b91c1c"],[25,45,"FEAR","#c2410c"],[45,56,"NEUTRAL","#a16207"],[56,75,"GREED","#15803d"],[75,100,"EXTREME GREED","#0f766e"]];
+  const cx=190,cy=185,r=150,ri=88;let paths="";
   for(const[a,b,label,color]of zones){
     const a1=Math.PI-(a/100)*Math.PI,a2=Math.PI-(b/100)*Math.PI;
-    const active=v>=a&&v<b||(b===100&&v===100);
-    const rr=active?r+10:r;
-    paths+=`<path d="M ${cx+rr*Math.cos(a1)} ${cy-rr*Math.sin(a1)} A ${rr} ${rr} 0 0 1 ${cx+rr*Math.cos(a2)} ${cy-rr*Math.sin(a2)} L ${cx+70*Math.cos(a2)} ${cy-70*Math.sin(a2)} A 70 70 0 0 0 ${cx+70*Math.cos(a1)} ${cy-70*Math.sin(a1)} Z" fill="${active?color:"#3a3a3a"}" stroke="${active?color:"none"}" stroke-width="2"/>`;
-    const mid=(a1+a2)/2,tx=cx+95*Math.cos(mid),ty=cy-95*Math.sin(mid);
-    paths+=`<text x="${tx}" y="${ty}" fill="#fff" font-size="10" text-anchor="middle" transform="rotate(${90-mid*180/Math.PI} ${tx} ${ty})">${label}</text>`;
+    const active=(v>=a&&v<b)||(b===100&&v===100),rr=active?r+14:r;
+    const P=(rad,ang)=>`${(cx+rad*Math.cos(ang)).toFixed(1)} ${(cy-rad*Math.sin(ang)).toFixed(1)}`;
+    paths+=`<path d="M ${P(rr,a1)} A ${rr} ${rr} 0 0 1 ${P(rr,a2)} L ${P(ri,a2)} A ${ri} ${ri} 0 0 0 ${P(ri,a1)} Z"
+      fill="${active?color:"#2e2e2e"}" stroke="${active?"#fb923c":"#111"}" stroke-width="${active?2.5:1.5}"/>`;
+    const mid=(a1+a2)/2,tx=cx+119*Math.cos(mid),ty=cy-119*Math.sin(mid);
+    const rot=90-mid*180/Math.PI;
+    const words=label.split(" ");
+    paths+=words.map((w,i)=>`<text x="${tx}" y="${ty+(i-(words.length-1)/2)*13}" fill="#fff" font-size="12" font-weight="700"
+      letter-spacing=".5" text-anchor="middle" font-family="JetBrains Mono,monospace"
+      transform="rotate(${rot} ${tx} ${ty})">${w}</text>`).join("");
   }
+  let ticks="";
+  for(let i=0;i<=20;i++){const ang=Math.PI-(i/20)*Math.PI;
+    ticks+=`<circle cx="${cx+76*Math.cos(ang)}" cy="${cy-76*Math.sin(ang)}" r="1.6" fill="#aaa"/>`}
+  [0,25,50,75,100].forEach(n=>{const ang=Math.PI-(n/100)*Math.PI;
+    ticks+=`<text x="${cx+62*Math.cos(ang)}" y="${cy-62*Math.sin(ang)+4}" fill="currentColor" font-size="13"
+      text-anchor="middle" font-family="JetBrains Mono,monospace">${n}</text>`});
   const na=Math.PI-(v/100)*Math.PI;
-  const fs=v<10?44:v>=100?29:38;
-  return `<svg viewBox="0 0 320 190" width="100%">${paths}
-    <line x1="${cx+55*Math.cos(na)}" y1="${cy-55*Math.sin(na)}" x2="${cx+105*Math.cos(na)}" y2="${cy-105*Math.sin(na)}" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
-    <text x="${cx}" y="${cy+8}" text-anchor="middle" font-size="${fs}" fill="currentColor" class="num">${v}</text></svg>`;
+  const tip=`${cx+112*Math.cos(na)},${cy-112*Math.sin(na)}`;
+  const b1=`${cx+44*Math.cos(na+.045)},${cy-44*Math.sin(na+.045)}`;
+  const b2=`${cx+44*Math.cos(na-.045)},${cy-44*Math.sin(na-.045)}`;
+  const fs=v<10?46:v>=100?30:42;
+  return `<svg viewBox="0 0 380 225" width="100%" style="max-width:430px">${paths}${ticks}
+    <polygon points="${tip} ${b1} ${b2}" fill="currentColor"/>
+    <circle cx="${cx}" cy="${cy}" r="40" fill="none" stroke="#444" stroke-width="1.5"/>
+    <text x="${cx}" y="${cy+fs*.36}" text-anchor="middle" font-size="${fs}" font-weight="700"
+      fill="currentColor" font-family="JetBrains Mono,monospace">${v}</text></svg>`;
 }
+const ratingName=v=>v<25?"Extreme Fear":v<45?"Fear":v<56?"Neutral":v<75?"Greed":"Extreme Greed";
 
-function render(){
-  $("#updated").textContent=D.updated_at?D.updated_at.slice(5).replace("-",".")+" 更新":"";
-  const fg=D.fear_greed, val=D.valuation;
-  let html="";
-  html+=card("CNN 恐慌贪婪指数", fg?`<div class="gauge-wrap">${gauge(fg.value)}
-    <div>${fmtDate(fg.date)} · 来源 ${fg.source}</div>
-    ${fg.previous_close!=null?`<div class="row"><span>Previous close</span><b class="num">${fg.previous_close}</b></div>
-    <div class="row"><span>1 week ago</span><b class="num">${fg.week_ago??"—"}</b></div>
-    <div class="row"><span>1 month ago</span><b class="num">${fg.month_ago??"—"}</b></div>
-    <div class="row"><span>1 year ago</span><b class="num">${fg.year_ago??"—"}</b></div>`:""}
-    </div>`:"<p>暂无数据</p>");
-  html+=card("指数估值", val?`<div class="val-cards">${Object.entries(val.items).map(([n,i])=>`
-    <div class="val-card"><div class="fund-name">${n}${n==="半导体"?' <small>SOXX 口径</small>':n==="信息科技"?' <small>板块口径</small>':""}</div>
-    <div class="num" style="font-size:34px">${i.pe.toFixed(2)}<small>×</small></div>
-    <div class="bar"><i style="left:${Math.min(98,Math.max(2,i.percentile))}%"></i></div>
-    <div>5年分位 <span class="num">${i.percentile}%</span></div>
-    <div>中位 <span class="num">${i.median.toFixed(2)}×</span></div></div>`).join("")}</div>
-    <p style="margin-top:12px">${fmtDate(val.date)} · 来源 Dollar Liquidity
-    <button class="info-btn" onclick="openModal('<h3>什么是远期市盈率</h3><p>股价除以未来12个月预期盈利。越低越便宜，分位越低越处在近五年低位。</p>')">i</button></p>`:"<p>暂无数据</p>");
-  html+=card("新闻",`<div class="controls" id="newsTabs">${["全部","金十","老虎","基金公告"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-src="${t}">${t}</button>`).join("")}</div>
-    <div class="scroll" id="newsList"></div>`);
-  html+=card("QDII 场内溢价排行",`<div class="controls" id="premCats">${["纳指","标普","美国50","道指","纳科"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-cat="${t}">${t}</button>`).join("")}
-    <input type="search" id="premSearch" placeholder="搜索">
-    <select id="premSort"><option value="asc">筛选：低→高</option><option value="desc">筛选：高→低</option></select></div>
-    <div class="scroll" id="premList"></div>`);
+function render(ok=true){
+  $("#updated").innerHTML=`${updTime()}<span class="${ok?"ok":"fail"}">${ok?"刷新成功":"刷新失败"}</span>`;
+  const fg=D.fear_greed,val=D.valuation;let html="";
+  const hist=fg&&fg.previous_close!=null?[["Previous close",fg.previous_close],["1 week ago",fg.week_ago],
+    ["1 month ago",fg.month_ago],["1 year ago",fg.year_ago]]:[];
+  html+=card("CNN 恐慌贪婪指数",fg?`<div class="gauge-wrap">${gauge(fg.value)}</div>
+    ${hist.map(([l,v])=>`<div class="hist-row"><div class="hist-label"><small>${l}</small><b>${ratingName(v)}</b></div>
+      <div class="hist-dots"></div><div class="hist-circle num">${v}</div></div>`).join("")}
+    <div class="foot">区间含义 <button class="info-btn" onclick="openModal('<h3>区间含义</h3><p>0–25 极度恐惧，25–45 恐惧，45–56 中性，56–75 贪婪，75–100 极度贪婪。越恐惧通常越便宜，越贪婪越要小心追高。</p><p>${fmtDate(fg.date)} · 来源 ${fg.source}</p>',event)">i</button></div>`
+    :"<p>暂无数据</p>","fear");
+  const nas=val?.items?.["纳指100"];
+  const small=["标普500","半导体","信息科技"].filter(n=>val?.items?.[n]);
+  html+=card("指数估值",val&&nas?`
+    <div>纳指100 · 远期市盈率</div>
+    <div class="num val-big">${nas.pe.toFixed(2)}<small style="font-size:26px">×</small></div>
+    <div>5年分位 <span class="num">${nas.percentile}%</span></div>
+    <div class="bar"><i style="left:${Math.min(98,Math.max(2,nas.percentile))}%"></i></div>
+    <div>盈利收益率 <span class="num">${(nas.earnings_yield??100/nas.pe).toFixed(2)}%</span> · 5年中位 <span class="num">${nas.median.toFixed(2)}×</span>${nas.change!=null?` · 较前日 <span class="num">${nas.change>0?"+":""}${nas.change.toFixed(2)}</span>`:""}</div>
+    <div style="margin-top:5px">${fmtDate(val.date)} · 来源 <u>Dollar Liquidity</u></div>
+    <div class="val-cards">${small.map(n=>{const i=val.items[n];return `<div class="val-card">
+      <div class="fund-name">${n}${n==="半导体"?' <small>SOXX 口径</small>':n==="信息科技"?' <small>板块口径</small>':""}</div>
+      <div class="num">${i.pe.toFixed(2)}<small style="font-size:16px">×</small></div>
+      <div class="bar"><i style="left:${Math.min(98,Math.max(2,i.percentile))}%"></i></div>
+      <div>5年分位 <span class="num">${i.percentile}%</span></div>
+      <div>中位 <span class="num">${i.median.toFixed(2)}×</span></div></div>`}).join("")}</div>
+    <div class="foot">什么是远期市盈率 <button class="info-btn" onclick="openModal('<h3>什么是远期市盈率</h3><p>股价除以未来12个月预期盈利。越低越便宜；5年分位越低，越处在近五年低位。半导体为 SOXX 口径，信息科技为板块口径（不是 VGT）。</p>',event)">i</button></div>`
+    :"<p>暂无数据</p>","valuation");
+  html+=card("新闻",`<div class="controls" id="newsTabs">${["全部","金十","老虎","基金公告"].map((t,i)=>
+    `<button class="pill ${i==0?"on":""}" data-src="${t}">${t}</button>`).join("")}</div>
+    <div class="scroll-wrap"><div class="scroll" id="newsList"></div></div>`,"news");
+  html+=card("QDII 场内溢价排行",`<div class="controls" id="premCats" style="flex-wrap:nowrap;overflow-x:auto">
+    ${["纳指","标普","美国50","道指","纳科"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-cat="${t}" style="flex:1">${t}</button>`).join("")}</div>
+    <div class="controls">${searchBox("premSearch","搜名称/代码")}
+    <select id="premSort"><option value="asc">筛选</option><option value="desc">筛选：高→低</option></select></div>
+    <div class="scroll-wrap"><div class="scroll" id="premList"></div></div>`,"premium");
   html+=card("场外 QDII 申购额度",`<div class="totals">
-    <div class="total"><span class="num" style="font-size:22px">${D.limits_totals.agency} 元/日</span> 支付宝</div>
-    <div class="total"><span class="num" style="font-size:22px">${D.limits_totals.direct} 元/日</span> 基金公司直销</div></div>
-    <div class="controls" id="limitCats">${["全部","纳指","标普","纳科"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-cat="${t}">${t}</button>`).join("")}
-    <button class="pill" data-chan="agency">支付宝</button><button class="pill" data-chan="direct">直销</button>
-    <input type="search" id="limitSearch" placeholder="搜索">
-    <button class="info-btn" onclick="openModal('<h3>注意事项</h3><p>只包含普通人可用人民币申购的纯指数份额，不包含投顾专用T类、美元份额、等权等风味基金。支付宝为代销口径。</p>')">i</button></div>
-    <div class="scroll" id="limitList"></div><div>日报 ${fmtDate(D.limits?.date)}</div>`);
+    <div class="total"><span class="num">${D.limits_totals.agency}元/日</span> 支付宝</div>
+    <div class="total"><span class="num">${D.limits_totals.direct}元/日</span> 基金公司直销</div></div>
+    <div class="controls" id="limitCats">${["全部","纳指","标普","纳科"].map((t,i)=>
+      `<button class="pill ${i==0?"on":""}" data-cat="${t}">${t}</button>`).join("")}<span class="spacer"></span>
+      <button class="pill" data-chan="agency">支付宝</button><button class="pill" data-chan="direct">直销</button>
+      <button class="pill" id="limitReset" style="display:none" title="恢复全部">✕</button></div>
+    <div class="controls">${searchBox("limitSearch","搜名称/代码")}
+      <select id="limitSort"><option value="max">筛选</option><option value="agency">支付宝高→低</option><option value="direct">直销高→低</option></select>
+      <span>注意事项</span><button class="info-btn" onclick="openModal('<h3>注意事项</h3><p>只包含普通人可用人民币申购的纯指数份额，不包含投顾专用T类、美元份额、等权等风味基金。支付宝为代销口径，个别基金未在支付宝上架或另有限额。</p>',event)">i</button></div>
+    <div class="limit-head"><span id="limitCount">基金</span><span>支付宝</span><span>直销</span><span></span></div>
+    <div class="scroll-wrap"><div class="scroll" id="limitList" style="max-height:400px"></div></div>`,"limits");
   html+=card("近一年走势",`<canvas id="trend"></canvas>
-    <div class="legend"><span style="color:#fff">● QQQ</span><span style="color:#9ca3af">● SPY</span><span style="color:#f59e0b">● DIA</span><span style="color:#38bdf8">● VGT</span></div>
-    <div id="trendStats"></div><div>起点=100 · 双指缩放 · 拖动查看</div>`);
-  html+=card("关注标的",`<div class="controls" id="watchTabs">${["ETF","个股"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-g="${t}">${t}</button>`).join("")}
-    <span>绿涨红跌</span></div><div class="scroll" id="watchList"></div>`);
-  html+=card("我的定投规则 🐳",`<div class="scroll">
-    <div class="rule">只买指数基金，长期定投，不碰个股。</div>
-    <div class="rule">持仓：纳指100博时（场内）、美国50易方达（场内）、支付宝场外纳指100。</div>
-    <div class="rule">新钱只买场外限额基金；已有场内仓位不卖——溢价是结构性的，卖了难低溢价买回，持有的是稀缺通道。</div>
-    <div class="rule">估值分位、溢价、恐慌指数只作定投节奏参考，不做短线买卖信号。</div>
-    <p style="margin-top:16px">数据来源：Dollar Liquidity（估值）、CNN（恐慌贪婪）、腾讯/天天基金（溢价）、QDII额度日报（场外额度）、金十数据（新闻）。仅供参考，不构成投资建议。</p>
-    ${D.errors?.length?`<p style="margin-top:10px">本次缺失：${D.errors.join("；")}</p>`:""}
-    </div>`);
+    <div class="legend"><span>● QQQ</span><span style="color:#9ca3af">● SPY</span>
+    <span style="color:#f59e0b">● DIA</span><span style="color:#38bdf8">● VGT</span></div>
+    <div id="trendStats"></div><div id="trendFoot" style="margin-top:8px"></div>`,"trend",`<span>起点=100</span>`);
+  html+=card("关注标的",`<div class="controls" id="watchTabs">
+    <button class="pill on" data-g="ETF">ETF</button><button class="pill" data-g="个股">个股</button>
+    <button class="pill" id="watchSort">按涨跌排</button>${searchBox("watchSearch","搜索")}</div>
+    <div class="scroll-wrap"><div class="scroll" id="watchList"></div></div>`,"watch",`<span>绿涨红跌</span>`);
+  html+=`<section class="card"><div class="card-head"><h2>我的定投规则 🐳</h2></div>
+    ${["只买指数基金，长期定投，不碰个股。",
+       "持仓：纳指100博时（场内）、美国50易方达（场内）、支付宝场外纳指100。",
+       "新钱只买场外限额基金；已有场内仓位不卖——溢价是结构性的，卖了难低溢价买回，持有的是稀缺通道。",
+       "估值分位、溢价、恐慌指数只作定投节奏参考，不做短线买卖信号。"]
+      .map((r,i)=>`<div class="rule"><span class="no">${i+1}</span><span>${r}</span></div>`).join("")}
+    <p class="source-note">数据来源：Dollar Liquidity（估值）、CNN（恐慌贪婪）、腾讯行情与天天基金（QDII 场内价与净值）、QDII额度日报（场外代销/直销额度）、金十数据与老虎证券（新闻）。仅供参考，不构成投资建议。</p>
+    ${D.errors?.length?`<p class="source-note">本次缺失：${D.errors.join("；")}</p>`:""}</section>`;
   $("#grid").innerHTML=html;
-  bindNews();bindPremium();bindLimits();bindWatch();initTrend();
+  document.querySelectorAll("[data-refresh]").forEach(b=>b.onclick=()=>refreshWithOverlay(b.dataset.refresh));
+  bindSearchX();bindNews();bindPremium();bindLimits();bindWatch();initTrend();
 }
 
-function bindTabs(id,fn){document.querySelectorAll(`#${id} .pill`).forEach(b=>b.onclick=()=>{document.querySelectorAll(`#${id} .pill`).forEach(x=>x.classList.remove("on"));b.classList.add("on");fn(b)})}
+function bindTabs(id,fn){document.querySelectorAll(`#${id} .pill[data-src],#${id} .pill[data-cat],#${id} .pill[data-g]`)
+  .forEach(b=>b.onclick=()=>{b.parentElement.querySelectorAll(".pill").forEach(x=>x.classList.remove("on"));
+  b.classList.add("on");fn(b)})}
 function bindNews(){
-  const draw=src=>{$("#newsList").innerHTML=(D.news||[]).filter(n=>src==="全部"||n.source===src)
-    .map(n=>`<div class="row" style="align-items:flex-start"><div><span class="src-pill src-${n.source}">${n.source}</span>
-    <span class="num">${fmtDate(n.time)} ${n.time?.slice(11,16)||""}</span><div>${n.title}</div></div></div>`).join("")||"<p>暂无</p>"};
+  const draw=src=>{
+    const items=(D.news||[]).filter(n=>src==="全部"||n.source===src)
+      .sort((a,b)=>(b.ts||"").localeCompare(a.ts||""));
+    $("#newsList").innerHTML=items.map((n,i)=>`<div class="news-item">
+      <span class="src-pill src-${n.source}">${n.source}</span>
+      <span class="num" style="margin-left:8px">${n.time?.startsWith("搜索")?n.time.replace(/(\d+)-(\d+)/,(m,a,b)=>`搜索于 ${+a}.${b}`):fmtDate(n.time)+(n.time?.length>10?" "+n.time.slice(11,16):"")}</span>
+      <div class="news-title"><a href="${n.url}" target="_blank" rel="noopener" style="text-decoration:none">${n.title.length>90?n.title.slice(0,90)+"…":n.title}</a></div>
+      ${n.title.length>90?`<button class="expand-btn" data-i="${i}">▸ 展开</button>`:""}</div>`).join("")||"<p>暂无</p>";
+    document.querySelectorAll(".expand-btn").forEach(b=>b.onclick=()=>{
+      const n=items[+b.dataset.i],box=b.previousElementSibling,open=b.textContent.includes("收起");
+      box.textContent=open?n.title.slice(0,90)+"…":n.title;b.textContent=open?"▸ 展开":"▾ 收起"})};
   draw("全部");bindTabs("newsTabs",b=>draw(b.dataset.src));
 }
 function bindPremium(){
   let cat="纳指";
   const draw=()=>{const q=$("#premSearch").value,asc=$("#premSort").value==="asc";
-    const items=(D.premium||[]).filter(i=>i.category===cat&&i.name.includes(q))
+    const items=(D.premium||[]).filter(i=>i.category===cat&&(i.name.includes(q)||i.code.includes(q)))
       .sort((a,b)=>asc?(a.premium??99)-(b.premium??99):(b.premium??-99)-(a.premium??-99));
-    $("#premList").innerHTML=items.map(i=>`<div class="row"><div><div class="fund-name">${i.name} ${i.hold?"· 持有":""}</div>
+    $("#premList").innerHTML=items.map((i,idx)=>`<div class="row ${i.hold?"hold-row":""}">
+      <span class="rank num">${idx+1}</span>
+      <div style="flex:1;min-width:0"><div class="fund-name">${i.name}${i.hold?'<span class="hold-badge">持有</span>':""}</div>
       <div class="code num">${i.code} • ${i.nav??"—"} • <span class="${cls(i.change_pct)}">${sign(i.change_pct)}</span></div></div>
-      <b class="num ${i.premium>10?"down":""}">${i.premium==null?"—":"+"+i.premium.toFixed(2)+"%"}</b></div>`).join("")||"<p>暂无</p>"};
+      <b class="num premium">${i.premium==null?"—":"+"+i.premium.toFixed(2)+"%"}</b></div>`).join("")||"<p>暂无</p>"};
   draw();bindTabs("premCats",b=>{cat=b.dataset.cat;draw()});
   $("#premSearch").oninput=draw;$("#premSort").onchange=draw;
 }
 function bindLimits(){
   let cat="全部",chan=null;
-  const draw=()=>{const q=$("#limitSearch").value;
-    let items=(D.limits?.items||[]).filter(i=>(cat==="全部"||i.category===cat)&&i.name.includes(q));
+  const amt=(v,pill)=>v==null||v===0?'<span class="paused">暂停</span>'
+    :pill?`<span class="amt-pill num">${v}元</span>`:`<span class="num">${v}元</span>`;
+  const draw=()=>{const q=$("#limitSearch").value,sort=$("#limitSort").value;
+    let items=(D.limits?.items||[]).filter(i=>(cat==="全部"||i.category===cat)&&(i.name.includes(q)||i.code.includes(q)));
     if(chan)items=items.filter(i=>(i[chan]||0)>0);
-    items.sort((a,b)=>Math.max(b.agency||0,b.direct||0)-Math.max(a.agency||0,a.direct||0));
-    const amt=v=>v==null?"—":v===0?"暂停":v+"元";
-    $("#limitList").innerHTML=items.map((i,idx)=>`<div class="row"><div><div class="fund-name">${i.name}</div>
-      <div class="code num">${i.code}</div></div>
-      ${chan?`<b class="num">${amt(i[chan])}</b>`:`<span class="num">${amt(i.agency)}</span><span class="num">${amt(i.direct)}</span>`}
+    const key=sort==="agency"?"agency":sort==="direct"?"direct":null;
+    items.sort((a,b)=>key?(b[key]||0)-(a[key]||0)
+      :Math.max(b.agency||0,b.direct||0)-Math.max(a.agency||0,a.direct||0)||(b.agency||0)-(a.agency||0));
+    $("#limitCount").textContent=`基金 ${items.length} 只`;
+    $("#limitList").innerHTML=items.map((i,idx)=>`<div class="limit-row">
+      <div style="min-width:0"><div class="fund-name">${i.name}</div><div class="code num">${i.code}</div></div>
+      <div class="amt">${chan==="direct"?"—":amt(i.agency)}</div>
+      <div class="amt">${chan==="agency"?"—":amt(i.direct,true)}</div>
       <button class="info-btn" data-i="${idx}">i</button></div>`).join("")||"<p>暂无</p>";
-    document.querySelectorAll("#limitList .info-btn").forEach(b=>b.onclick=()=>{const i=items[+b.dataset.i];
-      openModal(`<h3>${i.name}</h3><p>代销（第三方平台）：${amt(i.agency)}</p><p>直销（官网/APP）：${amt(i.direct)}</p><p>${i.note||""}</p><p>日报 ${fmtDate(D.limits.date)}</p>`)})};
+    document.querySelectorAll("#limitList .info-btn").forEach(b=>b.onclick=ev=>{const i=items[+b.dataset.i];
+      const t=v=>v==null||v===0?"暂停":v+"元/日";
+      openModal(`<h3>${i.name}</h3><p>代销（第三方平台）：${t(i.agency)}</p><p>直销（官网/APP）：${t(i.direct)}</p>
+      <p>${i.note||""}</p><p>日报 ${fmtDate(D.limits.date)}</p>`,ev)})};
   draw();
-  document.querySelectorAll("#limitCats .pill").forEach(b=>b.onclick=()=>{
-    if(b.dataset.cat){cat=b.dataset.cat;document.querySelectorAll("#limitCats [data-cat]").forEach(x=>x.classList.toggle("on",x===b))}
-    else{chan=chan===b.dataset.chan?null:b.dataset.chan;b.classList.toggle("on",!!chan);
-      document.querySelectorAll("#limitCats [data-chan]").forEach(x=>{if(x!==b)x.classList.remove("on")})}
-    draw()});
-  $("#limitSearch").oninput=draw;
+  document.querySelectorAll("#limitCats [data-cat]").forEach(b=>b.onclick=()=>{
+    cat=b.dataset.cat;document.querySelectorAll("#limitCats [data-cat]").forEach(x=>x.classList.toggle("on",x===b));draw()});
+  document.querySelectorAll("#limitCats [data-chan]").forEach(b=>b.onclick=()=>{
+    chan=chan===b.dataset.chan?null:b.dataset.chan;
+    document.querySelectorAll("#limitCats [data-chan]").forEach(x=>x.classList.toggle("on",x.dataset.chan===chan));
+    $("#limitReset").style.display=chan?"":"none";draw()});
+  $("#limitReset").onclick=()=>{chan=null;cat="全部";
+    document.querySelectorAll("#limitCats .pill").forEach(x=>x.classList.toggle("on",x.dataset.cat==="全部"));
+    $("#limitReset").style.display="none";draw()};
+  $("#limitSearch").oninput=draw;$("#limitSort").onchange=draw;
 }
 function bindWatch(){
-  const draw=g=>{$("#watchList").innerHTML=(D.watchlist||[]).filter(i=>i.group===g).map(i=>
-    `<div class="row"><div><div class="fund-name">${i.name}</div><div class="code num">${i.code}</div></div>
-    <span class="num">${i.price??"暂无数据"}</span><span class="num ${cls(i.change_pct)}">${sign(i.change_pct)}</span></div>`).join("")};
-  draw("ETF");bindTabs("watchTabs",b=>draw(b.dataset.g));
+  let group="ETF",sorted=false;
+  const draw=()=>{const q=$("#watchSearch").value.toLowerCase();
+    let items=(D.watchlist||[]).filter(i=>i.group===group&&(i.name.includes(q)||i.code.toLowerCase().includes(q)));
+    if(sorted)items=[...items].sort((a,b)=>(b.change_pct??-99)-(a.change_pct??-99));
+    $("#watchList").innerHTML=items.map(i=>`<div class="row">
+      <div style="flex:1"><div class="fund-name">${i.name}</div><div class="code num">${i.code}</div></div>
+      <span class="num" style="width:90px;text-align:right">${i.price??"暂无数据"}</span>
+      <span class="num ${cls(i.change_pct)}" style="width:84px;text-align:right">${sign(i.change_pct)}</span></div>`).join("")||"<p>暂无</p>"};
+  draw();
+  document.querySelectorAll("#watchTabs [data-g]").forEach(b=>b.onclick=()=>{
+    group=b.dataset.g;document.querySelectorAll("#watchTabs [data-g]").forEach(x=>x.classList.toggle("on",x===b));draw()});
+  $("#watchSort").onclick=e=>{sorted=!sorted;e.target.classList.toggle("on",sorted);draw()};
+  $("#watchSearch").oninput=draw;
 }
 
-/* 走势图：Canvas 自绘，滚轮/双指缩放、拖动平移、悬停十字线 */
-let view={start:0,end:1},hoverIdx=null;
+/* 走势图 */
+let view={start:0,end:1},hoverIdx=null,hoverClosed=false;
 const COLORS={QQQ:"#ffffff",SPY:"#9ca3af",DIA:"#f59e0b",VGT:"#38bdf8"};
-function trendData(){return D?.trend||{}}
 function drawTrend(){
-  const c=$("#trend");if(!c)return;
-  const dpr=devicePixelRatio||1,W=c.clientWidth,H=c.clientHeight||260;
+  const c=$("#trend");if(!c||!D)return;
+  const series=D.trend||{},codes=["QQQ","SPY","DIA","VGT"].filter(k=>series[k]?.length);
+  if(!codes.length)return;
+  const dpr=devicePixelRatio||1,W=c.clientWidth,H=c.clientHeight||320;
   c.width=W*dpr;c.height=H*dpr;const x=c.getContext("2d");x.scale(dpr,dpr);
-  const series=trendData(),codes=Object.keys(series);if(!codes.length)return;
   const n=Math.max(...codes.map(k=>series[k].length));
   const i0=Math.floor(view.start*(n-1)),i1=Math.ceil(view.end*(n-1));
   let lo=1e9,hi=-1e9;
   codes.forEach(k=>series[k].slice(i0,i1+1).forEach(p=>{lo=Math.min(lo,p.value);hi=Math.max(hi,p.value)}));
-  const pad=(hi-lo)*.08||1;lo-=pad;hi+=pad;
-  const X=i=>40+(i-i0)/Math.max(1,i1-i0)*(W-60),Y=v=>H-30-(v-lo)/(hi-lo)*(H-50);
-  x.strokeStyle="rgba(128,128,128,.3)";x.fillStyle=getComputedStyle(document.body).color;x.font="11px JetBrains Mono";
-  [lo,(lo+hi)/2,hi].forEach(v=>{x.beginPath();x.moveTo(40,Y(v));x.lineTo(W-20,Y(v));x.stroke();x.fillText(v.toFixed(0),8,Y(v)+4)});
-  codes.forEach(k=>{x.strokeStyle=COLORS[k];x.lineWidth=2;x.beginPath();
-    series[k].forEach((p,i)=>{if(i<i0||i>i1)return;i===i0?x.moveTo(X(i),Y(p.value)):x.lineTo(X(i),Y(p.value))});x.stroke()});
-  const first=series[codes[0]][i0],last=series[codes[0]][i1];
-  x.fillText(fmtDate(first?.date),40,H-8);x.fillText(fmtDate(last?.date),W-60,H-8);
-  if(hoverIdx!=null&&hoverIdx>=i0&&hoverIdx<=i1){
-    x.strokeStyle="rgba(128,128,128,.6)";x.beginPath();x.moveTo(X(hoverIdx),10);x.lineTo(X(hoverIdx),H-30);x.stroke();
-    const lines=codes.map(k=>`${k} ${series[k][hoverIdx]?.value??"—"}`);
-    x.fillStyle=document.documentElement.dataset.theme==="dark"?"#222":"#fff";
-    x.fillRect(Math.min(X(hoverIdx)+8,W-120),14,112,20+lines.length*16);
+  const pad=(hi-lo)*.1||1;lo-=pad;hi+=pad;
+  const X=i=>44+(i-i0)/Math.max(1,i1-i0)*(W-64),Y=v=>H-34-(v-lo)/(hi-lo)*(H-54);
+  x.font="12px JetBrains Mono";x.fillStyle=getComputedStyle(document.body).color;
+  [0,.33,.66,1].forEach(f=>{const v=lo+(hi-lo)*f;
+    x.strokeStyle="rgba(128,128,128,.25)";x.setLineDash([4,4]);
+    x.beginPath();x.moveTo(44,Y(v));x.lineTo(W-20,Y(v));x.stroke();x.setLineDash([]);
+    x.fillText(Math.round(v),10,Y(v)+4)});
+  for(let j=0;j<5;j++){const i=Math.round(i0+(i1-i0)*j/4);
+    x.fillText(fmtDate(series[codes[0]][i]?.date),X(i)-16,H-10)}
+  codes.forEach(k=>{
+    x.strokeStyle=k==="QQQ"&&document.documentElement.dataset.theme==="light"?"#000":COLORS[k];
+    x.lineWidth=2.2;x.setLineDash(k==="SPY"?[6,5]:[]);x.beginPath();
+    const pts=series[k].map((p,i)=>[X(i),Y(p.value)]).filter((_,i)=>i>=i0&&i<=i1);
+    pts.forEach((p,j)=>{
+      if(j===0)x.moveTo(p[0],p[1]);
+      else{const prev=pts[j-1],mx=(prev[0]+p[0])/2;
+        x.bezierCurveTo(mx,prev[1],mx,p[1],p[0],p[1])}});
+    x.stroke();x.setLineDash([])});
+  if(hoverIdx!=null&&!hoverClosed&&hoverIdx>=i0&&hoverIdx<=i1){
+    x.strokeStyle="rgba(128,128,128,.6)";x.beginPath();
+    x.moveTo(X(hoverIdx),12);x.lineTo(X(hoverIdx),H-34);x.stroke();
+    const lines=codes.map(k=>`${k}  ${series[k][hoverIdx]?.value??"—"}`);
+    const bx=Math.min(X(hoverIdx)+10,W-136);
+    x.fillStyle=document.documentElement.dataset.theme==="dark"?"#262626":"#fff";
+    x.beginPath();x.roundRect(bx,12,126,34+lines.length*18,12);x.fill();
     x.fillStyle=getComputedStyle(document.body).color;
-    x.fillText(fmtDate(series[codes[0]][hoverIdx]?.date),Math.min(X(hoverIdx)+14,W-114),30);
-    lines.forEach((l,j)=>x.fillText(l,Math.min(X(hoverIdx)+14,W-114),48+j*16));
+    x.fillText(fmtDate(series[codes[0]][hoverIdx]?.date),bx+12,32);
+    x.fillText("✕",bx+104,32);
+    lines.forEach((l,j)=>x.fillText(l,bx+12,54+j*18));
+    c._hoverBox={x:bx,y:12,w:126,h:34+lines.length*18};
   }
-  const stats=codes.map(k=>{const s=series[k];const ytdBase=s.find(p=>p.date>="2026-01-01")||s[0];
-    return `<td style="color:${COLORS[k]}">${k}<br><span class="num up">+${(s[s.length-1].value-100).toFixed(1)}%</span><br><span class="num up">+${((s[s.length-1].close/ytdBase.close-1)*100).toFixed(1)}%</span></td>`}).join("");
-  $("#trendStats").innerHTML=`<table><tr><td>近一年<br>年初至今</td>${stats}</tr></table>`;
+  const stats=codes.map(k=>{const s=series[k];
+    const ytdBase=[...s].reverse().find(p=>p.date<"2026-01-01")||s[0];
+    const y1=s[s.length-1].value-100,ytd=(s[s.length-1].close/ytdBase.close-1)*100;
+    return {k,y1,ytd}});
+  $("#trendStats").innerHTML=`<table><tr><td></td>${stats.map(s=>
+    `<td style="color:${s.k==="QQQ"?"inherit":COLORS[s.k]}">${s.k}</td>`).join("")}</tr>
+    <tr><td>近一年</td>${stats.map(s=>`<td class="num ${cls(s.y1)}">${s.y1>=0?"+":""}${s.y1.toFixed(1)}%</td>`).join("")}</tr>
+    <tr><td>年初至今</td>${stats.map(s=>`<td class="num ${cls(s.ytd)}">${s.ytd>=0?"+":""}${s.ytd.toFixed(1)}%</td>`).join("")}</tr></table>`;
+  const first=series[codes[0]][0],last=series[codes[0]][series[codes[0]].length-1];
+  $("#trendFoot").textContent=`${fmtDate(first.date)} 至 ${fmtDate(last.date)} · 周线 · 双指缩放 · 拖动查看`;
 }
 function initTrend(){
-  const c=$("#trend");let drag=null,pinch=null;
+  const c=$("#trend");let drag=null,pinch=null,vel=0,lastX=0,momentum=null;
   const clamp=()=>{const span=Math.min(1,Math.max(.08,view.end-view.start));
     view.start=Math.max(0,Math.min(1-span,view.start));view.end=view.start+span};
   c.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY>0?1.15:.87;
     const mid=(view.start+view.end)/2,span=(view.end-view.start)*f;
     view.start=mid-span/2;view.end=mid+span/2;clamp();requestAnimationFrame(drawTrend)},{passive:false});
-  c.addEventListener("pointerdown",e=>{drag={x:e.clientX,start:view.start,end:view.end};c.setPointerCapture(e.pointerId)});
+  c.addEventListener("pointerdown",e=>{
+    const rect=c.getBoundingClientRect(),mx=e.clientX-rect.left,my=e.clientY-rect.top,b=c._hoverBox;
+    if(b&&mx>b.x+b.w-30&&mx<b.x+b.w&&my>b.y&&my<b.y+30){hoverClosed=true;drawTrend();return}
+    drag={x:e.clientX,start:view.start,end:view.end};lastX=e.clientX;vel=0;
+    cancelAnimationFrame(momentum);c.setPointerCapture(e.pointerId)});
   c.addEventListener("pointermove",e=>{
-    const series=trendData(),codes=Object.keys(series);if(!codes.length)return;
+    const series=D.trend||{},codes=Object.keys(series);if(!codes.length)return;
     const n=series[codes[0]].length,rect=c.getBoundingClientRect();
     if(drag){const dx=(e.clientX-drag.x)/rect.width*(drag.end-drag.start);
-      view.start=drag.start-dx;view.end=drag.end-dx;clamp()}
-    hoverIdx=Math.round(view.start*(n-1)+(e.clientX-rect.left-40)/(rect.width-60)*(view.end-view.start)*(n-1));
+      view.start=drag.start-dx;view.end=drag.end-dx;clamp();
+      vel=(e.clientX-lastX)/rect.width*(view.end-view.start);lastX=e.clientX}
+    hoverClosed=false;
+    hoverIdx=Math.round(view.start*(n-1)+(e.clientX-rect.left-44)/(rect.width-64)*(view.end-view.start)*(n-1));
     requestAnimationFrame(drawTrend)});
-  c.addEventListener("pointerup",()=>drag=null);
+  c.addEventListener("pointerup",()=>{drag=null;
+    const step=()=>{if(Math.abs(vel)<.0004)return;
+      view.start-=vel;view.end-=vel;clamp();vel*=.92;drawTrend();
+      momentum=requestAnimationFrame(step)};
+    momentum=requestAnimationFrame(step)});
   c.addEventListener("touchmove",e=>{if(e.touches.length===2){e.preventDefault();
     const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
     if(pinch){const mid=(view.start+view.end)/2,span=(view.end-view.start)*pinch/d;
@@ -279,13 +461,11 @@ function initTrend(){
   drawTrend();
 }
 addEventListener("resize",()=>requestAnimationFrame(drawTrend));
-async function load(bust){
-  try{
-    const r=await fetch("data.json"+(bust?"?t="+Date.now():""));
-    D=await r.json();render();
-  }catch(e){
-    $("#grid").innerHTML=`<section class="card"><h2>数据加载失败</h2><p>请先运行 python3 fetch_data.py 生成 data.json，并通过 http 服务器打开（file:// 会被浏览器拦截）。</p></section>`;
-  }
+async function load(){
+  try{const r=await fetch("data.json");if(!r.ok)throw 0;D=await r.json();render(true)}
+  catch(e){$("#updated").innerHTML='<span class="fail">刷新失败</span>';
+    $("#grid").innerHTML=`<section class="card"><h2>数据加载失败</h2>
+    <p>请先运行 python3 fetch_data.py 生成 data.json，并通过 http 服务器打开。</p></section>`}
 }
 load();
 </script>
