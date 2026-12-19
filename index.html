@@ -17,7 +17,7 @@
 :root{--bg:#000;--card:#111;--card2:#1c1c1c;--pill:#232323;--text:#fff;--border:#262626;--hover:rgba(255,255,255,.08);--green:#22c55e;--red:#fb7185;--yellow:#f5b301}
 [data-theme="light"]{--bg:#fff;--card:#f5f5f5;--card2:#ececec;--pill:#e7e7e7;--text:#000;--border:#e0e0e0;--hover:rgba(0,0,0,.06)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{overflow-x:hidden;background:var(--bg);color:var(--text);font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,sans-serif;padding:20px;max-width:1320px;margin:0 auto;transition:background .4s,color .4s}
+body{overflow-x:hidden;background:var(--bg);color:var(--text);font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,sans-serif;padding:20px;max-width:1680px;margin:0 auto;transition:background .4s,color .4s}
 h1,h2,.title,.rule{font-family:"Smiley Sans","得意黑","Microsoft YaHei","PingFang SC",sans-serif;font-weight:400}
 .num{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
 button,input,select{font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",-apple-system,sans-serif;color:var(--text)}
@@ -319,7 +319,7 @@ function bindNews(){
       .sort((a,b)=>(b.ts||"").localeCompare(a.ts||""));
     $("#newsList").innerHTML=items.map((n,i)=>`<div class="news-item">
       <span class="src-pill src-${n.source}">${n.source}</span>
-      <span class="num" style="margin-left:8px">${n.time?.startsWith("搜索")?n.time.replace(/(\d+)-(\d+)/,(m,a,b)=>`搜索于 ${+a}.${b}`):fmtDate(n.time)+(n.time?.length>10?" "+n.time.slice(11,16):"")}</span>
+      <span class="num" style="margin-left:8px">${n.time?.startsWith("搜索")?n.time.replace(/(\d+)-(\d+)/,(m,a,b)=>`${+a}.${b}`):fmtDate(n.time)+(n.time?.length>10?" "+n.time.slice(11,16):"")}</span>
       <div class="news-title"><a href="${n.url}" target="_blank" rel="noopener" style="text-decoration:none">${n.title.length>90?n.title.slice(0,90)+"…":n.title}</a></div>
       ${n.title.length>90?`<button class="expand-btn" data-i="${i}">▸ 展开</button>`:""}</div>`).join("")||"<p>暂无</p>";
     document.querySelectorAll(".expand-btn").forEach(b=>b.onclick=()=>{

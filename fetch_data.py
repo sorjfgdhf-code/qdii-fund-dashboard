@@ -391,21 +391,32 @@ def fetch_news(errors):
             try:
                 d = json.loads(get(f"https://api.fund.eastmoney.com/f10/JJGG?fundcode={code}&pageIndex=1&pageSize=20&type=0",
                                    headers={"Referer": "https://fundf10.eastmoney.com/"}))
+                out = []
+                cutoff = (datetime.now(CST) - timedelta(days=45)).strftime("%Y-%m-%d")
                 for a in d.get("Data") or []:
                     title = a.get("TITLE", "")
-                    if any(k in title for k in ["申购", "限额", "暂停", "恢复", "大额"]):
-                        return {"source": "基金公告", "time": a.get("PUBLISHDATEDesc", "")[5:],
-                                "ts": a.get("PUBLISHDATEDesc", ""),
+                    date = a.get("PUBLISHDATEDesc", "")
+                    if date < cutoff:  # 只留近期公告
+                        continue
+                    if any(k in title for k in ["费率优惠", "网上交易", "APP", "温馨提示", "认购费", "节假日"]):
+                        continue
+                    if not any(k in title for k in ["申购", "定投", "转换转入"]):
+                        continue
+                    if not any(k in title for k in ["限额", "限制", "大额", "暂停申购", "恢复申购", "金额"]):
+                        continue
+                    out.append({"source": "基金公告", "time": date[5:], "ts": date,
                                 "title": title,
-                                "url": f"https://fundf10.eastmoney.com/jjgg_{code}.html"}
+                                "url": f"https://fundf10.eastmoney.com/jjgg_{code}.html"})
+                return out
             except Exception as e:
                 errors.append(f"基金公告{code}: {e}")
             return None
         with ThreadPoolExecutor(len(codes)) as ex:
-            for item in ex.map(_code, codes):
-                if item and item["title"] not in seen:
-                    seen.add(item["title"]); found.append(item)
-        found.sort(key=lambda x: x["time"], reverse=True)
+            for lst in ex.map(_code, codes):
+                for item in lst or []:
+                    if item["title"] not in seen:
+                        seen.add(item["title"]); found.append(item)
+        found.sort(key=lambda x: x["ts"], reverse=True)
         items.extend(found[:8])
         if not found: raise ValueError("公告接口无条目")
     with ThreadPoolExecutor(3) as ex:
