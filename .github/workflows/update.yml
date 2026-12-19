@@ -1,0 +1,108 @@
+name: 定时抓取仪表盘数据
+
+on:
+  schedule:
+    # GitHub cron 用 UTC 且固定不变，无法自动夏令时，所以挂两套，
+    # 运行时由下方 gate 步骤判断美国是否夏令时，只放行对应一套。
+    # 美股夏令时：3 月第二个周日到 11 月第一个周日（America/New_York）。
+    #
+    # 冬令时（基准，北京时间）：05:01 / 12:00 / 17:00 / 22:00
+    - cron: "1 21 * * *"   # 北京时间 05:01（冬令时）
+    - cron: "0 4 * * *"    # 北京时间 12:00（冬令时）
+    - cron: "0 9 * * *"    # 北京时间 17:00（冬令时）
+    - cron: "0 14 * * *"   # 北京时间 22:00（冬令时）
+    # 夏令时（全部提前一小时，北京时间）：04:01 / 11:00 / 16:00 / 21:00
+    - cron: "1 20 * * *"   # 北京时间 04:01（夏令时）
+    - cron: "0 3 * * *"    # 北京时间 11:00（夏令时）
+    - cron: "0 8 * * *"    # 北京时间 16:00（夏令时）
+    - cron: "0 13 * * *"   # 北京时间 21:00（夏令时）
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "fetch_data.py"
+      - "icons-b64/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 判断夏令时，只放行对应一套 cron（手动触发不受限）
+        id: gate
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from datetime import datetime, timedelta, timezone
+          from zoneinfo import ZoneInfo
+
+          DST_CRONS = {"1 20 * * *", "0 3 * * *", "0 8 * * *", "0 13 * * *"}
+          STD_CRONS = {"1 21 * * *", "0 4 * * *", "0 9 * * *", "0 14 * * *"}
+
+          event = os.environ.get("EVENT_NAME", "")
+          schedule = os.environ.get("SCHEDULE", "").strip()
+
+          # 美国夏令时：美东时区偏移为 UTC-4 即夏令时（冬令时 UTC-5）。
+          # 规则为 3 月第二个周日到 11 月第一个周日，zoneinfo 自动处理。
+          now_et = datetime.now(ZoneInfo("America/New_York"))
+          is_dst = now_et.utcoffset() == timedelta(hours=-4)
+          now_bj = datetime.now(timezone(timedelta(hours=8)))
+
+          if event in ("workflow_dispatch", "push"):
+              run = True
+              reason = "手动/推送触发，不受夏令时限制"
+          elif schedule in DST_CRONS:
+              run = is_dst
+              reason = "夏令时套 cron，当前" + ("夏令时，放行" if is_dst else "冬令时，跳过")
+          elif schedule in STD_CRONS:
+              run = not is_dst
+              reason = "冬令时套 cron，当前" + ("冬令时，放行" if not is_dst else "夏令时，跳过")
+          else:
+              run = False
+              reason = f"未知 cron {schedule!r}，跳过"
+
+          print(f"北京时间 {now_bj:%Y-%m-%d %H:%M}，美东 {now_et:%Y-%m-%d %H:%M %Z}，"
+                f"夏令时={is_dst}，触发 cron={schedule!r}，{reason}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"run={'true' if run else 'false'}\n")
+          PY
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+      - name: 解码图标（仓库里以 base64 文本存放）
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          for f in icons-b64/*.b64; do
+            out="$(basename "$f" .b64)"
+            base64 -d "$f" > "$out"
+          done
+          ls -la favicon.ico favicon-32.png apple-touch-icon.png icon-192.png icon-512.png
+      - name: 抓取数据生成 data.json
+        if: steps.gate.outputs.run == 'true'
+        run: python3 fetch_data.py
+      - name: 提交 data.json 和图标（有变化才提交）
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data.json favicon.ico favicon-32.png apple-touch-icon.png icon-192.png icon-512.png
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "data: 自动更新 $(date -u +%F' '%H:%M) UTC"
+            git push
+          fi
