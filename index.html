@@ -29,9 +29,11 @@ header{display:flex;justify-content:space-between;align-items:center;margin:4px 
 .icon-btn svg{width:22px;height:22px}
 .spin svg{animation:rot .8s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
 .theme-logo{width:24px;height:24px;border-radius:50%;background:linear-gradient(90deg,#fff 50%,#000 50%);border:1px solid #888;transition:transform .5s}
-.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:stretch}
-@media(min-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.card{min-width:0;background:var(--card);border-radius:24px;padding:26px;display:flex;flex-direction:column;overflow:hidden;width:100%;height:100%}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:stretch;grid-auto-rows:700px}
+@media(min-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:700px}}
+.card{min-width:0;min-height:0;background:var(--card);border-radius:24px;padding:26px;display:flex;flex-direction:column;overflow:hidden;width:100%;height:100%}
+.card.rules{overflow-y:scroll;scrollbar-gutter:stable;scrollbar-color:var(--scroll-thumb) var(--scroll-track)}
+.card.rules::-webkit-scrollbar{width:12px}.card.rules::-webkit-scrollbar-track{background:var(--scroll-track);border-radius:99px}.card.rules::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border-radius:99px;border:2px solid transparent;background-clip:padding-box}
 .card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:8px}
 .card-head h2{font-size:22px;white-space:nowrap}
 .head-right{display:flex;align-items:center;gap:10px;font-size:14px;white-space:nowrap}
@@ -40,7 +42,7 @@ header{display:flex;justify-content:space-between;align-items:center;margin:4px 
 .scroll-wrap::before,.scroll-wrap::after{content:"";position:absolute;left:0;right:16px;height:26px;z-index:2;pointer-events:none}
 .scroll-wrap::before{top:0;background:linear-gradient(var(--card),transparent)}
 .scroll-wrap::after{bottom:0;background:linear-gradient(transparent,var(--card))}
-.scroll{overflow-y:scroll;flex:1;min-height:320px;scrollbar-gutter:stable;padding-right:8px;scrollbar-width:auto;scrollbar-color:var(--scroll-thumb) var(--scroll-track)}
+.scroll{overflow-y:scroll;flex:1;min-height:0;scrollbar-gutter:stable;padding-right:8px;scrollbar-width:auto;scrollbar-color:var(--scroll-thumb) var(--scroll-track)}
 .scroll::-webkit-scrollbar{width:12px}
 .scroll::-webkit-scrollbar-track{background:var(--scroll-track);border-radius:99px}
 .scroll::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border-radius:99px;border:2px solid transparent;background-clip:padding-box;min-height:48px}
@@ -147,7 +149,8 @@ a{color:inherit}
  .hist-label{width:92px}
  .val-big{font-size:44px}
  .rule{font-size:17px;gap:14px}
- .scroll{min-height:280px}
+ .grid{grid-auto-rows:640px}
+ .gauge-wrap svg{max-height:210px}
  canvas#trend{height:260px}
 }
 svg{max-width:100%;height:auto}
@@ -303,7 +306,7 @@ function render(ok=true){
     <button class="pill on" data-g="ETF">ETF</button><button class="pill" data-g="个股">个股</button>
     <button class="pill" id="watchSort">按涨跌排</button>${searchBox("watchSearch","搜索")}</div>
     <div class="scroll-wrap"><div class="scroll" id="watchList"></div></div>`,"watch",`<span>绿涨红跌</span>`);
-  html+=`<section class="card"><div class="card-head"><h2>我的定投规则 🐳</h2></div>
+  html+=`<section class="card rules"><div class="card-head"><h2>我的定投规则 🐳</h2></div>
     ${["只买指数基金，长期定投，不碰个股。",
        "持仓：纳指100博时（场内）、美国50易方达（场内）、支付宝场外纳指100。",
        "新钱只买场外限额基金；已有场内仓位不卖——溢价是结构性的，卖了难低溢价买回，持有的是稀缺通道。",
