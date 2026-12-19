@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19 21:13",
+ "updated_at": "2026-12-19 21:15",
  "errors": [],
  "limits_totals": {
   "agency": 127,
@@ -2444,9 +2444,23 @@
   {
    "source": "老虎",
    "time": "搜索于 12-19",
+   "ts": "2026-12-18 14:52",
+   "title": "美股盘前要点｜三大股指期货齐跌，美油站上101美元！OpenAI拟融资约300亿美元",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92YWQ4cHg0N05RcVo2eXVyOEtxRWRVbGlLSXA4WXdsNnFMaHZKNVVxU2MtOEczUXRpYjZ5bGtqYVdURFBDelpGQlk4Z1dETGNGR3dHbmFn?oc=5"
+  },
+  {
+   "source": "老虎",
+   "time": "搜索于 12-19",
    "ts": "2026-12-18 07:41",
    "title": "飞塔信息美股盘前涨超6%",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96eXJjUTFiOEpETzB1WTZoM1l6ZVJha1RPUHh3NkRYa2otdEpORzkwNGNqNEw3UkZUak1uYmxfUmRSeUJEZ2gwREJnYzE3bENLVHoxVnFR?oc=5"
+  },
+  {
+   "source": "老虎",
+   "time": "搜索于 12-19",
+   "ts": "2026-12-18 02:11",
+   "title": "SpaceX美股盘前跌超4%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSUJqb0E0bDVLUVRScFdmN1NQbURybmFYbmVyeVVuajRzU1B5dkRVZlRaZjVCSWtmTDRJQWYya3VaU3F2TV9KVHFvX2VvaldKWnh6YkxB?oc=5"
   },
   {
    "source": "基金公告",
@@ -2485,24 +2499,24 @@
   },
   {
    "source": "基金公告",
-   "time": "12-03",
-   "ts": "2026-12-03",
-   "title": "大成基金管理有限公司关于暂停网上交易系统及APP服务的温馨提示",
+   "time": "11-27",
+   "ts": "2026-11-27",
+   "title": "关于大成纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)调整大额申购(含定期定额申购)的公告",
    "url": "https://fundf10.eastmoney.com/jjgg_000834.html"
   },
   {
    "source": "基金公告",
-   "time": "09-11",
-   "ts": "2026-09-11",
-   "title": "建信基金管理有限责任公司关于公司旗下部分开放式基金参加中原证券股份有限公司认申购、转换和定投费率优惠活动的公告",
-   "url": "https://fundf10.eastmoney.com/jjgg_539001.html"
+   "time": "11-26",
+   "ts": "2026-11-26",
+   "title": "广发基金管理有限公司关于广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)继续暂停申购(包含转换转入、定期定额及不定额投资)业务的提示性公告",
+   "url": "https://fundf10.eastmoney.com/jjgg_021778.html"
   },
   {
-   "source": "基金公告",
-   "time": "07-20",
-   "ts": "2026-07-20",
-   "title": "关于调整南方纳斯达克100指数发起式证券投资基金(QDII)I类基金份额申购、定投及转换转入业务金额限制的公告",
-   "url": "https://fundf10.eastmoney.com/jjgg_021000.html"
+   "source": "老虎",
+   "time": "搜索于 12-19",
+   "ts": "2026-11-17 16:00",
+   "title": "微博美股盘前走低，现下跌5%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Kdnc2LTgxZDVfRnNQdFJUcmlBbkdrZVI3RjVOYkdYT0tPclk3MmJKQkR1a2xhT1BYelRpMVhOS2RVaVduVTk4U3ZORzc5TnBmUUlxbUxn?oc=5"
   },
   {
    "source": "老虎",
@@ -2514,30 +2528,9 @@
   {
    "source": "老虎",
    "time": "搜索于 12-19",
-   "ts": "2026-05-12 12:09",
-   "title": "实时行情与全球市场资讯",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xc2lxemM0T05TX2tnWVlKOGZ4NlRDUDRGTmNxRzdIakdoLU9vb3hhcGgtbDRLdnVYOGVEUFR3em9tRUxENzd2azNmbzc5THp0WFp0MzR3?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-19",
-   "ts": "2025-11-03 16:00",
-   "title": "异动解读 | 比特币大跌拖累，比特矿浸技术公司盘前暴跌5.02%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VMU5HcEM0T2drOHZhU2RLUF9Rdy1MSEY0OWFPQldpbUJxZ3BrYXBFNTlEWkU4RVV6R2VockgySEprenpCRGZ4elk1VXA2dDBkei1JdThB?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-19",
    "ts": "2025-03-06 16:00",
    "title": "老虎证券将于3月18日美股盘前发布2024年四季度及全年财报",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mcTRuSHJEN211LV9XM2VEWVFHOWF2dFVjMnlYb3pfUnJTY1o2NkRMZFVoV3hWd2YtTG5PaThnZjVRZ3dDY2FlUFhyZ2phNFE?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-19",
-   "ts": "2024-07-22 15:00",
-   "title": "美股24H交易指南",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mZW9aUlB5cGJpbWdfOHJlaURPclRPM3VBV1MtVDJObUVZYTJ3eXNwQWNqMm11bVZXVURlZVJ0LWc1X3FjNUU5WTQyNTVXVUVHa0FDbzMyVHBNX3hrdzNSeGNvTHdoOEdtakpaX2RmSHc?oc=5"
   }
  ]
 }
