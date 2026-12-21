@@ -344,7 +344,7 @@ function bindPremium(){
     $("#premList").innerHTML=items.map((i,idx)=>`<div class="row ${i.hold?"hold-row":""}">
       <span class="rank num">${idx+1}</span>
       <div style="flex:1;min-width:0"><div class="fund-name">${i.name}${i.hold?'<span class="hold-badge">持有</span>':""}</div>
-      <div class="code num">${i.code} • ${i.nav??"—"} • <span class="${cls(i.change_pct)}">${sign(i.change_pct)}</span></div></div>
+      <div class="code num">${i.code} • ${i.price??"—"} • <span class="${cls(i.change_pct)}">${sign(i.change_pct)}</span></div></div>
       <b class="num premium">${i.premium==null?"—":"+"+i.premium.toFixed(2)+"%"}</b></div>`).join("")||"<p>暂无</p>"};
   draw();bindTabs("premCats",b=>{cat=b.dataset.cat;draw()});
   $("#premSearch").oninput=draw;$("#premSort").onchange=draw;
