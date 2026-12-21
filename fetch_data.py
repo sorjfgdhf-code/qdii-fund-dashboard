@@ -235,17 +235,45 @@ def fund_nav(code):
 
 def fetch_premium(errors):
     # 溢价口径与同花顺/东财一致: 场内价 / IOPV参考净值 - 1
-    # 东财 f131=IOPV(千分位), f43=现价, f170=涨跌幅(百分位); 腾讯 f78 同为IOPV作兜底
-    # 切勿用公布净值(QDII晚披露, 会系统性低估溢价, 2026-12-21 美国50错报8.21% vs 同花顺10.03%)
+    # 东财批量 ulist: f2现价(千分位) f3涨跌幅(百分位) f441 IOPV(四位小数) f402折价率
+    # 82/91/99.push2 三节点竞速取最快完整结果; push2主域常502勿用
+    # 逐只请求会被东财断连(2026-12-21 19:32 11只502), 只作批量失败后的补抓
+    # 切勿用公布净值(QDII晚披露, 会系统性低估溢价)
     seen, funds = set(), []
     for f in PREMIUM_FUNDS:
         if f[2] not in seen:
             seen.add(f[2]); funds.append(f)
+    by_code = {f[2]: f for f in funds}
+    secids = ",".join(("1." if mk == "sh" else "0.") + c for _, _, c, mk, _ in funds)
+    def batch(host):
+        txt = get(f"https://{host}.eastmoney.com/api/qt/ulist.np/get?secids={secids}&fields=f2,f3,f12,f14,f441,f402",
+                  headers={"Referer": "https://quote.eastmoney.com/"}, timeout=12)
+        diff = json.loads(txt)["data"]["diff"]
+        out = {}
+        for d in diff:
+            code = str(d.get("f12", ""))
+            if code not in by_code: continue
+            price, iopv = (d.get("f2") or 0) / 1000, float(d.get("f441") or 0)
+            if price > 0 and iopv > 0:
+                cat, name, _, mk, hold = by_code[code]
+                out[code] = {"category": cat, "name": name, "code": code, "hold": hold,
+                             "price": price, "change_pct": (d.get("f3") or 0) / 100,
+                             "nav": iopv, "nav_date": None,
+                             "premium": round((price / iopv - 1) * 100, 2)}
+        return out
+    got = {}
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        futs = [ex.submit(safe, lambda h=h: batch(h), f"东财批量{h}", errors) for h in ("82.push2", "91.push2", "99.push2")]
+        for fut in futs:
+            r = fut.result()
+            if r and len(r) > len(got): got = r
+            if len(got) == len(funds): break
+    # 缺的逐只补抓(东财单只 f131 IOPV千分位)
     def em_one(f):
         cat, name, code, mk, hold = f
         secid = ("1." if mk == "sh" else "0.") + code
         last = None
-        for host in ("82.push2", "91.push2", "push2"):
+        for host in ("82.push2", "91.push2", "99.push2"):
             try:
                 txt = get(f"https://{host}.eastmoney.com/api/qt/stock/get?secid={secid}&fields=f43,f57,f59,f131,f170",
                           headers={"Referer": "https://quote.eastmoney.com/"}, timeout=12)
@@ -259,14 +287,17 @@ def fetch_premium(errors):
             except Exception as e:
                 last = e
         raise last or ValueError("东财无IOPV")
-    items = [None] * len(funds)
-    with ThreadPoolExecutor(max_workers=6) as ex:
-        futs = {ex.submit(safe, lambda f=f: em_one(f), f"东财溢价{f[2]}", errors): i for i, f in enumerate(funds)}
-        for fut, i in futs.items():
-            items[i] = fut.result()
-    # 东财全失败时腾讯兜底(f78=IOPV)
-    if all(i is None for i in items):
-        codes = ",".join(mk + c for _, _, c, mk, _ in funds)
+    missing = [f for f in funds if f[2] not in got]
+    if missing:
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            futs = {ex.submit(safe, lambda f=f: em_one(f), f"东财溢价{f[2]}", errors): f[2] for f in missing}
+            for fut, code in futs.items():
+                r = fut.result()
+                if r: got[code] = r
+    # 腾讯兜底(f78=IOPV), 只补仍缺的
+    missing = [f for f in funds if f[2] not in got]
+    if missing:
+        codes = ",".join(mk + c for _, _, c, mk, _ in missing)
         prices = {}
         def _prices():
             txt = get("https://qt.gtimg.cn/q=" + codes, encoding="gbk", timeout=30)
@@ -275,17 +306,15 @@ def fetch_premium(errors):
                 try: prices[m.group(1)] = (float(f[3]), float(f[32]), float(f[78]))
                 except (ValueError, IndexError): pass
         safe(_prices, "腾讯场内价兜底", errors)
-        for i, (cat, name, code, mk, hold) in enumerate(funds):
+        for cat, name, code, mk, hold in missing:
             p = prices.get(code)
             if p and p[2] > 0:
-                items[i] = {"category": cat, "name": name, "code": code, "hold": hold,
-                            "price": p[0], "change_pct": p[1], "nav": p[2], "nav_date": None,
-                            "premium": round((p[0] / p[2] - 1) * 100, 2)}
-    for i, (cat, name, code, mk, hold) in enumerate(funds):
-        if items[i] is None:
-            items[i] = {"category": cat, "name": name, "code": code, "hold": hold,
-                        "price": None, "change_pct": None, "nav": None, "nav_date": None, "premium": None}
-    return items
+                got[code] = {"category": cat, "name": name, "code": code, "hold": hold,
+                             "price": p[0], "change_pct": p[1], "nav": p[2], "nav_date": None,
+                             "premium": round((p[0] / p[2] - 1) * 100, 2)}
+    return [got.get(code) or {"category": cat, "name": name, "code": code, "hold": hold,
+            "price": None, "change_pct": None, "nav": None, "nav_date": None, "premium": None}
+            for cat, name, code, mk, hold in funds]
 
 # ---------- 场外申购额度（QDII额度日报归档） ----------
 def fetch_limits(errors):
