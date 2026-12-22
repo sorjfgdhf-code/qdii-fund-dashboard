@@ -1,58 +1,38 @@
 {
- "updated_at": "2026-12-22 10:35",
- "errors": [
-  "东财批量99.push2: HTTPError HTTP Error 502: Bad Gateway",
-  "东财批量82.push2: HTTPError HTTP Error 502: Bad Gateway",
-  "东财批量91.push2: URLError <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "东财溢价513110: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513870: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159659: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513300: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513390: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159632: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159513: URLError <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "东财溢价513500: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159612: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513650: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159655: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513850: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159577: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159509: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513400: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159660: RemoteDisconnected Remote end closed connection without response"
- ],
+ "updated_at": "2026-12-22 19:00",
+ "errors": [],
  "limits_totals": {
   "agency": 127,
   "direct": 695
  },
  "valuation": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": {
    "纳指100": {
-    "pe": 18.19,
-    "change": 0.0,
-    "earnings_yield": 5.5,
-    "median": 24.25,
+    "pe": 18.2,
+    "change": 0.01,
+    "earnings_yield": 5.49,
+    "median": 24.24,
     "percentile": 2
    },
    "标普500": {
-    "pe": 17.03,
-    "change": 0.0,
-    "earnings_yield": 5.87,
+    "pe": 17.22,
+    "change": 0.19,
+    "earnings_yield": 5.81,
     "median": 19.9,
-    "percentile": 9
+    "percentile": 11
    },
    "半导体": {
-    "pe": 13.32,
-    "change": 0.0,
-    "earnings_yield": 7.51,
+    "pe": 6.31,
+    "change": -7.01,
+    "earnings_yield": 15.85,
     "median": 22.7,
-    "percentile": 3
+    "percentile": 0
    },
    "信息科技": {
-    "pe": 15.99,
-    "change": -0.01,
-    "earnings_yield": 6.25,
+    "pe": 15.9,
+    "change": -0.09,
+    "earnings_yield": 6.29,
     "median": 25.37,
     "percentile": 2
    }
@@ -60,13 +40,13 @@
   "source": "Dollar Liquidity"
  },
  "fear_greed": {
-  "value": 40,
-  "rating": "fear",
-  "date": "2026-12-21",
-  "previous_close": 39,
-  "week_ago": 26,
+  "value": 54,
+  "rating": "neutral",
+  "date": "2026-12-22",
+  "previous_close": 40,
+  "week_ago": 24,
   "month_ago": 19,
-  "year_ago": 44,
+  "year_ago": 55,
   "source": "CNN"
  },
  "watchlist": [
@@ -138,8 +118,8 @@
    "group": "ETF",
    "name": "波动率指数",
    "code": "VIX",
-   "price": 16.99,
-   "change_pct": -2.36,
+   "price": 17.63,
+   "change_pct": 3.77,
    "date": "2026-12-22"
   },
   {
@@ -1643,77 +1623,77 @@
    "name": "纳指100博时",
    "code": "513390",
    "hold": true,
-   "price": 2.424,
-   "change_pct": -0.16,
+   "price": 2.415,
+   "change_pct": -0.54,
    "nav": 2.0916,
    "nav_date": null,
-   "premium": 15.89
+   "premium": 15.46
   },
   {
    "category": "纳指",
    "name": "纳指100大成",
    "code": "159513",
    "hold": false,
-   "price": 1.767,
-   "change_pct": -0.28,
+   "price": 1.764,
+   "change_pct": -0.45,
    "nav": 1.5495,
    "nav_date": null,
-   "premium": 14.04
+   "premium": 13.84
   },
   {
    "category": "纳指",
    "name": "纳指100华夏",
    "code": "513300",
    "hold": false,
-   "price": 2.733,
-   "change_pct": -0.33,
+   "price": 2.723,
+   "change_pct": -0.69,
    "nav": 2.3274,
    "nav_date": null,
-   "premium": 17.43
+   "premium": 17.0
   },
   {
    "category": "纳指",
    "name": "纳指100华安",
    "code": "159632",
    "hold": false,
-   "price": 2.439,
-   "change_pct": -0.12,
+   "price": 2.433,
+   "change_pct": -0.37,
    "nav": 2.1169,
    "nav_date": null,
-   "premium": 15.22
+   "premium": 14.93
   },
   {
    "category": "纳指",
    "name": "纳指100易方达",
    "code": "159696",
    "hold": false,
-   "price": 2.045,
-   "change_pct": -0.39,
-   "nav": 1.736,
+   "price": 2.039,
+   "change_pct": -0.68,
+   "nav": 1.7362,
    "nav_date": null,
-   "premium": 17.8
+   "premium": 17.44
   },
   {
    "category": "纳指",
    "name": "纳指100国泰",
    "code": "513100",
    "hold": false,
-   "price": 2.213,
-   "change_pct": -0.14,
-   "nav": 1.864,
+   "price": 2.21,
+   "change_pct": -0.27,
+   "nav": 1.8636,
    "nav_date": null,
-   "premium": 18.72
+   "premium": 18.59
   },
   {
    "category": "纳指",
    "name": "纳指100广发",
    "code": "159941",
    "hold": false,
-   "price": 1.631,
-   "change_pct": -0.24,
-   "nav": 1.392,
+   "price": 1.632,
+   "change_pct": -0.18,
+   "nav": 1.3924,
    "nav_date": null,
-   "premium": 17.17
+   "premium": 17.21
   },
   {
    "category": "纳指",
@@ -1722,141 +1702,141 @@
    "hold": false,
    "price": 2.055,
    "change_pct": -0.39,
-   "nav": 1.751,
+   "nav": 1.7508,
    "nav_date": null,
-   "premium": 17.36
+   "premium": 17.37
   },
   {
    "category": "纳指",
    "name": "纳指100华泰柏瑞",
    "code": "513110",
    "hold": false,
-   "price": 2.44,
-   "change_pct": -0.29,
+   "price": 2.434,
+   "change_pct": -0.53,
    "nav": 2.1402,
    "nav_date": null,
-   "premium": 14.01
+   "premium": 13.73
   },
   {
    "category": "纳指",
    "name": "纳指100汇添富",
    "code": "159660",
    "hold": false,
-   "price": 2.36,
-   "change_pct": -0.13,
+   "price": 2.35,
+   "change_pct": -0.55,
    "nav": 2.0366,
    "nav_date": null,
-   "premium": 15.88
+   "premium": 15.39
   },
   {
    "category": "纳指",
    "name": "纳指100富国",
    "code": "513870",
    "hold": false,
-   "price": 2.063,
-   "change_pct": -0.15,
+   "price": 2.058,
+   "change_pct": -0.39,
    "nav": 1.7753,
    "nav_date": null,
-   "premium": 16.21
+   "premium": 15.92
   },
   {
    "category": "纳指",
    "name": "纳指100招商",
    "code": "159659",
    "hold": false,
-   "price": 2.354,
-   "change_pct": -0.25,
+   "price": 2.346,
+   "change_pct": -0.59,
    "nav": 2.0153,
    "nav_date": null,
-   "premium": 16.81
+   "premium": 16.41
   },
   {
    "category": "标普",
    "name": "标普500博时",
    "code": "513500",
    "hold": false,
-   "price": 2.564,
-   "change_pct": 0.43,
+   "price": 2.572,
+   "change_pct": 0.74,
    "nav": 2.3316,
    "nav_date": null,
-   "premium": 9.97
+   "premium": 10.31
   },
   {
    "category": "标普",
    "name": "标普500国泰",
    "code": "159612",
    "hold": false,
-   "price": 2.0,
-   "change_pct": 0.3,
+   "price": 1.997,
+   "change_pct": 0.15,
    "nav": 1.8288,
    "nav_date": null,
-   "premium": 9.36
+   "premium": 9.2
   },
   {
    "category": "标普",
    "name": "标普500华夏",
    "code": "159655",
    "hold": false,
-   "price": 1.957,
-   "change_pct": 0.88,
+   "price": 1.952,
+   "change_pct": 0.62,
    "nav": 1.796,
    "nav_date": null,
-   "premium": 8.96
+   "premium": 8.69
   },
   {
    "category": "标普",
    "name": "标普500南方",
    "code": "513650",
    "hold": false,
-   "price": 1.925,
-   "change_pct": 0.47,
+   "price": 1.93,
+   "change_pct": 0.73,
    "nav": 1.7771,
    "nav_date": null,
-   "premium": 8.32
+   "premium": 8.6
   },
   {
    "category": "美国50",
    "name": "美国50易方达",
    "code": "513850",
    "hold": true,
-   "price": 1.791,
-   "change_pct": -0.06,
+   "price": 1.785,
+   "change_pct": -0.39,
    "nav": 1.6416,
    "nav_date": null,
-   "premium": 9.1
+   "premium": 8.74
   },
   {
    "category": "美国50",
    "name": "美国50汇添富",
    "code": "159577",
    "hold": false,
-   "price": 1.608,
-   "change_pct": 0.06,
+   "price": 1.603,
+   "change_pct": -0.25,
    "nav": 1.4734,
    "nav_date": null,
-   "premium": 9.14
+   "premium": 8.8
   },
   {
    "category": "道指",
    "name": "道琼斯ETF鹏华",
    "code": "513400",
    "hold": false,
-   "price": 1.23,
-   "change_pct": 0.0,
+   "price": 1.238,
+   "change_pct": 0.65,
    "nav": 1.2177,
    "nav_date": null,
-   "premium": 1.01
+   "premium": 1.67
   },
   {
    "category": "纳科",
    "name": "纳指科技景顺",
    "code": "159509",
    "hold": false,
-   "price": 2.822,
-   "change_pct": 0.04,
+   "price": 2.797,
+   "change_pct": -0.85,
    "nav": 2.0457,
    "nav_date": null,
-   "premium": 37.95
+   "premium": 36.73
   }
  ],
  "limits": {
@@ -2398,94 +2378,87 @@
  "news": [
   {
    "source": "金十",
-   "time": "12-22 10:34",
-   "ts": "2026-12-22 10:34:51",
-   "title": "【伊朗科学家疑遭以色列暗杀，或预示其对伊行动策略发生转变】金十数据12月22日讯，据AXIOS网站援引三名直接了解相关情况的消息人士透露，周日在德黑兰郊区遇刺身亡的伊朗科学家礼萨·沙赫拉比·法拉哈尼（Reza Shahrabi Farahani）当时正负责领导伊朗的化学武器项目。目前没有任何国家或组织声称对这起汽车炸弹袭击事件负责，但伊朗评论人士已将以色列列为主要嫌疑方。该媒体称，如果这起暗杀确实由以色列策划，可能意味着以色列的行动方式正从过去两年的公开军事打击，转向此前曾采用的秘密行动，以阻止伊朗研发大规模杀伤性武器。",
-   "url": "https://flash.jin10.com/detail/20261222103451684800"
+   "time": "12-22 18:59",
+   "ts": "2026-12-22 18:59:01",
+   "title": "【默茨反对推动取缔德国选择党，执政联盟或再生分歧】金十数据12月22日讯，德国总理默茨反对一项重新研究取缔德国选择党（AfD）的倡议，此举可能导致其执政联盟内部再次出现分歧。随着德国选择党的支持率大幅上升，如何应对这一极右翼政党已成为德国政坛的重要争议。上周，德国联邦参议院提出一项动议，建议成立由联邦政府和各州政府组成的工作组，研究通过宪法程序取缔德国选择党的相关方案。默茨否决了这一动议，并质疑在政治层面与极右翼势力展开较量之前，是否有必要推动政党禁令程序。默茨周二在接受播客采访时表示，与其推动政党禁令，不如通过政治竞争应对极右翼势力。他质疑，取缔德国选择党的讨论是否会让犹豫不决或对政治失望的",
+   "url": "https://flash.jin10.com/detail/20261222185901532800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:33",
-   "ts": "2026-12-22 10:33:47",
-   "title": "A股量子科技概念震荡调整，电科数字、神州信息跌停，格尔软件、高伟达、楚天龙、盛邦安全等多股跌超7%。",
-   "url": "https://flash.jin10.com/detail/20261222103347963800"
+   "time": "12-22 18:58",
+   "ts": "2026-12-22 18:58:41",
+   "title": "【成都：住房公积金贷款支持政策延长至2027年12月31日】金十数据12月22日讯，12月22日，据成都住房公积金消息，为进一步提振住房消费、促进房地产市场稳定发展、更好满足居民多样化住房消费需求，结合成都市实际出台《关于进一步优化住房公积金贷款政策的通知》《关于继续施行住房公积金贷款有关政策的通知》。其中，延续贷款支持政策，“购买成都市新建商品住房申请住房公积金贷款的，最低首付款比例为15%，并给予一年期限、20%的利息补贴，补贴金额最高不超过2.5万元”政策，有效期延长至2027年12月31日。",
+   "url": "https://flash.jin10.com/detail/20261222185841845800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:32",
-   "ts": "2026-12-22 10:32:01",
-   "title": "韩国KOSPI指数日内跌幅达2.00%。",
-   "url": "https://flash.jin10.com/detail/20261222103201643800"
+   "time": "12-22 18:58",
+   "ts": "2026-12-22 18:58:13",
+   "title": "【中国信通院安全研究所孟楠：AI是网络安全产业的最大变量】金十数据12月22日讯，12月22日，在“2027中国信通院深度观察报告会”上，中国信通院安全研究所副所长孟楠表示，如今攻击者借助AI实现攻击能力爆发，如果防守还只依靠人力，已经很难应对指数级增长的AI攻击，攻防对抗的比拼，已经变成模型与数据之间的较量。孟楠透露，过去攻防高度依赖人的经验，但单纯堆人力存在明显瓶颈。AI把攻击门槛大幅降低，普通攻击者也能实施漏洞挖掘、钓鱼这类行为，防护范围更大、容错更低，防御成本优化赶不上暴露面扩张，以智对智已经成为现实。多重因素叠加，产业正走到能力重构、格局调整的窗口期。",
+   "url": "https://flash.jin10.com/detail/20261222185813012800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:31",
-   "ts": "2026-12-22 10:31:40",
-   "title": "【各大银行/品牌金条价格排行一览】金十数据12月22日讯，截至2026年12月22日（星期二）10:30，各大银行/品牌金条价格涨少跌多，其中周大福、老凤祥、亚一金店等金条价格下跌，亚一金店跌幅最大，较昨日下跌23元/克。",
-   "url": "https://flash.jin10.com/detail/20261222103140194800"
+   "time": "12-22 18:53",
+   "ts": "2026-12-22 18:53:40",
+   "title": "【新赛股份：公司及多名责任人因信披违法拟被罚600万元】金十数据12月22日讯，新赛股份公告，公司于2026年6月22日收到中国证监会《立案告知书》，因涉嫌信息披露违法违规被立案。2026年12月22日，公司及相关当事人收到新疆证监局《行政处罚事先告知书》，经查明公司未及时披露与一师棉麻、汇智供应链的关联交易，2025年2月至7月关联交易金额共计6.88亿元，占2024年经审计净资产的137.27%；2025年半年度报告存在重大遗漏，未披露2025年2月至6月关联交易金额6.86亿元，占2025年半年度报告披露净资产的136.47%。新疆证监局拟对公司责令改正、给予警告，并处以600万元罚款；",
+   "url": "https://flash.jin10.com/detail/20261222185340683800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:31",
-   "ts": "2026-12-22 10:31:15",
-   "title": "金十期货12月22日讯，据Mysteel数据显示，今日MMLC电池级碳酸锂（早盘）价格较昨日上涨500元/吨，中间价报91900元/吨。",
-   "url": "https://flash.jin10.com/detail/20261222103115930800"
+   "time": "12-22 18:53",
+   "ts": "2026-12-22 18:53:20",
+   "title": "欧盟委员会主席冯德莱恩：今天，我们正向乌克兰划拨近100亿欧元。后续还会有更多资金。这些资金将用于支持乌克兰抵御侵略者的防御，并确保乌克兰能够继续自卫。",
+   "url": "https://flash.jin10.com/detail/20261222185320184800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:25",
-   "ts": "2026-12-22 10:25:29",
-   "title": "金十图示：2026年12月22日（周二）上海金早盘价为781.61元/克，较国际金价(780.26元/克)，高1.35元/克",
-   "url": "https://flash.jin10.com/detail/20261222102529358800"
+   "time": "12-22 18:53",
+   "ts": "2026-12-22 18:53:07",
+   "title": "欧盟委员会主席冯德莱恩：圣诞节期间达成停火的消息为乌克兰带来希望。现在轮到俄罗斯履行其承诺。在我们祈祷和平之际，俄罗斯仍在袭击乌基础设施并伤害平民。",
+   "url": "https://flash.jin10.com/detail/20261222185307084800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:25",
-   "ts": "2026-12-22 10:25:21",
-   "title": "金十图示：2026年12月22日（周二）亚太市场股市指数（盘初）",
-   "url": "https://flash.jin10.com/detail/20261222102521660800"
+   "time": "12-22 18:52",
+   "ts": "2026-12-22 18:52:49",
+   "title": "【正泰新能与卓阳新能源达成光伏组件分销战略合作】金十数据12月22日讯，正泰新能与南京卓阳新能源有限公司正式签署500MW光伏组件分销战略框架协议，双方将围绕2027年度光伏组件分销展开深度合作，此次合作将推动正泰新能组件在分布式光伏及更多光伏电站场景中的应用。",
+   "url": "https://flash.jin10.com/detail/20261222185249461800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:24",
-   "ts": "2026-12-22 10:24:58",
-   "title": "【受网络攻击影响，澳大利亚最大连锁超市Woolworths本季度将损失约11亿澳元】金十数据12月22日讯，瑞银预计，澳大利亚最大连锁超市Woolworths本季度将损失约11亿澳元（约合7.13亿美元）销售额，接近此前预估的两倍。连续遭受网络攻击后，公司运营受到严重冲击，部分消费者可能转向竞争对手Coles。瑞银此前预计，Woolworths第二次遭遇网络攻击后，收入将减少约6.5亿澳元。但公司随后表示，受损程度严重，线上购物服务要到2027年才能恢复。瑞银分析师预计，流失销售额中约一半将被Coles获得，其余将流向Aldi、中小型超市以及亚马逊等电商平台。网络攻击严重扰乱了Woolwort",
-   "url": "https://flash.jin10.com/detail/20261222102458924800"
+   "time": "12-22 18:52",
+   "ts": "2026-12-22 18:52:31",
+   "title": "【金隅集团：拟以1亿元-2亿元回购公司股份】金十数据12月22日讯，金隅集团公告，拟以1亿元-2亿元回购公司股份，回购价格不超过1.83元/股。回购股份的用途为为维护公司价值及股东权益，本次回购的股份拟在披露回购结果暨股份变动公告后三年内履行相关程序予以注销。按回购金额下限1亿元、价格上限1.83元/股测算，预计回购数量约5464.48万股，占总股本0.51%；按上限2亿元测算，预计回购数量约1.09亿股，占总股本1.02%。回购期限为待董事会审议通过后3个月，资金来源为自有资金或自筹资金。",
+   "url": "https://flash.jin10.com/detail/20261222185231483800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:23",
-   "ts": "2026-12-22 10:23:33",
-   "title": "【期货盯盘神器专属文章】市场深谈：南美天气点燃大豆，玉米需求仍是隐忧。Total Farm Marketing高级市场顾问海因伯格认为，天气行情来得快去得也快，1月USDA报告前需保持谨慎。点击阅读。",
-   "url": "https://flash.jin10.com/detail/20261222102333432800"
+   "time": "12-22 18:49",
+   "ts": "2026-12-22 18:49:32",
+   "title": "【云南锗业：拟定增募资不超36.25亿元 用于年产100万片磷化铟单晶片、收购云南鑫耀8.33%股权等项目】金十数据12月22日讯，云南锗业公告，公司拟向特定对象发行A股股票，募集资金总额不超过36.25亿元，用于年产100万片(6英寸当量)磷化铟单晶片建设项目、收购云南鑫耀8.3333%股权及补充流动资金。其中，磷化铟单晶片项目总投资31.87亿元，拟投入募集资金27.25亿元。",
+   "url": "https://flash.jin10.com/detail/20261222184932667800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:22",
-   "ts": "2026-12-22 10:22:23",
-   "title": "【村田制作所：AI数据中心电容器订单远超产能，计划投资1万亿日元扩产】金十数据12月22日讯，全球最大多层陶瓷电容器（MLCC）制造商日本村田制作所表示，AI数据中心需求快速增长，相关订单已大幅超过公司产能。目前公司MLCC年产量约1.5万亿只，全球市场份额约40%。村田计划投资约1万亿日元，到2030财年将MLCC业务收入较2025财年提高一倍以上。公司预计，AI相关零部件需求未来还将延伸至自动驾驶、人形机器人及医疗设备等领域。鉴于潜在需求依然强劲，村田CEO认为美国中期选举中民主党获胜不会导致AI相关资本支出大幅下降，但公司将继续关注其影响。村田股价2026年以来上涨约70%，但较6月高点",
-   "url": "https://flash.jin10.com/detail/20261222102223450800"
+   "time": "12-22 18:46",
+   "ts": "2026-12-22 18:46:26",
+   "title": "【众泰汽车：子公司江南制造获豁免债务本息4854.57万元】金十数据12月22日讯，众泰汽车公告，全资三级子公司湖南江南汽车制造有限公司于2026年12月21日收到债权人马中有出具的《债务豁免通知函》，马中有自愿豁免其持有的江南制造留债本金3923.76万元及利息930.8万元，合计4854.57万元，且不可撤销。本次债务豁免系公司前期清偿3220万元债务后，对剩余债务本金及相关利息进行豁免。公司于2026年12月21日召开第九届董事会第十二次临时会议审议通过相关议案。本次豁免预计将增加公司净资产约4800万元，增加2026年净利润约4800万元。",
+   "url": "https://flash.jin10.com/detail/20261222184626682800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:22",
-   "ts": "2026-12-22 10:22:10",
-   "title": "A股稀土永磁板块震荡上扬，英洛华涨停，九菱科技、金力永磁、中科磁业、西磁科技、正海磁材跟涨。",
-   "url": "https://flash.jin10.com/detail/20261222102210368800"
+   "time": "12-22 18:45",
+   "ts": "2026-12-22 18:45:45",
+   "title": "【深振业A：董事会同意申请注册发行不超过8.25亿元中期票据】金十数据12月22日讯，深振业A公告，公司第十一届董事会第十四次会议审议通过《关于申请注册发行中期票据并授权管理层办理有关事宜的议案》，同意公司向中国银行间市场交易商协会申请注册发行规模不超过8.25亿元（含8.25亿元）的中期票据，期限不超过3年（含3年），募集资金将用于偿还已发行的中期票据及其他合规用途。本次申请注册发行事项尚需获得中国银行间市场交易商协会批准。",
+   "url": "https://flash.jin10.com/detail/20261222184545428800"
   },
   {
    "source": "金十",
-   "time": "12-22 10:20",
-   "ts": "2026-12-22 10:20:29",
-   "title": "【中电信人工智能公司完成二轮增资引战】金十数据12月22日讯，近日，中电信人工智能科技（北京）有限公司（以下简称中电信人工智能公司）完成二轮增资引战，本轮由国调基金二期领投，同时引入的战略投资者包括：国开金融、东方明珠、南京市创新投资集团、远致星火、中国船舶、中石油昆仑资本、工银投资，老股东中车资本继续跟投。",
-   "url": "https://flash.jin10.com/detail/20261222102029921800"
-  },
-  {
-   "source": "金十",
-   "time": "12-22 10:17",
-   "ts": "2026-12-22 10:17:24",
-   "title": "春季将1100万美元变成约3亿美元后，这名交易员再次押注美股上涨，14.5万份期权的潜在回报最高可达25亿美元，不过目前仓位已经浮亏。点击查看...",
-   "url": "https://flash.jin10.com/detail/20261222101724701800"
+   "time": "12-22 18:45",
+   "ts": "2026-12-22 18:45:33",
+   "title": "【铂力特：放弃华力创股权转让优先购买权构成关联交易】金十数据12月22日讯，铂力特公告，公司放弃参股公司华力创科学(深圳)有限公司本次股权转让的优先购买权，受让方为公司实控人之一、董事长兼总经理薛蕾控制的西安博澜越合企业管理合伙企业(有限合伙)，该事项构成关联交易。本次转让对价1375万元，对应华力创5%股权，交易完成后公司持有华力创股权比例仍为9.09%，华力创仍为公司参股公司，不会对公司正常生产经营和财务状况产生不利影响。该事项已经公司董事会审议通过，关联董事已回避表决。",
+   "url": "https://flash.jin10.com/detail/20261222184533498800"
   },
   {
    "source": "老虎",
@@ -2514,13 +2487,6 @@
    "ts": "2026-12-18",
    "title": "摩根基金管理(中国)有限公司关于旗下部分基金调整申购、定期定额投资及转换转入业务限制规则的公告",
    "url": "https://fundf10.eastmoney.com/jjgg_019172.html"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-22",
-   "ts": "2026-12-16 16:10",
-   "title": "SK海力士美股盘前涨超8%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xSWt3S3hZM2RwdXJIeU51NEtQQkp3akdUV2ExWGdiV3Fvb2owaG81T1JFZmVzOHNQUFpYOWFlMkVyajBuX0hZWVRwa282R3YwSlFQOGlB?oc=5"
   },
   {
    "source": "基金公告",
@@ -2577,6 +2543,13 @@
    "ts": "2026-07-09 00:18",
    "title": "美股存储概念股盘前走低",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92MWNNNURaenU3d3VGQjEwbG8wZ0dQZ0NoVkxpUTd2V01pZXI0RWRVdW9iOFdfdnZnY1JzX2o3MURackxqNGl3N093eW5YVEEtWkoxM0xR?oc=5"
+  },
+  {
+   "source": "老虎",
+   "time": "搜索于 12-22",
+   "ts": "2025-03-06 16:00",
+   "title": "老虎证券将于3月18日美股盘前发布2024年四季度及全年财报",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mcTRuSHJEN211LV9XM2VEWVFHOWF2dFVjMnlYb3pfUnJTY1o2NkRMZFVoV3hWd2YtTG5PaThnZjVRZ3dDY2FlUFhyZ2phNFE?oc=5"
   }
  ]
 }
