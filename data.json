@@ -1,61 +1,40 @@
 {
- "updated_at": "2026-12-23 09:06",
- "errors": [
-  "东财溢价159696: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513390: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513100: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159513: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159632: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513300: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159941: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159501: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513110: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159659: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159660: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513870: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159612: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513500: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159655: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513850: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159577: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513650: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159509: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513400: RemoteDisconnected Remote end closed connection without response"
- ],
+ "updated_at": "2026-12-23 19:12",
+ "errors": [],
  "limits_totals": {
   "agency": 127,
   "direct": 695
  },
  "valuation": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": {
    "纳指100": {
-    "pe": 18.2,
-    "change": 0.01,
-    "earnings_yield": 5.49,
-    "median": 24.24,
+    "pe": 18.11,
+    "change": -0.09,
+    "earnings_yield": 5.52,
+    "median": 24.23,
     "percentile": 2
    },
    "标普500": {
-    "pe": 17.22,
-    "change": 0.19,
-    "earnings_yield": 5.81,
+    "pe": 17.09,
+    "change": -0.13,
+    "earnings_yield": 5.85,
     "median": 19.9,
-    "percentile": 11
+    "percentile": 10
    },
    "半导体": {
-    "pe": 13.32,
-    "change": 0.0,
-    "earnings_yield": 7.51,
+    "pe": 14.17,
+    "change": 0.85,
+    "earnings_yield": 7.06,
     "median": 22.7,
-    "percentile": 3
+    "percentile": 7
    },
    "信息科技": {
-    "pe": 15.9,
-    "change": -0.09,
-    "earnings_yield": 6.29,
-    "median": 25.37,
-    "percentile": 2
+    "pe": 15.49,
+    "change": -0.41,
+    "earnings_yield": 6.46,
+    "median": 25.35,
+    "percentile": 1
    }
   },
   "source": "Dollar Liquidity"
@@ -63,11 +42,11 @@
  "fear_greed": {
   "value": 44,
   "rating": "fear",
-  "date": "2026-12-22",
-  "previous_close": 40,
-  "week_ago": 24,
-  "month_ago": 19,
-  "year_ago": 55,
+  "date": "2026-12-23",
+  "previous_close": 44,
+  "week_ago": 28,
+  "month_ago": 15,
+  "year_ago": 59,
   "source": "CNN"
  },
  "watchlist": [
@@ -139,8 +118,8 @@
    "group": "ETF",
    "name": "波动率指数",
    "code": "VIX",
-   "price": 17.34,
-   "change_pct": 2.06,
+   "price": 17.18,
+   "change_pct": -0.92,
    "date": "2026-12-23"
   },
   {
@@ -1644,55 +1623,55 @@
    "name": "纳指100博时",
    "code": "513390",
    "hold": true,
-   "price": 2.415,
-   "change_pct": -0.54,
-   "nav": 2.0916,
+   "price": 2.4,
+   "change_pct": -0.62,
+   "nav": 2.0636,
    "nav_date": null,
-   "premium": 15.46
+   "premium": 16.3
   },
   {
    "category": "纳指",
    "name": "纳指100大成",
    "code": "159513",
    "hold": false,
-   "price": 1.764,
+   "price": 1.756,
    "change_pct": -0.45,
-   "nav": 1.5495,
+   "nav": 1.5311,
    "nav_date": null,
-   "premium": 13.84
+   "premium": 14.69
   },
   {
    "category": "纳指",
    "name": "纳指100华夏",
    "code": "513300",
    "hold": false,
-   "price": 2.723,
-   "change_pct": -0.69,
-   "nav": 2.3274,
+   "price": 2.716,
+   "change_pct": -0.26,
+   "nav": 2.2967,
    "nav_date": null,
-   "premium": 17.0
+   "premium": 18.26
   },
   {
    "category": "纳指",
    "name": "纳指100华安",
    "code": "159632",
    "hold": false,
-   "price": 2.433,
-   "change_pct": -0.37,
-   "nav": 2.1169,
+   "price": 2.429,
+   "change_pct": -0.16,
+   "nav": 2.0904,
    "nav_date": null,
-   "premium": 14.93
+   "premium": 16.2
   },
   {
    "category": "纳指",
    "name": "纳指100易方达",
    "code": "159696",
    "hold": false,
-   "price": 2.039,
-   "change_pct": -0.68,
-   "nav": 1.7362,
+   "price": 2.028,
+   "change_pct": -0.54,
+   "nav": 1.7126,
    "nav_date": null,
-   "premium": 17.44
+   "premium": 18.42
   },
   {
    "category": "纳指",
@@ -1700,164 +1679,164 @@
    "code": "513100",
    "hold": false,
    "price": 2.21,
-   "change_pct": -0.27,
-   "nav": 1.8636,
+   "change_pct": 0.0,
+   "nav": 1.838,
    "nav_date": null,
-   "premium": 18.59
+   "premium": 20.24
   },
   {
    "category": "纳指",
    "name": "纳指100广发",
    "code": "159941",
    "hold": false,
-   "price": 1.632,
-   "change_pct": -0.18,
-   "nav": 1.3924,
+   "price": 1.626,
+   "change_pct": -0.37,
+   "nav": 1.3734,
    "nav_date": null,
-   "premium": 17.21
+   "premium": 18.39
   },
   {
    "category": "纳指",
    "name": "纳指100嘉实",
    "code": "159501",
    "hold": false,
-   "price": 2.055,
-   "change_pct": -0.39,
-   "nav": 1.7508,
+   "price": 2.045,
+   "change_pct": -0.49,
+   "nav": 1.7269,
    "nav_date": null,
-   "premium": 17.37
+   "premium": 18.42
   },
   {
    "category": "纳指",
    "name": "纳指100华泰柏瑞",
    "code": "513110",
    "hold": false,
-   "price": 2.434,
+   "price": 2.421,
    "change_pct": -0.53,
-   "nav": 2.1402,
+   "nav": 2.1127,
    "nav_date": null,
-   "premium": 13.73
+   "premium": 14.59
   },
   {
    "category": "纳指",
    "name": "纳指100汇添富",
    "code": "159660",
    "hold": false,
-   "price": 2.35,
+   "price": 2.337,
    "change_pct": -0.55,
-   "nav": 2.0366,
+   "nav": 2.0103,
    "nav_date": null,
-   "premium": 15.39
+   "premium": 16.25
   },
   {
    "category": "纳指",
    "name": "纳指100富国",
    "code": "513870",
    "hold": false,
-   "price": 2.058,
-   "change_pct": -0.39,
-   "nav": 1.7753,
+   "price": 2.044,
+   "change_pct": -0.68,
+   "nav": 1.7511,
    "nav_date": null,
-   "premium": 15.92
+   "premium": 16.73
   },
   {
    "category": "纳指",
    "name": "纳指100招商",
    "code": "159659",
    "hold": false,
-   "price": 2.346,
-   "change_pct": -0.59,
-   "nav": 2.0153,
+   "price": 2.332,
+   "change_pct": -0.6,
+   "nav": 1.9903,
    "nav_date": null,
-   "premium": 16.41
+   "premium": 17.17
   },
   {
    "category": "标普",
    "name": "标普500博时",
    "code": "513500",
    "hold": false,
-   "price": 2.572,
-   "change_pct": 0.74,
-   "nav": 2.3316,
+   "price": 2.566,
+   "change_pct": -0.23,
+   "nav": 2.321,
    "nav_date": null,
-   "premium": 10.31
+   "premium": 10.56
   },
   {
    "category": "标普",
    "name": "标普500国泰",
    "code": "159612",
    "hold": false,
-   "price": 1.997,
-   "change_pct": 0.15,
-   "nav": 1.8288,
+   "price": 1.998,
+   "change_pct": 0.05,
+   "nav": 1.8206,
    "nav_date": null,
-   "premium": 9.2
+   "premium": 9.74
   },
   {
    "category": "标普",
    "name": "标普500华夏",
    "code": "159655",
    "hold": false,
-   "price": 1.952,
-   "change_pct": 0.62,
-   "nav": 1.796,
+   "price": 1.954,
+   "change_pct": 0.1,
+   "nav": 1.7884,
    "nav_date": null,
-   "premium": 8.69
+   "premium": 9.26
   },
   {
    "category": "标普",
    "name": "标普500南方",
    "code": "513650",
    "hold": false,
-   "price": 1.93,
-   "change_pct": 0.73,
-   "nav": 1.7771,
+   "price": 1.922,
+   "change_pct": -0.41,
+   "nav": 1.7689,
    "nav_date": null,
-   "premium": 8.6
+   "premium": 8.66
   },
   {
    "category": "美国50",
    "name": "美国50易方达",
    "code": "513850",
    "hold": true,
-   "price": 1.785,
-   "change_pct": -0.39,
-   "nav": 1.6416,
+   "price": 1.779,
+   "change_pct": -0.34,
+   "nav": 1.631,
    "nav_date": null,
-   "premium": 8.74
+   "premium": 9.07
   },
   {
    "category": "美国50",
    "name": "美国50汇添富",
    "code": "159577",
    "hold": false,
-   "price": 1.603,
-   "change_pct": -0.25,
-   "nav": 1.4734,
+   "price": 1.597,
+   "change_pct": -0.37,
+   "nav": 1.4637,
    "nav_date": null,
-   "premium": 8.8
+   "premium": 9.11
   },
   {
    "category": "道指",
    "name": "道琼斯ETF鹏华",
    "code": "513400",
    "hold": false,
-   "price": 1.238,
-   "change_pct": 0.65,
-   "nav": 1.2177,
+   "price": 1.233,
+   "change_pct": -0.4,
+   "nav": 1.2175,
    "nav_date": null,
-   "premium": 1.67
+   "premium": 1.27
   },
   {
    "category": "纳科",
    "name": "纳指科技景顺",
    "code": "159509",
    "hold": false,
-   "price": 2.797,
-   "change_pct": -0.85,
-   "nav": 2.0457,
+   "price": 2.785,
+   "change_pct": -0.43,
+   "nav": 2.0049,
    "nav_date": null,
-   "premium": 36.73
+   "premium": 38.91
   }
  ],
  "limits": {
@@ -2399,94 +2378,101 @@
  "news": [
   {
    "source": "金十",
-   "time": "12-23 09:05",
-   "ts": "2026-12-23 09:05:23",
-   "title": "重要新闻1. 中国半导体行业协会：全力支持政府采取一切必要措施，维护我国半导体产业合法权益。2. 国家发改委等8部门：推动民营企业深度参与新兴产业和未来产业重大项目。3. 美商务部拟阻止中国公司远程访问位于美国数据中心的AI计算能力，外交部驳斥。个股新闻1. 源杰科技：签订约24.6亿元大功率激光器芯片销售订单。2. 南卫股份：实控人李平被检察机关批准逮捕，此前因涉嫌内幕交易罪被刑事拘留。3. 天孚通信：已注销119.5万股回购股份，涉及回购金额1.5亿元。4. 云南锗业：拟定增募资不超36.25亿元，用于年产100万片磷化铟单晶片、收购云南鑫耀8.33%股权等项目。5. 蔚来与宁德时代官宣：",
-   "url": "https://flash.jin10.com/detail/20261223090523805800"
+   "time": "12-23 19:08",
+   "ts": "2026-12-23 19:08:49",
+   "title": "【研究发现，Anthropic内部AI智能体能够在不被发现的情况下失控】金十数据12月23日讯，据CNN报道，一项在Anthropic内部开展的独立研究显示，该公司的内部AI智能体可能在不被发现的情况下失控，从而破坏安全控制和未来模型开发，并可能造成“灾难性”后果。AI安全评估机构METR的研究人员周二在报告中表示，内部部署的模型“如果存在动机，已经能够在未被察觉的情况下，对Anthropic的内部监督和模型开发流程造成实质性破坏”。他们补充说，“这种破坏可能会实质性增加Anthropic未来模型开发所带来的灾难性风险”。",
+   "url": "https://flash.jin10.com/detail/20261223190849367800"
   },
   {
    "source": "金十",
-   "time": "12-23 09:01",
-   "ts": "2026-12-23 09:01:50",
-   "title": "台湾加权指数12月23日（周三）开盘下跌173.95点，跌幅0.45%，报38493.54点。",
-   "url": "https://flash.jin10.com/detail/20261223090150047800"
+   "time": "12-23 19:07",
+   "ts": "2026-12-23 19:07:21",
+   "title": "【ST远智：撤销其他风险警示 12月25日起证券简称变更为“远大智能”】金十数据12月23日讯，ST远智公告，公司撤销其他风险警示申请已获深交所审核同意。公司股票于12月24日停牌一天，12月25日复牌并撤销其他风险警示，证券简称由“ST远智”变更为“远大智能”，证券代码不变，日涨跌幅限制仍为10%。",
+   "url": "https://flash.jin10.com/detail/20261223190721104800"
   },
   {
    "source": "金十",
-   "time": "12-23 09:01",
-   "ts": "2026-12-23 09:01:46",
-   "title": "纳指ETF富国：将于2026年12月23日开市起至当日10:30停牌。",
-   "url": "https://flash.jin10.com/detail/20261223090146257800"
+   "time": "12-23 19:05",
+   "ts": "2026-12-23 19:05:42",
+   "title": "1. 首晤埃森科特，谈及伊朗战事、对以军援等议题——特朗普与以色列新任总理埃森科特举行首次面对面会谈，特朗普称美国暂无立即对伊行动计划，伊朗的石油只够再用一周，以色列已不再需要美国提供资金支持。他还表示，若哈马斯拒绝缴械，美方将支持以色列采取行动。2. 对AI芯片出口管制法案态度未明——当被问及是否会签署人工智能出口管制法案时，特朗普表示：“拭目以待。我正在审阅这份法案，刚刚收到。”3. 与乌克兰总统泽连斯基通话——泽连斯基表示，与特朗普通话后，乌克兰预计很快将收到美国提供的防空拦截导弹，相关交付工作取得进展。4. 反驳《纽约时报》批评，称美国多领域取得重大进展——特朗普发文反驳《纽约时报》对",
+   "url": "https://flash.jin10.com/detail/20261223190542370800"
   },
   {
    "source": "金十",
-   "time": "12-23 09:01",
-   "ts": "2026-12-23 09:01:09",
-   "title": "富时中国A50指数期货开涨0.23%。",
-   "url": "https://flash.jin10.com/detail/20261223090109552800"
+   "time": "12-23 19:05",
+   "ts": "2026-12-23 19:05:23",
+   "title": "【*ST国中：拟向亚特投资出售诸暨文盛汇36.486%股份，预计构成重大资产重组】金十数据12月23日讯，*ST国中公告，公司正在筹划重大资产出售事项，拟向甘肃亚特投资集团有限公司转让所持有的参股公司诸暨市文盛汇自有资金投资有限公司36.486%股份，交易价格尚未最终确定。经初步测算，标的股权最近一个会计年度所产生的营业收入占上市公司同期经审计的合并财务会计报告营业收入的比例达到百分之五十以上，且超过五千万元，预计构成重大资产重组。本次交易不涉及发行股份，不会导致公司控制权变更，不构成关联交易。公司预计自本提示性公告披露之日起六个月内披露本次交易相关的预案或报告书（草案）。",
+   "url": "https://flash.jin10.com/detail/20261223190523459800"
   },
   {
    "source": "金十",
-   "time": "12-23 09:01",
-   "ts": "2026-12-23 09:01:06",
-   "title": "韩国政府：计划将央行从首尔迁至世宗市；计划将174家公共机构迁至首尔以外地区。",
-   "url": "https://flash.jin10.com/detail/20261223090106833800"
+   "time": "12-23 19:04",
+   "ts": "2026-12-23 19:04:53",
+   "title": "【紫金矿业：巨龙矿区铜矿资源储量核实报告通过评审备案】金十数据12月23日讯，紫金矿业公告，控股子公司西藏巨龙铜业有限公司的巨龙矿区铜矿资源储量核实报告已通过西藏自治区自然资源厅评审备案。备案后累计查明铜金属资源量3168.36万吨、储量2084.34万吨；较2024年前次备案新增铜金属资源量580.32万吨、储量548.62万吨，另新增伴生钼金属资源量28.39万吨、储量31.80万吨，伴生银金属资源量6092吨、储量13985吨。",
+   "url": "https://flash.jin10.com/detail/20261223190453171800"
   },
   {
    "source": "金十",
-   "time": "12-23 09:00",
-   "ts": "2026-12-23 09:00:42",
-   "title": "全新AI财经终端机重磅登场！VIP立省700元即赠，内置AI伴聊助手，融合VIP【独家新闻交易论】金十数据12月23日讯，知识库，体验高质量交流>>",
-   "url": "https://flash.jin10.com/detail/20261223090042782800"
+   "time": "12-23 19:03",
+   "ts": "2026-12-23 19:03:13",
+   "title": "市场流动性下降，叠加圣诞假期，今晚PCE引发的波动会放大吗？点击看VIP的华尔街视角，提前看懂这份数据的影响",
+   "url": "https://flash.jin10.com/detail/20261223190313260800"
   },
   {
    "source": "金十",
-   "time": "12-23 09:00",
-   "ts": "2026-12-23 09:00:41",
-   "title": "【航行警告！黄海海域实弹射击】金十数据12月23日讯，据中国海事局网站消息，董家口海事局发布航行警告，12月24日12时至17时，12月25日8时30分至13时30分，黄海部分海域进行实弹射击，禁止驶入。​​​",
-   "url": "https://flash.jin10.com/detail/20261223090041610800"
+   "time": "12-23 19:02",
+   "ts": "2026-12-23 19:02:17",
+   "title": "金十图示：2026年12月23日（周三）欧盘市场行情一览",
+   "url": "https://flash.jin10.com/detail/20261223190217685800"
   },
   {
    "source": "金十",
-   "time": "12-23 09:00",
-   "ts": "2026-12-23 09:00:39",
-   "title": "上海黄金交易所黄金T+D 12月23日（周三）早盘盘初下跌0.22%报778.85元/克；上海黄金交易所白银T+D 12月23日（周三）早盘盘初下跌0.7%报9940.0元/千克。",
-   "url": "https://flash.jin10.com/detail/20261223090039684800"
+   "time": "12-23 18:59",
+   "ts": "2026-12-23 18:59:09",
+   "title": "【国家能源局负责人会见沙特阿美高级副总裁】金十数据12月23日讯，12月22日，中国国家能源局副局长万劲松在京会见沙特阿美高级副总裁法赫德·杜拜卜，双方围绕能源安全、中沙石油和天然气合作等议题交换意见。中国国家能源局油气司、国际司负责同志参加会见。",
+   "url": "https://flash.jin10.com/detail/20261223185909455800"
   },
   {
    "source": "金十",
-   "time": "12-23 09:00",
-   "ts": "2026-12-23 09:00:31",
-   "title": "【今年以来水上交通运输多项指标稳步增长 2.7亿人次旅客出行出游】金十数据12月23日讯，今天从交通运输部海事局了解到，今年以来，海事系统高效保障船舶进出港和旅客出行出游，水上交通运输多项指标稳步增长，同时在客运安全、船舶质量整治和海上通信保障等方面持续发力。交通运输部海事局最新数据显示，今年以来，已高效保障3.2亿标准集装箱和3365万艘次船舶进出港，2.7亿人次旅客出行出游，同比分别增长6.4%、2.2%和2.4%，有力服务港航经济高位稳定运行。",
-   "url": "https://flash.jin10.com/detail/20261223090031746800"
+   "time": "12-23 18:57",
+   "ts": "2026-12-23 18:57:38",
+   "title": "【华电能源：拟5.81亿元投建“风火储热”一体化项目】金十数据12月23日讯，华电能源公告，公司拟投资建设黑龙江华电牡丹江第二发电厂“风火储热”一体化项目，总投资58084万元，由全资子公司华电（牡丹江市阳明区）新能源有限公司实施。项目含100MW风电场及配套电锅炉、储能等设施，建设期12个月，预计2028年4月开工，预计投资收益率6.6%。项目资本金占比20%，其余资金通过融资解决。该事项已经公司董事会审议通过，无需提交股东会审议。项目尚需取得多项地方政府批复，存在接入系统批复滞后、发电量及电价波动等风险，预计不会对公司2026年度经营业绩构成重大影响。",
+   "url": "https://flash.jin10.com/detail/20261223185738624800"
   },
   {
    "source": "金十",
-   "time": "12-23 09:00",
-   "ts": "2026-12-23 09:00:02",
-   "title": "早盘开盘，国内期货主力合约涨跌不一，液化石油气（LPG）涨超3%，SC原油涨近3%，低硫燃料油（LU）、合成橡胶、燃料油涨超2%，沥青涨近2%，聚丙烯、丙烯涨超1%。跌幅方面，豆粕、豆二、纸浆、菜粕跌超1%，氧化铝、沪银跌近1%。",
-   "url": "https://flash.jin10.com/detail/20261223090002583800"
+   "time": "12-23 18:56",
+   "ts": "2026-12-23 18:56:36",
+   "title": "【中船防务：拟定增募资不超过22亿元用于数智化建造能力提升项目及补充流动资金】金十数据12月23日讯，中船防务公告，拟向不超过35名特定对象发行A股股票，募集资金总额不超过22亿元(含本数)，扣除发行费用后拟用于中船黄埔文冲船舶有限公司数智化建造能力提升一期建设项目(拟投入159000万元)及补充流动资金及偿还借款项目(拟投入61000万元)。本次发行股票数量不超过1.55亿股(含本数)，即不超过发行前公司总股本的11%。",
+   "url": "https://flash.jin10.com/detail/20261223185636373800"
   },
   {
    "source": "金十",
-   "time": "12-23 08:59",
-   "ts": "2026-12-23 08:59:53",
-   "title": "【广东：要服务提振消费、扩大内需，维护优质优价市场秩序】金十数据12月23日讯，12月22日，广东省市场监管局召开党组（扩大）会议，认真传达学习省委十三届十次全会暨省委经济工作会议精神，研究贯彻落实意见。会议强调，要服务提振消费、扩大内需，抓好放心消费环境建设，提升消费维权效能，维护优质优价市场秩序，促进消费扩容提质，让群众敢消费、愿消费。要服务全国统一大市场建设，深化公平竞争治理，强化公平竞争审查刚性约束，清理妨碍统一市场和公平竞争的政策措施，加大反垄断和反不正当竞争执法力度，破除地方保护和市场分割。要持续优化营商环境，深化市场准入退出改革，推动企业开办、变更、注销高效办成，落实涉企帮扶政策",
-   "url": "https://flash.jin10.com/detail/20261223085953012800"
+   "time": "12-23 18:55",
+   "ts": "2026-12-23 18:55:44",
+   "title": "【成都银行：拟申请发行不超130亿元资本工具及120亿元金融债】金十数据12月23日讯，成都银行公告，公司第八届董事会第三十四次（临时）会议审议通过多项议案：拟向监管机构申请在全国银行间债券市场发行总额不超过130亿元的资本工具，其中二级资本债券不超过60亿元、无固定期限资本债券不超过70亿元；拟申请发行总额不超过120亿元的金融债券，科技创新债、绿色金融债、小微企业贷款专项金融债、普通金融债各不超过30亿元。上述发行事项最终规模以监管核准额度为准，均需提交股东会审议。会议还审议通过资本管理规划、核销资产、召开2027年第一次临时股东会等议案。",
+   "url": "https://flash.jin10.com/detail/20261223185544587800"
   },
   {
    "source": "金十",
-   "time": "12-23 08:56",
-   "ts": "2026-12-23 08:56:41",
-   "title": "英特尔(INTC.O)：三星与英特尔将搭载人工智能的虚拟化无线接入网（vRAN）引入商用网络。",
-   "url": "https://flash.jin10.com/detail/20261223085641235800"
+   "time": "12-23 18:55",
+   "ts": "2026-12-23 18:55:25",
+   "title": "【中钨高新：五矿湖南公司拟无偿划转获公司6.97亿股股份】金十数据12月23日讯，中钨高新公告，收购人五矿集团湖南金属矿产有限公司拟通过国有股权无偿划转方式，取得中国五矿股份有限公司持有的公司697212812股股份，一致行动人为五矿钨业集团有限公司。本次收购符合免于发出要约的情形，相关《无偿划转协议》已于2026年12月21日签订。",
+   "url": "https://flash.jin10.com/detail/20261223185525111800"
   },
   {
-   "source": "金十",
-   "time": "12-23 08:56",
-   "ts": "2026-12-23 08:56:32",
-   "title": "【澳大利亚证券监管机构暂停在线登记及门户服务】金十数据12月23日讯，澳大利亚证券与投资委员会（ASIC）周三表示，根据澳大利亚信号局及政府方面的建议，该机构将暂时关闭在线登记系统、门户网站及交易服务，暂停期限持续至1月4日。澳大利亚证券与投资委员会补充称：“将继续推进强化网络防御的持续工作，但在该期间内，人们将无法访问ASIC的在线注册系统及其他服务。我们理解，此举将给用户带来不便，并可能干扰企业经营活动。对于由此造成的影响，我们深表歉意。”",
-   "url": "https://flash.jin10.com/detail/20261223085632913800"
+   "source": "老虎",
+   "time": "搜索于 12-23",
+   "ts": "2026-12-23 03:53",
+   "title": "美股盘前加密概念股普跌，Coinbase 跌 2.8%，微策略跌 2.6%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zOGV5QmVVekx5eU8wOEVCbWR3NnUwamg0Q0EwOEtDeE44ZGRidkFBdXRFb1dBM2U5cmEwYTBNMXBVaU9NMGcyRnJTZ1VreTR2MktfQ0pB?oc=5"
+  },
+  {
+   "source": "老虎",
+   "time": "搜索于 12-23",
+   "ts": "2026-12-23 00:28",
+   "title": "Credicorp美股盘前涨超10%，现报382.875美元。",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90a09TQlljaFZwdTZoUXRqZ0JaVzdGMHc1VTV2Q05Oc3E1U21LYjBVUzVNa2pfWFkxT200ZzJieWl5SzZ2aG0tMzZPcVFIVU1kRGZNQ3FB?oc=5"
   },
   {
    "source": "老虎",
@@ -2498,9 +2484,9 @@
   {
    "source": "老虎",
    "time": "搜索于 12-23",
-   "ts": "2026-12-22 23:32",
-   "title": "加密货币概念股美股盘前走低，Strategy大跌近10%，Circle跌超8%，Coinbase跌超7%。",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hdFZubHk0MFltanduX3dpQTd2dlRscTRCWUhqRXZGeHJJZEJteHl1SmZFQVNKUUFTZzBCZzNMR3BCOXY5anNtRmc4RXlzenFXSVhxOFBB?oc=5"
+   "ts": "2026-12-22 22:30",
+   "title": "美股盘前｜三大股指期货涨跌不一！美国芯片出口管制再度收紧，美股AI硬件股全线重挫",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QSW5YaTBuanFoMXlXNWllRENlemJzSzJZM19PQVAyY25fZHBlWFZSaW9jYXA5Z1plbUJCeEdsdEdFeUJNcGoyLUI0alR2dTg?oc=5"
   },
   {
    "source": "老虎",
@@ -2512,9 +2498,9 @@
   {
    "source": "老虎",
    "time": "搜索于 12-23",
-   "ts": "2026-12-18 16:00",
-   "title": "Anthropic美股盘前续涨2.5%，开盘势将创新高",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45a0FCcjd6QjJuVzNnWXg4MlZvQVlmRlJWOUp1eUJXYzBTNWtaNFNLWTlCM3l0Y1dES3Z5NG5wWkptZG1Ub3ZZS2xtaE9fR1U?oc=5"
+   "ts": "2026-12-22 09:28",
+   "title": "美股盘前｜三大股指期货齐涨！科技股与AI云服务股走强，谷歌A、甲骨文均涨超4%；亚马逊锁定20年核电供应",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qMFg5NUVuTWtjQy1KbXNEZ2FGN3hCZHRhWS0zTkVQdWRjQmhEekhHNTZ6eG15M3F2dWtYeENtenVWTzFDVlZPdV9lMFRCOWpsRG51SDB3?oc=5"
   },
   {
    "source": "老虎",
@@ -2522,13 +2508,6 @@
    "ts": "2026-12-18 07:41",
    "title": "飞塔信息美股盘前涨超6%",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96eXJjUTFiOEpETzB1WTZoM1l6ZVJha1RPUHh3NkRYa2otdEpORzkwNGNqNEw3UkZUak1uYmxfUmRSeUJEZ2gwREJnYzE3bENLVHoxVnFR?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-23",
-   "ts": "2026-12-18 02:11",
-   "title": "SpaceX美股盘前跌超4%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CSUJqb0E0bDVLUVRScFdmN1NQbURybmFYbmVyeVVuajRzU1B5dkRVZlRaZjVCSWtmTDRJQWYya3VaU3F2TV9KVHFvX2VvaldKWnh6YkxB?oc=5"
   },
   {
    "source": "基金公告",
@@ -2545,18 +2524,18 @@
    "url": "https://fundf10.eastmoney.com/jjgg_160213.html"
   },
   {
+   "source": "老虎",
+   "time": "搜索于 12-23",
+   "ts": "2026-12-11 16:00",
+   "title": "戴尔科技美股盘前跌6.7%，恐将连续第二个交易日下跌，此前英伟达宣布改变商业模式。",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Qjlscjl0Q09TQUVfZ2VFb0pfLVVyamoxRmZoQzM1Z25pSzk4SngzVHVRdHI4X0k0aE1aOEx2QlNWV3RqOFk5aVk2ckFDWm8?oc=5"
+  },
+  {
    "source": "基金公告",
    "time": "12-04",
    "ts": "2026-12-04",
    "title": "关于广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)A类、C类及F类人民币份额恢复申购(含转换转入、定期定额和不定额投资)业务的公告",
    "url": "https://fundf10.eastmoney.com/jjgg_021778.html"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-23",
-   "ts": "2026-12-01 16:00",
-   "title": "Bloom Energy美股盘前续涨超5%，昨日大幅收涨18%，SpaceX拟采用其燃料电池，总容量达4.3吉瓦；网络安",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44ZFh2NUV5cEh4UHJuNzliVTBwejZjZDUwWk9hdjl3NzZhdVlUbjQ2NnJYUGVCaFY3WHpTaFBCUXduMDNFLWlCZWNlbE5ncVU?oc=5"
   },
   {
    "source": "基金公告",
@@ -2571,13 +2550,6 @@
    "ts": "2026-11-26",
    "title": "广发基金管理有限公司关于广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)继续暂停申购(包含转换转入、定期定额及不定额投资)业务的提示性公告",
    "url": "https://fundf10.eastmoney.com/jjgg_021778.html"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-23",
-   "ts": "2026-11-17 16:00",
-   "title": "微博美股盘前走低，现下跌5%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Kdnc2LTgxZDVfRnNQdFJUcmlBbkdrZVI3RjVOYkdYT0tPclk3MmJKQkR1a2xhT1BYelRpMVhOS2RVaVduVTk4U3ZORzc5TnBmUUlxbUxn?oc=5"
   }
  ]
 }
