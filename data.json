@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 00:15",
+ "updated_at": "2026-12-24 03:50",
  "errors": [],
  "limits_totals": {
   "agency": 127,
@@ -54,496 +54,496 @@
    "group": "ETF",
    "name": "纳指100ETF",
    "code": "QQQ",
-   "price": 671.45,
-   "change_pct": 0.34,
+   "price": 674.68,
+   "change_pct": 0.82,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "标普500ETF",
    "code": "SPY",
-   "price": 729.03,
-   "change_pct": 0.05,
+   "price": 732.65,
+   "change_pct": 0.54,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "道琼斯ETF",
    "code": "DIA",
-   "price": 497.41,
-   "change_pct": 0.06,
+   "price": 499.44,
+   "change_pct": 0.47,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "半导体ETF",
    "code": "SMH",
-   "price": 442.41,
-   "change_pct": -0.32,
+   "price": 447.07,
+   "change_pct": 0.73,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "内存ETF",
    "code": "DRAM",
-   "price": 40.16,
-   "change_pct": -0.21,
+   "price": 40.56,
+   "change_pct": 0.77,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "信息科技ETF",
    "code": "VGT",
-   "price": 107.09,
-   "change_pct": -0.04,
+   "price": 107.86,
+   "change_pct": 0.68,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "软件ETF",
    "code": "IGV",
-   "price": 103.16,
-   "change_pct": -0.32,
+   "price": 103.41,
+   "change_pct": -0.08,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "原油ETF",
    "code": "USO",
-   "price": 137.56,
-   "change_pct": -3.53,
+   "price": 137.37,
+   "change_pct": -3.66,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "波动率指数",
    "code": "VIX",
-   "price": 16.67,
-   "change_pct": -3.86,
+   "price": 15.88,
+   "change_pct": -8.42,
    "date": "2026-12-24"
   },
   {
    "group": "ETF",
    "name": "黄金ETF",
    "code": "GLD",
-   "price": 327.46,
-   "change_pct": -0.67,
+   "price": 330.33,
+   "change_pct": 0.2,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "比特币ETF",
    "code": "IBIT",
-   "price": 26.4,
-   "change_pct": -0.71,
+   "price": 26.61,
+   "change_pct": 0.08,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "红利ETF",
    "code": "SCHD",
-   "price": 34.45,
-   "change_pct": 0.33,
+   "price": 34.47,
+   "change_pct": 0.36,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "小盘股ETF",
    "code": "IWM",
-   "price": 264.95,
-   "change_pct": -0.24,
+   "price": 266.36,
+   "change_pct": 0.29,
    "date": "2026-12-23"
   },
   {
    "group": "ETF",
    "name": "生物科技ETF",
    "code": "XBI",
-   "price": 154.54,
-   "change_pct": -0.62,
+   "price": 156.65,
+   "change_pct": 0.74,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "苹果",
    "code": "AAPL",
-   "price": 341.06,
-   "change_pct": -0.14,
+   "price": 342.56,
+   "change_pct": 0.3,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "英伟达",
    "code": "NVDA",
-   "price": 135.87,
-   "change_pct": 0.7,
+   "price": 139.08,
+   "change_pct": 3.08,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "微软",
    "code": "MSFT",
-   "price": 456.19,
-   "change_pct": -0.59,
+   "price": 458.8,
+   "change_pct": -0.02,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "谷歌",
    "code": "GOOG",
-   "price": 283.62,
-   "change_pct": -0.84,
+   "price": 285.13,
+   "change_pct": -0.31,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "Anthropic",
    "code": "ANT",
-   "price": 149.53,
-   "change_pct": 8.47,
+   "price": 152.01,
+   "change_pct": 10.27,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "SpaceX",
    "code": "SPCX",
-   "price": 158.86,
-   "change_pct": 5.66,
+   "price": 155.83,
+   "change_pct": 3.64,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "特斯拉",
    "code": "TSLA",
-   "price": 390.9,
-   "change_pct": -0.32,
+   "price": 393.23,
+   "change_pct": 0.27,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "美光",
    "code": "MU",
-   "price": 763.65,
-   "change_pct": -1.33,
+   "price": 768.88,
+   "change_pct": -0.65,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "亚马逊",
    "code": "AMZN",
-   "price": 270.4,
-   "change_pct": -0.89,
+   "price": 272.1,
+   "change_pct": -0.27,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "Meta",
    "code": "META",
-   "price": 724.14,
-   "change_pct": -1.08,
+   "price": 730.81,
+   "change_pct": -0.17,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "AMD",
    "code": "AMD",
-   "price": 476.29,
-   "change_pct": 0.14,
+   "price": 479.36,
+   "change_pct": 0.78,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "博通",
    "code": "AVGO",
-   "price": 394.49,
-   "change_pct": 1.43,
+   "price": 396.52,
+   "change_pct": 1.95,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "英特尔",
    "code": "INTC",
-   "price": 56.43,
-   "change_pct": -0.78,
+   "price": 56.96,
+   "change_pct": 0.16,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "台积电",
    "code": "TSM",
-   "price": 344.25,
-   "change_pct": -0.82,
+   "price": 347.26,
+   "change_pct": 0.05,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "高通",
    "code": "QCOM",
-   "price": 162.13,
-   "change_pct": 0.21,
+   "price": 162.45,
+   "change_pct": 0.41,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "闪迪",
    "code": "SNDK",
-   "price": 85.2,
-   "change_pct": -1.33,
+   "price": 86.41,
+   "change_pct": 0.08,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "SK海力士",
    "code": "SKHY",
-   "price": 124.35,
-   "change_pct": -0.79,
+   "price": 126.23,
+   "change_pct": 0.71,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "甲骨文",
    "code": "ORCL",
-   "price": 116.73,
-   "change_pct": -1.13,
+   "price": 118.31,
+   "change_pct": 0.21,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "阿斯麦",
    "code": "ASML",
-   "price": 1345.46,
-   "change_pct": -0.34,
+   "price": 1358.54,
+   "change_pct": 0.63,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "Arm",
    "code": "ARM",
-   "price": 184.37,
-   "change_pct": -1.47,
+   "price": 185.57,
+   "change_pct": -0.83,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "Palantir",
    "code": "PLTR",
-   "price": 206.67,
-   "change_pct": 0.45,
+   "price": 207.11,
+   "change_pct": 0.66,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "Bloom Energy",
    "code": "BE",
-   "price": 208.76,
-   "change_pct": 0.85,
+   "price": 214.22,
+   "change_pct": 3.48,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "CoreWeave",
    "code": "CRWV",
-   "price": 53.3,
-   "change_pct": 1.98,
+   "price": 55.64,
+   "change_pct": 6.45,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "Salesforce",
    "code": "CRM",
-   "price": 153.66,
-   "change_pct": -0.67,
+   "price": 153.99,
+   "change_pct": -0.46,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "奈飞",
    "code": "NFLX",
-   "price": 64.47,
-   "change_pct": 2.01,
+   "price": 64.52,
+   "change_pct": 2.08,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "Spotify",
    "code": "SPOT",
-   "price": 616.84,
-   "change_pct": -0.3,
+   "price": 613.9,
+   "change_pct": -0.78,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "联合健康",
    "code": "UNH",
-   "price": 348.38,
-   "change_pct": 1.24,
+   "price": 346.2,
+   "change_pct": 0.61,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "礼来",
    "code": "LLY",
-   "price": 1328.8,
-   "change_pct": 0.54,
+   "price": 1331.55,
+   "change_pct": 0.74,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "诺和诺德",
    "code": "NVO",
-   "price": 39.1,
-   "change_pct": 0.85,
+   "price": 39.21,
+   "change_pct": 1.13,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "安进",
    "code": "AMGN",
-   "price": 470.58,
-   "change_pct": 0.78,
+   "price": 473.45,
+   "change_pct": 1.39,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "再生元",
    "code": "REGN",
-   "price": 1041.34,
-   "change_pct": 0.89,
+   "price": 1041.15,
+   "change_pct": 0.87,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "赛诺菲",
    "code": "SNY",
-   "price": 53.6,
-   "change_pct": 0.78,
+   "price": 53.89,
+   "change_pct": 1.34,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "Moderna",
    "code": "MRNA",
-   "price": 242.14,
-   "change_pct": -2.88,
+   "price": 249.31,
+   "change_pct": 0.0,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "IQVIA",
    "code": "IQV",
-   "price": 271.41,
-   "change_pct": -0.15,
+   "price": 272.4,
+   "change_pct": 0.21,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "高盛",
    "code": "GS",
-   "price": 806.32,
-   "change_pct": -0.64,
+   "price": 813.24,
+   "change_pct": 0.22,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "摩根大通",
    "code": "JPM",
-   "price": 307.54,
-   "change_pct": 0.01,
+   "price": 309.58,
+   "change_pct": 0.68,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "Circle",
    "code": "CRCL",
-   "price": 46.09,
-   "change_pct": -1.08,
+   "price": 46.39,
+   "change_pct": -0.43,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "可口可乐",
    "code": "KO",
-   "price": 93.73,
-   "change_pct": 0.48,
+   "price": 93.5,
+   "change_pct": 0.24,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "麦当劳",
    "code": "MCD",
-   "price": 284.74,
-   "change_pct": 0.29,
+   "price": 284.24,
+   "change_pct": 0.12,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "好市多",
    "code": "COST",
-   "price": 1047.57,
-   "change_pct": -0.01,
+   "price": 1047.19,
+   "change_pct": -0.05,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "沃尔玛",
    "code": "WMT",
-   "price": 123.26,
-   "change_pct": 0.26,
+   "price": 123.12,
+   "change_pct": 0.15,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "拼多多",
    "code": "PDD",
-   "price": 90.04,
-   "change_pct": 0.79,
+   "price": 89.99,
+   "change_pct": 0.74,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "阿里巴巴",
    "code": "BABA",
-   "price": 84.34,
-   "change_pct": -0.37,
+   "price": 84.89,
+   "change_pct": 0.29,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "理想汽车",
    "code": "LI",
-   "price": 12.2,
-   "change_pct": -0.16,
+   "price": 12.25,
+   "change_pct": 0.2,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "小鹏汽车",
    "code": "XPEV",
-   "price": 9.53,
-   "change_pct": -3.73,
+   "price": 9.54,
+   "change_pct": -3.69,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "法拉利",
    "code": "RACE",
-   "price": 410.47,
-   "change_pct": 0.19,
+   "price": 412.92,
+   "change_pct": 0.79,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "丰田",
    "code": "TM",
-   "price": 222.0,
-   "change_pct": 0.4,
+   "price": 222.33,
+   "change_pct": 0.55,
    "date": "2026-12-23"
   },
   {
    "group": "个股",
    "name": "皇家加勒比",
    "code": "RCL",
-   "price": 307.85,
-   "change_pct": -0.31,
+   "price": 308.44,
+   "change_pct": -0.12,
    "date": "2026-12-23"
   }
  ],
@@ -811,8 +811,8 @@
    },
    {
     "date": "2026-12-23",
-    "value": 107.68,
-    "close": 671.48
+    "value": 108.2,
+    "close": 674.75
    }
   ],
   "SPY": [
@@ -1078,8 +1078,8 @@
    },
    {
     "date": "2026-12-23",
-    "value": 107.52,
-    "close": 729.03
+    "value": 108.06,
+    "close": 732.69
    }
   ],
   "DIA": [
@@ -1345,8 +1345,8 @@
    },
    {
     "date": "2026-12-23",
-    "value": 105.08,
-    "close": 497.41
+    "value": 105.51,
+    "close": 499.46
    }
   ],
   "VGT": [
@@ -1612,8 +1612,8 @@
    },
    {
     "date": "2026-12-23",
-    "value": 110.52,
-    "close": 107.09
+    "value": 111.32,
+    "close": 107.87
    }
   ]
  },
@@ -2378,108 +2378,115 @@
  "news": [
   {
    "source": "金十",
-   "time": "12-24 00:13",
-   "ts": "2026-12-24 00:13:34",
-   "title": "巴西候任财政部长特拉布科：费利佩·萨尔托将出任财政部国库秘书，塞缪尔·佩索阿将出任经济政策秘书。",
-   "url": "https://flash.jin10.com/detail/20261224001334720800"
+   "time": "12-24 03:43",
+   "ts": "2026-12-24 03:43:03",
+   "title": "布伦特原油期货结算价为每桶90.65美元，下跌3.25美元，跌幅3.46%。",
+   "url": "https://flash.jin10.com/detail/20261224034303315800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:12",
-   "ts": "2026-12-24 00:12:10",
-   "title": "【乌称俄军持续袭击基辅 已致6死多伤】金十数据12月24日讯，当地时间23日，乌克兰基辅市市长克利奇科通报称，自22日晚以来，俄军使用各类无人机和导弹持续袭击乌克兰首都基辅，当地住宅楼及其他基础设施等遭到破坏。克利奇科称，仅23日白天，俄军袭击已导致基辅6人死亡，另有10人受伤。",
-   "url": "https://flash.jin10.com/detail/20261224001210647800"
+   "time": "12-24 03:40",
+   "ts": "2026-12-24 03:40:51",
+   "title": "阿富汗国防部：据报告，当时在现场的大多数人非死即伤。",
+   "url": "https://flash.jin10.com/detail/20261224034051641800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:10",
-   "ts": "2026-12-24 00:10:50",
-   "title": "也门政府军：在塔伊兹前线有221名胡塞武装成员被击毙，在该地区摧毁了36辆胡塞车辆和作战小组。",
-   "url": "https://flash.jin10.com/detail/20261224001050844800"
+   "time": "12-24 03:39",
+   "ts": "2026-12-24 03:39:10",
+   "title": "阿富汗国防部：中心约有60名巴基斯坦情报人员、武装分子及其他组织成员在场。",
+   "url": "https://flash.jin10.com/detail/20261224033910934800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:10",
-   "ts": "2026-12-24 00:10:20",
-   "title": "据以色列今日报：以色列官员称，预计未来几周不会发生涉及伊朗的打击。",
-   "url": "https://flash.jin10.com/detail/20261224001020585800"
+   "time": "12-24 03:38",
+   "ts": "2026-12-24 03:38:14",
+   "title": "阿富汗国防部：部队对巴基斯坦开伯尔-普什图省的巴基斯坦情报机构及团体实施了空袭。",
+   "url": "https://flash.jin10.com/detail/20261224033814712800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:06",
-   "ts": "2026-12-24 00:06:10",
-   "title": "也门政府军：对胡塞武装进行了913次打击，包括80次空袭。在最新的打击中消灭了649名胡塞领导人和成员。",
-   "url": "https://flash.jin10.com/detail/20261224000610824800"
+   "time": "12-24 03:35",
+   "ts": "2026-12-24 03:35:10",
+   "title": "金十图示：贝克休斯油服钻井数据亮点一览",
+   "url": "https://flash.jin10.com/detail/20261224033510532800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:04",
-   "ts": "2026-12-24 00:04:23",
-   "title": "【应对恶劣天气 美国新泽西州将进入紧急状态】金十数据12月24日讯，当地时间12月23日，美国新泽西州州长米姬·谢里尔宣布，该州将于当天22时起进入全州紧急状态，以应对未来两天可能出现的强降雨、大风及洪水等恶劣天气。",
-   "url": "https://flash.jin10.com/detail/20261224000423015800"
+   "time": "12-24 03:31",
+   "ts": "2026-12-24 03:31:13",
+   "title": "WTI原油期货结算价为每桶81.29美元，下跌3.05美元，跌幅3.62%。",
+   "url": "https://flash.jin10.com/detail/20261224033113512800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:02",
-   "ts": "2026-12-24 00:02:17",
-   "title": "SpaceX(SPCX.O)：已就“星链”在乌克兰相关事宜，以两党方式向国会两院议员及相关委员会成员进行了全面通报。",
-   "url": "https://flash.jin10.com/detail/20261224000217894800"
+   "time": "12-24 03:30",
+   "ts": "2026-12-24 03:30:04",
+   "title": "【泽连斯基：提议将圣诞停火延长至明年1月8日之后】金十数据12月24日讯，乌克兰总统泽连斯基接受Axios采访时表示，他在周二与美国总统特朗普通话时，曾警告俄罗斯可能在圣诞停火前发动大规模袭击，并请求特朗普要求美方团队或情报官员向俄罗斯传递克制信息。特朗普随后表示，他曾要求俄罗斯不要发动袭击，但冲突局势并非美国能够完全控制。泽连斯基称，俄罗斯随后向乌克兰发射至少36枚弹道导弹、40枚巡航导弹及240架无人机，袭击造成至少19人死亡。特朗普还承诺加快向乌克兰交付爱国者防空拦截导弹，此前相关交付已延误数月。泽连斯基表示，乌方已提议将美方斡旋的圣诞停火延长至明年1月8日之后，但他怀疑普京是否愿意接受",
+   "url": "https://flash.jin10.com/detail/20261224033004977800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:01",
-   "ts": "2026-12-24 00:01:48",
-   "title": "俄罗斯截至12月21日当周消费者价格环比上涨0.26%。",
-   "url": "https://flash.jin10.com/detail/20261224000148887800"
+   "time": "12-24 03:29",
+   "ts": "2026-12-24 03:29:14",
+   "title": "克里姆林宫：普京与俄罗斯商界代表举行了传统的新年前夕会晤。",
+   "url": "https://flash.jin10.com/detail/20261224032914580800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:01",
-   "ts": "2026-12-24 00:01:38",
-   "title": "俄罗斯截至12月21日当周年初至今消费者价格上涨7.82%。",
-   "url": "https://flash.jin10.com/detail/20261224000138499800"
+   "time": "12-24 03:26",
+   "ts": "2026-12-24 03:26:40",
+   "title": "据Axios：美国总统特朗普表示，他曾在圣诞节前要求俄罗斯方面不要升级局势。",
+   "url": "https://flash.jin10.com/detail/20261224032640833800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:01",
-   "ts": "2026-12-24 00:01:20",
-   "title": "SpaceX(SPCX.O)：在发现的线路中存在未经授权的无人机使用后，自愿解除了乌克兰UGSP线路的80英里/小时限速。",
-   "url": "https://flash.jin10.com/detail/20261224000120423800"
+   "time": "12-24 03:25",
+   "ts": "2026-12-24 03:25:43",
+   "title": "据Axios：乌克兰总统泽连斯基称，美国总统特朗普承诺加快向乌克兰交付爱国者拦截导弹。",
+   "url": "https://flash.jin10.com/detail/20261224032543255800"
   },
   {
    "source": "金十",
-   "time": "12-24 00:00",
-   "ts": "2026-12-24 00:00:00",
-   "title": "【今日重点关注的财经数据与事件：2026年12月24日 周四】\n① 待定 国内成品油开启新一轮调价窗口\n② 待定 日本央行行长植田和男发表讲话\n③ 01:00 美国至12月18日当周EIA天然气库存\n④ 02:00 美国至12月25日当周石油钻井总数\n⑤ 02:30 加拿大央行公布货币政策会议纪要\n⑥ 22:30 美联储理事库克发表讲话",
-   "url": "https://flash.jin10.com/detail/20261224000000001800"
+   "time": "12-24 03:25",
+   "ts": "2026-12-24 03:25:12",
+   "title": "【泽连斯基称乌方将采取一切必要措施确保停火】金十数据12月24日讯，乌克兰总统泽连斯基当地时间23日表示，乌俄第一阶段停火预计于基辅时间当天23时开始实施。停火计划分为三个阶段，分别安排在岁末年初不同时间，每个阶段持续48小时，总计144小时。泽连斯基表示，乌克兰准备采取一切必要措施确保停火。如果俄罗斯方面违反停火安排，乌方将采取对等回应。泽连斯基还表示，乌方希望近期按照此前达成的安排推进新一轮战俘交换，目前相关准备工作正在进行。",
+   "url": "https://flash.jin10.com/detail/20261224032512337800"
   },
   {
    "source": "金十",
-   "time": "12-23 23:58",
-   "ts": "2026-12-23 23:58:58",
-   "title": "SpaceX(SPCX.O)：在俄罗斯控制的乌克兰地区，UGSP线路仍维持80英里/小时限速，以防止利用星链网络开展进攻性无人机行动。",
-   "url": "https://flash.jin10.com/detail/20261223235858810800"
+   "time": "12-24 03:24",
+   "ts": "2026-12-24 03:24:08",
+   "title": "据Axios：乌克兰总统泽连斯基称乌克兰已向特朗普政府提议，将乌俄停火延长至1月8日之后。",
+   "url": "https://flash.jin10.com/detail/20261224032408528800"
   },
   {
    "source": "金十",
-   "time": "12-23 23:58",
-   "ts": "2026-12-23 23:58:19",
-   "title": "SpaceX(SPCX.O)：对乌克兰所有基于星链的通信速度所做的调整，未影响由美国政府单独控制的SDN网络。",
-   "url": "https://flash.jin10.com/detail/20261223235819422800"
+   "time": "12-24 03:23",
+   "ts": "2026-12-24 03:23:57",
+   "title": "据Axios：乌克兰总统泽连斯基周三表示，他曾警告美国总统特朗普，俄罗斯正计划在圣诞节停火前对乌克兰发动大规模袭击，并敦促他进行干预。",
+   "url": "https://flash.jin10.com/detail/20261224032357795800"
   },
   {
    "source": "金十",
-   "time": "12-23 23:57",
-   "ts": "2026-12-23 23:57:45",
-   "title": "SpaceX(SPCX.O)：在乌克兰所有基于星链的通信速度发生变化后，发现未经授权将星链用于无人机的情况十分普遍。",
-   "url": "https://flash.jin10.com/detail/20261223235745226800"
+   "time": "12-24 03:09",
+   "ts": "2026-12-24 03:09:47",
+   "title": "以色列总理办公室：总理埃森科特强调，以色列公民的安全要求解除哈马斯的行政和军事能力，并防止来自伊朗的非传统威胁。",
+   "url": "https://flash.jin10.com/detail/20261224030947423800"
   },
   {
    "source": "金十",
-   "time": "12-23 23:57",
-   "ts": "2026-12-23 23:57:10",
-   "title": "SpaceX(SPCX.O)：乌克兰和美国政府均未就“星盾”购买任何航空用途，SpaceX也从未同意提供该用途。",
-   "url": "https://flash.jin10.com/detail/20261223235710986800"
+   "time": "12-24 03:08",
+   "ts": "2026-12-24 03:08:25",
+   "title": "以色列总理办公室：总理埃森科特今晚首次与英国首相伯纳姆通话。通话中，埃森科特强调以色列与英国战略关系的重要性，并表示打算致力于深化和加强这一关系。",
+   "url": "https://flash.jin10.com/detail/20261224030825386800"
+  },
+  {
+   "source": "老虎",
+   "time": "搜索于 12-24",
+   "ts": "2026-12-23 03:53",
+   "title": "美股盘前加密概念股普跌，Coinbase 跌 2.8%，微策略跌 2.6%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zOGV5QmVVekx5eU8wOEVCbWR3NnUwamg0Q0EwOEtDeE44ZGRidkFBdXRFb1dBM2U5cmEwYTBNMXBVaU9NMGcyRnJTZ1VreTR2MktfQ0pB?oc=5"
   },
   {
    "source": "老虎",
@@ -2491,16 +2498,9 @@
   {
    "source": "老虎",
    "time": "搜索于 12-24",
-   "ts": "2026-12-22 23:32",
-   "title": "加密货币概念股美股盘前走低，Strategy大跌近10%，Circle跌超8%，Coinbase跌超7%。",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hdFZubHk0MFltanduX3dpQTd2dlRscTRCWUhqRXZGeHJJZEJteHl1SmZFQVNKUUFTZzBCZzNMR3BCOXY5anNtRmc4RXlzenFXSVhxOFBB?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-24",
-   "ts": "2026-12-22 22:30",
-   "title": "美股盘前｜三大股指期货涨跌不一！美国芯片出口管制再度收紧，美股AI硬件股全线重挫",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QSW5YaTBuanFoMXlXNWllRENlemJzSzJZM19PQVAyY25fZHBlWFZSaW9jYXA5Z1plbUJCeEdsdEdFeUJNcGoyLUI0alR2dTg?oc=5"
+   "ts": "2026-12-23 00:16",
+   "title": "美光科技美股盘前跌超6%，现报751.279美元。",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ieEdkMmhrTXJ5RXh0VlJSZXhYa3NEUGdhOFRLYUlZZjd6VHhFZWxxNmNMckZOVUs5RFIyOG1TbEU0RGRKQUJvSTJ5NlpTWUU?oc=5"
   },
   {
    "source": "老虎",
