@@ -6,7 +6,7 @@
 - CNN 恐慌贪婪: CNN dataviz 接口，失败时标注缺失
 - 美股行情/关注标的: 腾讯行情 qt.gtimg.cn，VIX 用新浪 znb_VIX（Yahoo 兜底，Actions 出口 IP 上 Yahoo 易 429）
 - 近一年走势: 腾讯 usfqkline 日线周采样（Yahoo 兜底）
-- QDII 场内溢价: 东财场内价/IOPV参考净值-1（与同花顺/东财口径一致，腾讯f78兜底；勿用公布净值）
+- QDII 场内溢价: 腾讯f78 IOPV参考净值为主源（东财push2在Actions上全线502，作补抓）；勿用公布净值
 - 场外申购额度: QDII额度日报归档页（anxinletech）逐只解析，过滤等权/T类/美元份额
 - 新闻: 金十快讯接口；老虎无公开接口，如实标注缺失；基金公告取额度日报变动
 输出: 同目录 data.json
@@ -262,12 +262,36 @@ def fetch_premium(errors):
                              "premium": round((price / iopv - 1) * 100, 2)}
         return out
     got = {}
-    with ThreadPoolExecutor(max_workers=3) as ex:
-        futs = [ex.submit(safe, lambda h=h: batch(h), f"东财批量{h}", errors) for h in ("82.push2", "91.push2", "99.push2")]
-        for fut in futs:
-            r = fut.result()
-            if r and len(r) > len(got): got = r
-            if len(got) == len(funds): break
+    # 腾讯为主源(f78=IOPV参考净值, 与东财口径一致): 东财 push2 在 Actions 出口 IP 上
+    # 全线 502/断连(2026-12-24 实测 20/20 失败), 腾讯 qt.gtimg 批量一次拿全且稳定
+    def tencent_batch():
+        codes = ",".join(mk + c for _, _, c, mk, _ in funds)
+        txt = get("https://qt.gtimg.cn/q=" + codes, encoding="gbk", timeout=30)
+        out = {}
+        for m in re.finditer(r'v_(?:sh|sz)(\d+)="([^"]*)"', txt):
+            code = m.group(1)
+            if code not in by_code: continue
+            f = m.group(2).split("~")
+            try:
+                price, chg, iopv = float(f[3]), float(f[32]), float(f[78])
+            except (ValueError, IndexError):
+                continue
+            if price > 0 and iopv > 0:
+                cat, name, _, mk, hold = by_code[code]
+                out[code] = {"category": cat, "name": name, "code": code, "hold": hold,
+                             "price": price, "change_pct": chg, "nav": iopv, "nav_date": None,
+                             "premium": round((price / iopv - 1) * 100, 2)}
+        return out
+    r = safe(tencent_batch, "腾讯溢价批量", errors)
+    if r: got.update(r)
+    if len(got) < len(funds):
+        with ThreadPoolExecutor(max_workers=3) as ex:
+            futs = [ex.submit(safe, lambda h=h: batch(h), f"东财批量{h}", errors) for h in ("82.push2", "91.push2", "99.push2")]
+            for fut in futs:
+                r = fut.result()
+                if r:
+                    for k, v in r.items(): got.setdefault(k, v)
+                if len(got) == len(funds): break
     # 缺的逐只补抓(东财单只 f131 IOPV千分位)
     def em_one(f):
         cat, name, code, mk, hold = f
@@ -312,6 +336,15 @@ def fetch_premium(errors):
                 got[code] = {"category": cat, "name": name, "code": code, "hold": hold,
                              "price": p[0], "change_pct": p[1], "nav": p[2], "nav_date": None,
                              "premium": round((p[0] / p[2] - 1) * 100, 2)}
+    # 全部源都失败的标的沿用上一版 data.json 旧值并标 stale, 不整段变空
+    if len(got) < len(funds):
+        try:
+            prev = {i["code"]: i for i in json.load(open("data.json"))["premium"]}
+        except Exception:
+            prev = {}
+        for cat, name, code, mk, hold in funds:
+            if code not in got and prev.get(code, {}).get("premium") is not None:
+                got[code] = {**prev[code], "stale": True}
     return [got.get(code) or {"category": cat, "name": name, "code": code, "hold": hold,
             "price": None, "change_pct": None, "nav": None, "nav_date": None, "premium": None}
             for cat, name, code, mk, hold in funds]

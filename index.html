@@ -172,7 +172,7 @@ svg{max-width:100%;height:auto}
 <script>
 let D=null,sectionTime={};
 const $=s=>document.querySelector(s);
-const REFRESH_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round"><path d="M20.5 12a8.5 8.5 0 1 1-2.5-6"/><path d="M21 3v5h-5" stroke-linejoin="round"/></svg>';
+const REFRESH_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>';
 $("#reloadBtn").innerHTML=REFRESH_SVG;
 const fmtDate=s=>{if(!s)return"";const m=String(s).match(/(\d{4})-(\d{2})-(\d{2})/);if(m)return`${+m[2]}.${m[3]}`;
   const m2=String(s).match(/(\d{2})-(\d{2})/);return m2?`${+m2[1]}.${m2[2]}`:s};
