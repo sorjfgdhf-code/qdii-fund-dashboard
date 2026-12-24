@@ -1,60 +1,39 @@
 {
- "updated_at": "2026-12-24 09:13",
- "errors": [
-  "东财溢价159513: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513100: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159632: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513300: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159696: HTTPError HTTP Error 502: Bad Gateway",
-  "东财溢价159501: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159660: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513390: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159941: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513110: HTTPError HTTP Error 502: Bad Gateway",
-  "东财溢价159659: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513870: HTTPError HTTP Error 502: Bad Gateway",
-  "东财溢价159655: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513500: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513850: HTTPError HTTP Error 502: Bad Gateway",
-  "东财溢价159577: HTTPError HTTP Error 502: Bad Gateway",
-  "东财溢价513650: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159612: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价159509: RemoteDisconnected Remote end closed connection without response",
-  "东财溢价513400: HTTPError HTTP Error 502: Bad Gateway"
- ],
+ "updated_at": "2026-12-24 12:59",
+ "errors": [],
  "limits_totals": {
   "agency": 127,
   "direct": 695
  },
  "valuation": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": {
    "纳指100": {
-    "pe": 18.11,
-    "change": -0.09,
-    "earnings_yield": 5.52,
+    "pe": 19.08,
+    "change": 0.97,
+    "earnings_yield": 5.24,
     "median": 24.23,
-    "percentile": 2
+    "percentile": 4
    },
    "标普500": {
-    "pe": 17.09,
-    "change": -0.13,
-    "earnings_yield": 5.85,
-    "median": 19.9,
-    "percentile": 10
+    "pe": 17.25,
+    "change": 0.16,
+    "earnings_yield": 5.8,
+    "median": 19.89,
+    "percentile": 11
    },
    "半导体": {
-    "pe": 14.17,
-    "change": 0.85,
-    "earnings_yield": 7.06,
+    "pe": 14.34,
+    "change": 0.17,
+    "earnings_yield": 6.97,
     "median": 22.7,
     "percentile": 7
    },
    "信息科技": {
-    "pe": 15.49,
-    "change": -0.41,
-    "earnings_yield": 6.46,
-    "median": 25.35,
+    "pe": 15.69,
+    "change": 0.2,
+    "earnings_yield": 6.37,
+    "median": 25.34,
     "percentile": 1
    }
   },
@@ -1644,220 +1623,220 @@
    "name": "纳指100博时",
    "code": "513390",
    "hold": true,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.441,
+   "change_pct": 1.71,
+   "nav": 2.0893,
    "nav_date": null,
-   "premium": null
+   "premium": 16.83
   },
   {
    "category": "纳指",
    "name": "纳指100大成",
    "code": "159513",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 1.789,
+   "change_pct": 1.88,
+   "nav": 1.5497,
    "nav_date": null,
-   "premium": null
+   "premium": 15.44
   },
   {
    "category": "纳指",
    "name": "纳指100华夏",
    "code": "513300",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.769,
+   "change_pct": 1.95,
+   "nav": 2.3233,
    "nav_date": null,
-   "premium": null
+   "premium": 19.18
   },
   {
    "category": "纳指",
    "name": "纳指100华安",
    "code": "159632",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.468,
+   "change_pct": 1.61,
+   "nav": 2.1166,
    "nav_date": null,
-   "premium": null
+   "premium": 16.6
   },
   {
    "category": "纳指",
    "name": "纳指100易方达",
    "code": "159696",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.06,
+   "change_pct": 1.58,
+   "nav": 1.734,
    "nav_date": null,
-   "premium": null
+   "premium": 18.8
   },
   {
    "category": "纳指",
    "name": "纳指100国泰",
    "code": "513100",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.239,
+   "change_pct": 1.31,
+   "nav": 1.8612,
    "nav_date": null,
-   "premium": null
+   "premium": 20.3
   },
   {
    "category": "纳指",
    "name": "纳指100广发",
    "code": "159941",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 1.656,
+   "change_pct": 1.85,
+   "nav": 1.3905,
    "nav_date": null,
-   "premium": null
+   "premium": 19.09
   },
   {
    "category": "纳指",
    "name": "纳指100嘉实",
    "code": "159501",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.076,
+   "change_pct": 1.52,
+   "nav": 1.7487,
    "nav_date": null,
-   "premium": null
+   "premium": 18.72
   },
   {
    "category": "纳指",
    "name": "纳指100华泰柏瑞",
    "code": "513110",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.468,
+   "change_pct": 1.94,
+   "nav": 2.1394,
    "nav_date": null,
-   "premium": null
+   "premium": 15.36
   },
   {
    "category": "纳指",
    "name": "纳指100汇添富",
    "code": "159660",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.377,
+   "change_pct": 1.71,
+   "nav": 2.0356,
    "nav_date": null,
-   "premium": null
+   "premium": 16.77
   },
   {
    "category": "纳指",
    "name": "纳指100富国",
    "code": "513870",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.08,
+   "change_pct": 1.76,
+   "nav": 1.7732,
    "nav_date": null,
-   "premium": null
+   "premium": 17.3
   },
   {
    "category": "纳指",
    "name": "纳指100招商",
    "code": "159659",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.373,
+   "change_pct": 1.76,
+   "nav": 2.0188,
    "nav_date": null,
-   "premium": null
+   "premium": 17.55
   },
   {
    "category": "标普",
    "name": "标普500博时",
    "code": "513500",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.594,
+   "change_pct": 1.09,
+   "nav": 2.3402,
    "nav_date": null,
-   "premium": null
+   "premium": 10.85
   },
   {
    "category": "标普",
    "name": "标普500国泰",
    "code": "159612",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.022,
+   "change_pct": 1.2,
+   "nav": 1.8354,
    "nav_date": null,
-   "premium": null
+   "premium": 10.17
   },
   {
    "category": "标普",
    "name": "标普500华夏",
    "code": "159655",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 1.982,
+   "change_pct": 1.43,
+   "nav": 1.8019,
    "nav_date": null,
-   "premium": null
+   "premium": 10.0
   },
   {
    "category": "标普",
    "name": "标普500南方",
    "code": "513650",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 1.943,
+   "change_pct": 1.09,
+   "nav": 1.784,
    "nav_date": null,
-   "premium": null
+   "premium": 8.91
   },
   {
    "category": "美国50",
    "name": "美国50易方达",
    "code": "513850",
    "hold": true,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 1.805,
+   "change_pct": 1.46,
+   "nav": 1.6456,
    "nav_date": null,
-   "premium": null
+   "premium": 9.69
   },
   {
    "category": "美国50",
    "name": "美国50汇添富",
    "code": "159577",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 1.619,
+   "change_pct": 1.38,
+   "nav": 1.4769,
    "nav_date": null,
-   "premium": null
+   "premium": 9.62
   },
   {
    "category": "道指",
    "name": "道琼斯ETF鹏华",
    "code": "513400",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 1.246,
+   "change_pct": 1.05,
+   "nav": 1.2251,
    "nav_date": null,
-   "premium": null
+   "premium": 1.71
   },
   {
    "category": "纳科",
    "name": "纳指科技景顺",
    "code": "159509",
    "hold": false,
-   "price": null,
-   "change_pct": null,
-   "nav": null,
+   "price": 2.858,
+   "change_pct": 2.62,
+   "nav": 2.0329,
    "nav_date": null,
-   "premium": null
+   "premium": 40.59
   }
  ],
  "limits": {
@@ -2399,87 +2378,108 @@
  "news": [
   {
    "source": "金十",
-   "time": "12-24 09:10",
-   "ts": "2026-12-24 09:10:13",
-   "title": "【持刀侵闯中国驻日使馆凶犯被判18个月监禁】金十数据12月24日讯，日本东京地方法院24日对日本自卫队官员村田晃大持刀侵闯中国驻日本大使馆案作出判决，判处村田18个月监禁。",
-   "url": "https://flash.jin10.com/detail/20261224091013590800"
+   "time": "12-24 12:58",
+   "ts": "2026-12-24 12:58:35",
+   "title": "【国内金饰克价变动不大】金十数据12月24日讯，今日国内黄金饰品价格对比显示，品牌足金饰品报价较昨日变动不大，多家报1090-1095元/克。",
+   "url": "https://flash.jin10.com/detail/20261224125835882800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:08",
-   "ts": "2026-12-24 09:08:53",
-   "title": "【商务部报告：中国将一如既往地与各方紧密团结合作，坚定维护多边贸易体制】金十数据12月24日讯，12月24日，中国商务部发布《2026年美国履行世贸组织规则义务情况报告》。其中提出，中国反对一切形式的单边主义、保护主义和霸凌行径，将继续密切关注美国履行世贸组织规则义务的情况。同时，中国将一如既往地与各方紧密团结合作，坚定维护多边贸易体制，全面深入参与世贸组织改革，努力推动多边贸易体制在全球经济治理中发挥更大作用，共同致力于实现平等有序的世界多极化和普惠包容的经济全球化。",
-   "url": "https://flash.jin10.com/detail/20261224090853483800"
+   "time": "12-24 12:57",
+   "ts": "2026-12-24 12:57:42",
+   "title": "纳指ETF国泰：将于2026年12月24日下午开市起停牌至当日收市。",
+   "url": "https://flash.jin10.com/detail/20261224125742568800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:08",
-   "ts": "2026-12-24 09:08:05",
-   "title": "沪银主力合约日内涨幅达2.00%，现报10052.00元/千克。",
-   "url": "https://flash.jin10.com/detail/20261224090805142800"
+   "time": "12-24 12:51",
+   "ts": "2026-12-24 12:51:57",
+   "title": "【今年外资撤离越南股市规模料创纪录 贸易紧张与AI投资热潮分流资金挤压市场吸引力】金十数据12月24日讯，尽管越南经济快速增长，但贸易紧张局势以及投资基金对人工智能（AI）相关市场的关注，仍令外国投资者今年有望创纪录地撤离越南股市。今年以来，越南股市外资净流出规模已达52亿美元，超过去年创下的48亿美元纪录。这也是外资连续第四年净流出，尽管越南经济保持强劲增长，且富时罗素已将越南股市提升至新兴市场地位。越南基准股指今年下跌11%，此前该指数已连续三年实现两位数涨幅。资金流向反映出亚洲各市场争夺资本的竞争日益激烈。韩国和中国台湾等科技产业发达的市场，正吸引寻求直接分享人工智能热潮带来股权投资收益",
+   "url": "https://flash.jin10.com/detail/20261224125157659800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:07",
-   "ts": "2026-12-24 09:07:09",
-   "title": "重要新闻1. 香港交易所(00388.HK)：香港期交所计划最快于2027年3月15日将AHT时段的收市时间由香港时间凌晨3时延长至凌晨4时15分，或会于2027年11月进一步延长至香港时间凌晨5时15分。个股新闻1. 华虹宏力(01347.HK)控股子公司转让华宏置业100%股权及债权完成产权交割，交易价2.29亿元，转让价款采取分期付款方式支付。2. 紫金矿业(02899.HK)控股子公司巨龙矿区铜矿资源量3168.36万吨、储量2084.34万吨。3. 中船防务(00317.HK)公告，董事会已批准向特定对象发行A股，预计募集资金将不超过人民币22亿元。4. 荣昌生物(09995.HK)",
-   "url": "https://flash.jin10.com/detail/20261224090709882800"
+   "time": "12-24 12:49",
+   "ts": "2026-12-24 12:49:42",
+   "title": "【泰国稻米价格虽飙升，农民却面临减种压力】金十数据12月24日讯，大米价格持续飙升，但有记录以来最强烈的厄尔尼诺现象之一正威胁泰国稻米收成，可能压缩农民收入，并使全球数百万家庭继续面临高昂的食品开支。美国农业部数据显示，泰国是全球第三大大米出口国，出口量占全球总出口量的十分之一以上。预计泰国2026-27年度稻米产量将下降2%，水资源日益短缺可能抑制水稻种植。泰国稻米收成可能减少之际，亚洲基准大米价格已升至两年来的高位。联合国粮食及农业组织预计，受厄尔尼诺现象影响，包括泰国在内的多个稻米种植地区将出现更加炎热、干燥的天气，全球大米产量将迎来四个季度以来首次下降。2026-27年度全球大米产量预",
+   "url": "https://flash.jin10.com/detail/20261224124942683800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:06",
-   "ts": "2026-12-24 09:06:53",
-   "title": "【陕西省委书记赵一德会见格力电器董事长董明珠】金十数据12月24日讯，据陕西日报，12月23日，陕西省委书记赵一德在西安会见珠海格力电器股份有限公司董事长董明珠一行。双方就深化智能家电、高端装备、节能改造等领域务实合作，推进产学研协同创新进行了深入交流。",
-   "url": "https://flash.jin10.com/detail/20261224090653439800"
+   "time": "12-24 12:39",
+   "ts": "2026-12-24 12:39:54",
+   "title": "【腾讯混元开源Hy4.1 flash：公测显示提速25%、Total Token消耗减少30%以上】金十数据12月24日讯，据“腾讯”官方微信消息，腾讯混元正式发布并开源Hy4.1 flash。此前数千人参与的Hy4.1 flash公测显示，在自愿反馈案例中，该版本相比Hy4 flash提速25%，同时总Token消耗减少30%以上；在PPT编辑、Word文档处理和表格处理等任务上较Hy4 flash显著提升，自动电脑操作能力已在WorkBuddy正式上线。Hy4.1 flash维持Hy4 flash定价，目前已接入WorkBuddy（限免至2027年1月31日）、元宝、ima、企业微信智能助",
+   "url": "https://flash.jin10.com/detail/20261224123954797800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:06",
-   "ts": "2026-12-24 09:06:07",
-   "title": "重要新闻1. 国家外汇管理局发布多项便利化政策举措，进一步优化经常项目跨境资金结算。2. 上海：积极推动超算、智算、量算“三算融合”。个股新闻1. 宇树机器人汽配产线多工种落地实践。2. 中际旭创：2027年实际出货量预期将继续保持较快增长。3. 华虹宏力：拟使用75.01亿元募集资金向华力微与华虹宏力上海增资，用于募投项目的建设需要与资金需求。4. 兆易创新发布NORD工艺SPI NOR Flash新品。5. 华发股份：主体及“华发定转”信用评级被远东资信下调至AA+。6. 北方稀土：控股股东拟6亿元-12亿元增持公司A股股份。7. 美的集团：实控人何享健拟以94.68元/股向广东辰略协议转",
-   "url": "https://flash.jin10.com/detail/20261224090607735800"
+   "time": "12-24 12:32",
+   "ts": "2026-12-24 12:32:47",
+   "title": "【中美就吉隆坡经贸磋商联合安排延期达成共识】金十数据12月24日讯，在两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。双方将根据各自国内程序，适时公布落实延期的相关公告。双方将继续通过中美经贸磋商机制保持建设性沟通，共同推动双边经贸关系稳定发展。",
+   "url": "https://flash.jin10.com/detail/20261224123247183800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:01",
-   "ts": "2026-12-24 09:01:47",
-   "title": "【中国商务部发布《2026年美国履行世贸组织规则义务情况报告》】金十数据12月24日讯，12月24日，中国商务部发布《2026年美国履行世贸组织规则义务情况报告》。",
-   "url": "https://flash.jin10.com/detail/20261224090147272800"
+   "time": "12-24 12:30",
+   "ts": "2026-12-24 12:30:47",
+   "title": "【追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实】金十数据12月24日讯，近日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。魔法原子核心二号人物、CTO陈春玉近期离职。12月24日，魔法原子方面回复称，目前正在核查事实。陈春玉卸任CTO，目前还在担任技术顾问。企查查显示，近期魔法原子法定代表人发生变更，由陈春玉变更为顾诗韬。公开信息显示，顾诗韬为魔法原子总裁。",
+   "url": "https://flash.jin10.com/detail/20261224123047226800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:01",
-   "ts": "2026-12-24 09:01:16",
-   "title": "台湾加权指数12月24日（周四）开盘上涨554.6点，涨幅1.49%，报37825.73点。",
-   "url": "https://flash.jin10.com/detail/20261224090116393800"
+   "time": "12-24 12:29",
+   "ts": "2026-12-24 12:29:26",
+   "title": "【成都住房公积金缴存基数下限调整】金十数据12月24日讯，12月24日，据成都住房公积金消息，为保障职工合法权益，规范住房公积金缴存管理，按照相关规定根据《四川省人民政府关于调整全省最低工资标准的通知》公布的成都市月最低工资标准，调整成都住房公积金缴存基数下限及灵活就业人员最低缴存金额。自2027年1月1日起，成都住房公积金缴存基数下限调整为：城市新区和中心城区2500元；县市新城2360元。灵活就业人员单笔缴存金额按不低于缴存基数下限×5%确定，自2027年1月起从110元调整为118元。",
+   "url": "https://flash.jin10.com/detail/20261224122926752800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:00",
-   "ts": "2026-12-24 09:00:11",
-   "title": "上海黄金交易所黄金T+D 12月24日（周四）早盘盘初上涨0.33%报779.76元/克；上海黄金交易所白银T+D 12月24日（周四）早盘盘初上涨1.3%报9987.0元/千克。",
-   "url": "https://flash.jin10.com/detail/20261224090011396800"
+   "time": "12-24 12:25",
+   "ts": "2026-12-24 12:25:08",
+   "title": "【陕西：聚焦“六张网”等抓实项目谋划储备、加快项目投产达效】金十数据12月24日讯，据陕西日报，12月23日，陕西省政府召开经济运行分析专题会。会议强调，要全力稳就业、稳企业、稳市场、稳预期，更好统筹发展和安全，统筹全年收官攻坚与明年工作谋划，推动经济持续向新向优向好发展。会议要求，要强化经济运行监测调度和偏离度管理，巩固能源工业“压舱石”作用，在确保安全前提下，推动能源企业稳产增产、多作贡献，聚焦“六张网”等抓实项目谋划储备、加快项目投产达效，提升各类政策资金使用效益，常态化跟踪帮扶汽车、光伏、装备制造等重点产业链和龙头企业，一企一策协调解决生产排产中的堵点难题。",
+   "url": "https://flash.jin10.com/detail/20261224122508987800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:00",
-   "ts": "2026-12-24 09:00:08",
-   "title": "VIP年终立省700元，解锁全新黄金冰山预警，六大盘口异动信号全面识别，洞察隐藏盘口信息，再赠AI财经终端机>>",
-   "url": "https://flash.jin10.com/detail/20261224090008559800"
+   "time": "12-24 12:18",
+   "ts": "2026-12-24 12:18:26",
+   "title": "【全国住房城乡建设工作会议：加强市场准入管理，完善建设工程企业资质管理制度】金十数据12月24日讯，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，规范建筑市场秩序。加强市场准入管理，完善建设工程企业资质管理制度。完善房屋市政工程招标投标制度，实施全国统一的建筑市场信用评价。深化工程造价改革。完善价款结算管理制度。",
+   "url": "https://flash.jin10.com/detail/20261224121826172800"
   },
   {
    "source": "金十",
-   "time": "12-24 09:00",
-   "ts": "2026-12-24 09:00:03",
-   "title": "早盘开盘，国内期货主力合约跌多涨少，SC原油跌超4%，纯苯跌近4%，低硫燃料油（LU）、燃料油、苯乙烯（EB）、液化石油气（LPG）跌超3%，沥青跌近3%，乙二醇（EG）跌超2%。涨幅方面，焦煤涨近3%，铂涨超2%，焦炭涨近2%，沪银、钯涨超1%。",
-   "url": "https://flash.jin10.com/detail/20261224090003683800"
+   "time": "12-24 12:18",
+   "ts": "2026-12-24 12:18:06",
+   "title": "【全国住房城乡建设工作会议：稳妥有序推进灵活就业人员参加住房公积金制度试点】金十数据12月24日讯，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，强化住房公积金支持作用。抓好《住房公积金管理条例》贯彻实施，健全配套政策制度体系。稳妥有序推进灵活就业人员参加住房公积金制度试点。推进住房公积金数字化转型，持续打造“惠民公积金、服务暖人心”品牌。",
+   "url": "https://flash.jin10.com/detail/20261224121806226800"
   },
   {
    "source": "金十",
-   "time": "12-24 08:59",
-   "ts": "2026-12-24 08:59:26",
-   "title": "【李殿勋在武汉市调研自主安全计算产业发展】金十数据12月24日讯，据湖北日报，12月23日下午，湖北省委副书记、省长李殿勋在武汉市调研自主安全计算产业发展时强调，要认真贯彻落实中央经济工作会议精神和省委经济工作会议部署，敏锐感知国内外发展形势的复杂深刻变化，充分发挥湖北在科教资源、产业基础等方面的比较优势，坚持需求牵引、问题导向和创新驱动，着力构建自主安全计算产业完整生态，加快推动全省自主安全计算产业实现从“可用”到“好用”的整体跃升。",
-   "url": "https://flash.jin10.com/detail/20261224085926379800"
+   "time": "12-24 12:17",
+   "ts": "2026-12-24 12:17:47",
+   "title": "【全国住房城乡建设工作会议：积极采取收购、改造、改建、新建等多种方式建设筹集保障性住房】金十数据12月24日讯，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，进一步完善住房保障体系。积极采取收购、改造、改建、新建等多种方式建设筹集保障性住房。完善“一张床、一间房、一套房”的保障性住房供应体系，因城施策解决新市民、青年人等阶段性住房困难问题。",
+   "url": "https://flash.jin10.com/detail/20261224121747282800"
+  },
+  {
+   "source": "金十",
+   "time": "12-24 12:17",
+   "ts": "2026-12-24 12:17:13",
+   "title": "【全国住房城乡建设工作会议：努力稳住房地产市场】金十数据12月24日讯，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，努力稳住房地产市场。落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”、企业建设“好房子”。完善住房需求支持政策，支持城市因城施策，畅通新房和二手房交易链条，更好满足居民多样化住房需求。规范发展住房租赁市场，培育市场化、专业化住房租赁企业。",
+   "url": "https://flash.jin10.com/detail/20261224121713072800"
+  },
+  {
+   "source": "金十",
+   "time": "12-24 12:16",
+   "ts": "2026-12-24 12:16:46",
+   "title": "【全国住房城乡建设工作会议：抓销售制度改革的稳妥实施，有力有序推进现房销售】金十数据12月24日讯，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，推动房地产发展新模式基础制度平稳落地。抓项目公司独立运行，推动项目公司切实履行项目建设主体责任和独立法人权利，企业总部履行投资人责任，不得违规抽挪项目资金。抓主办银行制落实，实行项目公司和主办银行双向选择机制，一个项目确定一家银行或银团为主办银行，为项目提供融资服务；项目公司将项目相关资金全部纳入主办银行资金专户管理。抓销售制度改革的稳妥实施，有力有序推进现房销售，指导各地因地制宜做好新老项目政策衔接，强化土地、金融、税收等政策",
+   "url": "https://flash.jin10.com/detail/20261224121646774800"
+  },
+  {
+   "source": "金十",
+   "time": "12-24 12:16",
+   "ts": "2026-12-24 12:16:12",
+   "title": "【全国住房城乡建设工作会议：持续推进城镇老旧小区改造，更新和加装住宅电梯，增设停车位和充电设施等】金十数据12月24日讯，12月23日至24日，全国住房城乡建设工作会议在北京召开。会议强调，全面落实城市更新任务。持续推进城镇老旧小区改造，更新和加装住宅电梯，增设停车位和充电设施等。因地制宜推进公共空间和配套设施适老化、适儿化改造，提升无障碍环境品质。推动在1000个社区实施完整社区建设改造。深入开展城镇供热“温暖工程”三年行动。新开工建设改造城市地下管网15万公里，加力实施老旧街区厂区改造提升工程。稳步推进城中村改造。支持以自主更新、原拆原建方式改造老旧住房。常态化开展城镇燃气安全整治，着力提",
+   "url": "https://flash.jin10.com/detail/20261224121612670800"
   },
   {
    "source": "老虎",
@@ -2505,9 +2505,9 @@
   {
    "source": "老虎",
    "time": "搜索于 12-24",
-   "ts": "2026-12-23 00:16",
-   "title": "美光科技美股盘前跌超6%，现报751.279美元。",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ieEdkMmhrTXJ5RXh0VlJSZXhYa3NEUGdhOFRLYUlZZjd6VHhFZWxxNmNMckZOVUs5RFIyOG1TbEU0RGRKQUJvSTJ5NlpTWUU?oc=5"
+   "ts": "2026-12-22 22:30",
+   "title": "美股盘前｜三大股指期货涨跌不一！美国芯片出口管制再度收紧，美股AI硬件股全线重挫",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QSW5YaTBuanFoMXlXNWllRENlemJzSzJZM19PQVAyY25fZHBlWFZSaW9jYXA5Z1plbUJCeEdsdEdFeUJNcGoyLUI0alR2dTg?oc=5"
   },
   {
    "source": "老虎",
