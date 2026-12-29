@@ -1,39 +1,39 @@
 {
- "updated_at": "2026-12-29 07:41",
+ "updated_at": "2026-12-29 11:30",
  "errors": [],
  "limits_totals": {
   "agency": 127,
   "direct": 695
  },
  "valuation": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": {
    "纳指100": {
-    "pe": 19.28,
-    "change": -0.01,
-    "earnings_yield": 5.19,
-    "median": 24.22,
-    "percentile": 5
+    "pe": 19.21,
+    "change": -0.07,
+    "earnings_yield": 5.21,
+    "median": 24.2,
+    "percentile": 4
    },
    "标普500": {
-    "pe": 17.38,
-    "change": -0.01,
-    "earnings_yield": 5.75,
-    "median": 19.88,
+    "pe": 17.36,
+    "change": -0.02,
+    "earnings_yield": 5.76,
+    "median": 19.87,
     "percentile": 13
    },
    "半导体": {
-    "pe": 13.48,
-    "change": 0.0,
-    "earnings_yield": 7.42,
+    "pe": 13.49,
+    "change": 0.01,
+    "earnings_yield": 7.41,
     "median": 22.69,
     "percentile": 3
    },
    "信息科技": {
-    "pe": 15.75,
-    "change": -0.01,
-    "earnings_yield": 6.35,
-    "median": 25.32,
+    "pe": 15.72,
+    "change": -0.03,
+    "earnings_yield": 6.36,
+    "median": 25.31,
     "percentile": 1
    }
   },
@@ -1623,198 +1623,198 @@
    "name": "纳指100博时",
    "code": "513390",
    "hold": true,
-   "price": 2.417,
-   "change_pct": -1.39,
-   "nav": 2.0972,
+   "price": 2.435,
+   "change_pct": 0.74,
+   "nav": 2.0917,
    "nav_date": null,
-   "premium": 15.25
+   "premium": 16.41
   },
   {
    "category": "纳指",
    "name": "纳指100大成",
    "code": "159513",
    "hold": false,
-   "price": 1.775,
-   "change_pct": -1.88,
-   "nav": 1.5566,
+   "price": 1.788,
+   "change_pct": 0.73,
+   "nav": 1.5514,
    "nav_date": null,
-   "premium": 14.03
+   "premium": 15.25
   },
   {
    "category": "纳指",
    "name": "纳指100华夏",
    "code": "513300",
    "hold": false,
-   "price": 2.723,
-   "change_pct": -1.52,
-   "nav": 2.3276,
+   "price": 2.741,
+   "change_pct": 0.66,
+   "nav": 2.321,
    "nav_date": null,
-   "premium": 16.99
+   "premium": 18.1
   },
   {
    "category": "纳指",
    "name": "纳指100华安",
    "code": "159632",
    "hold": false,
-   "price": 2.444,
-   "change_pct": -1.69,
-   "nav": 2.1245,
+   "price": 2.465,
+   "change_pct": 0.86,
+   "nav": 2.1189,
    "nav_date": null,
-   "premium": 15.04
+   "premium": 16.33
   },
   {
    "category": "纳指",
    "name": "纳指100易方达",
    "code": "159696",
    "hold": false,
-   "price": 2.038,
-   "change_pct": -1.59,
-   "nav": 1.7406,
+   "price": 2.05,
+   "change_pct": 0.59,
+   "nav": 1.736,
    "nav_date": null,
-   "premium": 17.09
+   "premium": 18.09
   },
   {
    "category": "纳指",
    "name": "纳指100国泰",
    "code": "513100",
    "hold": false,
-   "price": 2.208,
-   "change_pct": -1.82,
-   "nav": 1.868,
+   "price": 2.226,
+   "change_pct": 0.82,
+   "nav": 1.8632,
    "nav_date": null,
-   "premium": 18.2
+   "premium": 19.47
   },
   {
    "category": "纳指",
    "name": "纳指100广发",
    "code": "159941",
    "hold": false,
-   "price": 1.641,
-   "change_pct": -2.09,
-   "nav": 1.3958,
+   "price": 1.656,
+   "change_pct": 0.91,
+   "nav": 1.3922,
    "nav_date": null,
-   "premium": 17.57
+   "premium": 18.95
   },
   {
    "category": "纳指",
    "name": "纳指100嘉实",
    "code": "159501",
    "hold": false,
-   "price": 2.047,
-   "change_pct": -1.82,
-   "nav": 1.7552,
+   "price": 2.06,
+   "change_pct": 0.64,
+   "nav": 1.7506,
    "nav_date": null,
-   "premium": 16.62
+   "premium": 17.67
   },
   {
    "category": "纳指",
    "name": "纳指100华泰柏瑞",
    "code": "513110",
    "hold": false,
-   "price": 2.447,
-   "change_pct": -1.53,
-   "nav": 2.1471,
+   "price": 2.466,
+   "change_pct": 0.78,
+   "nav": 2.1414,
    "nav_date": null,
-   "premium": 13.97
+   "premium": 15.16
   },
   {
    "category": "纳指",
    "name": "纳指100汇添富",
    "code": "159660",
    "hold": false,
-   "price": 2.356,
-   "change_pct": -1.3,
-   "nav": 2.0432,
+   "price": 2.375,
+   "change_pct": 0.81,
+   "nav": 2.0378,
    "nav_date": null,
-   "premium": 15.31
+   "premium": 16.55
   },
   {
    "category": "纳指",
    "name": "纳指100富国",
    "code": "513870",
    "hold": false,
-   "price": 2.061,
-   "change_pct": -1.34,
-   "nav": 1.7798,
+   "price": 2.076,
+   "change_pct": 0.73,
+   "nav": 1.7752,
    "nav_date": null,
-   "premium": 15.8
+   "premium": 16.94
   },
   {
    "category": "纳指",
    "name": "纳指100招商",
    "code": "159659",
    "hold": false,
-   "price": 2.358,
-   "change_pct": -1.42,
-   "nav": 2.0215,
+   "price": 2.373,
+   "change_pct": 0.64,
+   "nav": 2.0162,
    "nav_date": null,
-   "premium": 16.65
+   "premium": 17.7
   },
   {
    "category": "标普",
    "name": "标普500博时",
    "code": "513500",
    "hold": false,
-   "price": 2.578,
-   "change_pct": -1.34,
-   "nav": 2.3544,
+   "price": 2.591,
+   "change_pct": 0.5,
+   "nav": 2.351,
    "nav_date": null,
-   "premium": 9.5
+   "premium": 10.21
   },
   {
    "category": "标普",
    "name": "标普500国泰",
    "code": "159612",
    "hold": false,
-   "price": 2.034,
-   "change_pct": -1.36,
-   "nav": 1.8467,
+   "price": 2.036,
+   "change_pct": 0.1,
+   "nav": 1.8442,
    "nav_date": null,
-   "premium": 10.14
+   "premium": 10.4
   },
   {
    "category": "标普",
    "name": "标普500华夏",
    "code": "159655",
    "hold": false,
-   "price": 1.968,
-   "change_pct": -1.3,
-   "nav": 1.8093,
+   "price": 1.975,
+   "change_pct": 0.36,
+   "nav": 1.8065,
    "nav_date": null,
-   "premium": 8.77
+   "premium": 9.33
   },
   {
    "category": "标普",
    "name": "标普500南方",
    "code": "513650",
    "hold": false,
-   "price": 1.943,
-   "change_pct": -0.87,
-   "nav": 1.8075,
+   "price": 1.942,
+   "change_pct": -0.05,
+   "nav": 1.7922,
    "nav_date": null,
-   "premium": 7.5
+   "premium": 8.36
   },
   {
    "category": "美国50",
    "name": "美国50易方达",
    "code": "513850",
    "hold": true,
-   "price": 1.804,
-   "change_pct": -0.5,
-   "nav": 1.655,
+   "price": 1.82,
+   "change_pct": 0.89,
+   "nav": 1.6513,
    "nav_date": null,
-   "premium": 9.0
+   "premium": 10.22
   },
   {
    "category": "美国50",
    "name": "美国50汇添富",
    "code": "159577",
    "hold": false,
-   "price": 1.617,
-   "change_pct": -0.55,
-   "nav": 1.4852,
+   "price": 1.631,
+   "change_pct": 0.87,
+   "nav": 1.4818,
    "nav_date": null,
-   "premium": 8.87
+   "premium": 10.07
   },
   {
    "category": "道指",
@@ -1822,21 +1822,21 @@
    "code": "513400",
    "hold": false,
    "price": 1.247,
-   "change_pct": -0.72,
-   "nav": 1.235,
+   "change_pct": 0.0,
+   "nav": 1.2329,
    "nav_date": null,
-   "premium": 0.97
+   "premium": 1.14
   },
   {
    "category": "纳科",
    "name": "纳指科技景顺",
    "code": "159509",
    "hold": false,
-   "price": 2.832,
-   "change_pct": -1.43,
-   "nav": 2.0424,
+   "price": 2.871,
+   "change_pct": 1.38,
+   "nav": 2.0357,
    "nav_date": null,
-   "premium": 38.66
+   "premium": 41.03
   }
  ],
  "limits": {
@@ -2396,122 +2396,94 @@
  "news": [
   {
    "source": "金十",
-   "time": "12-29 07:38",
-   "ts": "2026-12-29 07:38:49",
-   "title": "1. 据上海航运交易所数据，截至2026年12月28日，上海出口集装箱结算运价指数（欧洲航线）报3196.04点，与上期相比涨10.2%。2. Mysteel统计显示，截至12月28日，因月末生产任务完成等原因，山西炼焦煤矿山当天仍处于停产状态的煤矿共计64座，环比24日增加8座；涉及产能共计8995万吨，环比24日增加3005万吨。3. 据CCTD中国煤炭市场网，目前环渤海主要港口煤炭库存2296万吨，月内下降244万吨，降幅9.6%，同比下降682万吨，降幅达20.9%。4. 南部半岛棕榈油压榨商协会（SPPOMA）数据显示，2026年12月1-25日马来西亚棕榈油单产环比上月同期减少23",
-   "url": "https://flash.jin10.com/detail/20261229073849922800"
+   "time": "12-29 11:30",
+   "ts": "2026-12-29 11:30:26",
+   "title": "【美国对进口自中国的活页文件夹发起反规避调查】金十数据12月29日讯，12月21日，应Coalition of Domestic Folder Manufacturers的申请，美国商务部对进口自中国的活页文件夹反倾销案发起反规避调查，审查使用中国产纸板在马来西亚和泰国加工完成的活页文件夹是否规避了美国对中国涉案产品现行的反倾销措施。",
+   "url": "https://flash.jin10.com/detail/20261229113026865800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:38",
-   "ts": "2026-12-29 07:38:04",
-   "title": "据福克斯新闻：即将上任的白宫新闻秘书沃尔茨表示，特朗普不会让古巴政权“成为加勒比海的胡塞武装。”",
-   "url": "https://flash.jin10.com/detail/20261229073804941800"
+   "time": "12-29 11:28",
+   "ts": "2026-12-29 11:28:41",
+   "title": "网络安全跃升为银行董事会的头号优先事项。多家银行开始重新分配技术预算，甚至搁置其他项目，将资源转向网络防御。但投资者面临一个难题：银行究竟还需要投入多少钱？",
+   "url": "https://flash.jin10.com/detail/20261229112841048800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:36",
-   "ts": "2026-12-29 07:36:01",
-   "title": "美国政府官员与并购套利基金投资者闭门交流，涉及两宗775亿美元收购案，其中一宗已遭FTC起诉，监管信息获取是否公平引发关注。",
-   "url": "https://flash.jin10.com/detail/20261229073601043800"
+   "time": "12-29 11:27",
+   "ts": "2026-12-29 11:27:11",
+   "title": "【离岸人民币同业拆息利率全线上行，隔夜拆息创逾六个月新高】金十数据12月29日讯，离岸人民币香港银行同业拆息(CNH HIBOR)周二显示：主要期限利率全线上行；其中隔夜HIBOR涨17个基点至1.60000%，创6月23日以来新高。一周期HIBOR小升至1.62091%，两周期HIBOR升至1.65909%，均创6月29日以来高点；一年期HIBOR小涨至1.85000%，创3月30日以来新高。点击链接查看历史数据>>",
+   "url": "https://flash.jin10.com/detail/20261229112711934800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:35",
-   "ts": "2026-12-29 07:35:48",
-   "title": "【现货价格】2026年12月29日讯，今日全国内三元生猪价格涨跌情况一览",
-   "url": "https://flash.jin10.com/detail/20261229073548421800"
+   "time": "12-29 11:26",
+   "ts": "2026-12-29 11:26:20",
+   "title": "据韩联社：韩国和日本领导人计划于1月在日本举行会晤。",
+   "url": "https://flash.jin10.com/detail/20261229112620832800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:35",
-   "ts": "2026-12-29 07:35:39",
-   "title": "【现货价格】2026年12月29日讯，今日全国外三元生猪价格涨跌情况一览",
-   "url": "https://flash.jin10.com/detail/20261229073539199800"
+   "time": "12-29 11:25",
+   "ts": "2026-12-29 11:25:33",
+   "title": "恒生科技指数涨幅扩大至2%，恒生指数现涨1.16%。",
+   "url": "https://flash.jin10.com/detail/20261229112533092800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:33",
-   "ts": "2026-12-29 07:33:20",
-   "title": "美国中央司令部：中央司令部部队于12月28日摧毁了一艘疑似试图在霍尔木兹海峡布雷的伊朗海上无人艇。",
-   "url": "https://flash.jin10.com/detail/20261229073320244800"
+   "time": "12-29 11:23",
+   "ts": "2026-12-29 11:23:44",
+   "title": "【联想万全（酒泉）混合词元工厂发布】金十数据12月29日讯，联想万全（酒泉）混合词元工厂正式发布。联想集团(00992.HK)高级副总裁、中国方案服务业务群总经理戴炜介绍，联想万全正以“1+X+Y”建设全国词元供给网络：“1”是张家口母本工厂，负责验证技术、跑通模式；“X”贴近词元消纳重镇和产业场景，让词元离应用更近；“Y”靠近词元生产重镇，将资源优势转化为词元产能。联想万全（酒泉）混合词元工厂是联想在张家口完成母本工厂样板验证后，走向全国的第一站，也是首个围绕“Y”落地的项目。",
+   "url": "https://flash.jin10.com/detail/20261229112344280800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:32",
-   "ts": "2026-12-29 07:32:16",
-   "title": "全球最大黄金ETF--SPDR Gold Trust持仓较上日减少0.57吨，当前持仓量为1036.356吨。",
-   "url": "https://flash.jin10.com/detail/20261229073216438800"
+   "time": "12-29 11:21",
+   "ts": "2026-12-29 11:21:13",
+   "title": "【汾酒集团获批入股山西银行 持股比例为8.25%】金十数据12月29日讯，山西金融监管局信息显示，该局已批复同意山西杏花村汾酒集团的山西银行股东资格。汾酒集团此次入股山西银行后，持有该行约24.92亿股股份，持股比例为8.25%。",
+   "url": "https://flash.jin10.com/detail/20261229112113742800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:28",
-   "ts": "2026-12-29 07:28:41",
-   "title": "即将出任美国众议院情报委员会主席的民主党议员海姆斯表示，国务卿鲁比奥刻意强调，总统对一个国家发动攻击的标准并非存在迫在眉睫的威胁，因为鲁比奥清楚那里根本不存在迫在眉睫的威胁。事实上他还与几名议员发生了某种程度上的激烈争论，这些议员表示，宪法在这一问题上的规定是明确的。",
-   "url": "https://flash.jin10.com/detail/20261229072841896800"
+   "time": "12-29 11:20",
+   "ts": "2026-12-29 11:20:09",
+   "title": "【杭州2宗宅地总价79.21亿元成交 最高溢价率7.77%】金十数据12月29日讯，今日，杭州有2宗宅地出让，最终均溢价成交，总成交金额79.21亿元。其中，西湖区地块出让面积126159平方米，规划建筑面积127420.59平方米，起始价51.5亿元，起始楼面价40419元/平方米，经过41轮竞价，由华润置地以55.5亿元竞得，成交楼面价43558元/平方米，溢价率7.77%。上城区地块出让面积35224平方米，规划建筑面积77492.8平方米，起始价23.61亿元，起始楼面价30461元/平方米，经过2轮竞价，由滨江集团以23.71亿元竞得，成交楼面价30590元/平方米，溢价率0.42%",
+   "url": "https://flash.jin10.com/detail/20261229112009084800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:27",
-   "ts": "2026-12-29 07:27:41",
-   "title": "现货黄金上破3600美元/盎司，日内涨0.18%。",
-   "url": "https://flash.jin10.com/detail/20261229072741524800"
+   "time": "12-29 11:19",
+   "ts": "2026-12-29 11:19:32",
+   "title": "【美国怀俄明州遭连续网络攻击，宣布进入紧急状态】金十数据12月29日讯，美国怀俄明州因遭遇黑客攻击宣布进入紧急状态。黑客在圣诞节前五天首次攻击该州服务器，并于圣诞节当天再次发动攻击。目前，该州仍有多个政府网站处于瘫痪状态，州政府现已获准调动国民警卫队协助应对网络攻击。怀俄明州是继马里兰州、密苏里州和堪萨斯州之后，本月全美第四个因网络安全事件宣布进入紧急状态的州。",
+   "url": "https://flash.jin10.com/detail/20261229111932233800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:27",
-   "ts": "2026-12-29 07:27:25",
-   "title": "【香港金管局经贴现窗向银行投放353亿港元 指个别银行支付运作延缓】金十数据12月29日讯，《香港01》报道，香港金管局数据显示，于周一（12月28日）透过贴现窗操作，向银行投放353.09亿港元流动性，规模为至少7年来最多。金管局表示，留意到个别银行的支付运作有延缓，影响银行间在即时支付结算系统的资金流转。金管局称，系统运作一切正常。金管局指出，贴现窗是金管局其中一项常设港元流动资金安排，目的是促进银行同业支付系统畅顺运作，银行可按运作需要使用。",
-   "url": "https://flash.jin10.com/detail/20261229072725254800"
+   "time": "12-29 11:16",
+   "ts": "2026-12-29 11:16:56",
+   "title": "【中国贸促会：10月份全球经贸摩擦指数较上月小幅回升】金十数据12月29日讯，今天上午，中国贸促会举办月度发布会，对外发布最新一期全球经贸摩擦指数。数据显示，10月份全球经贸摩擦指数较上月小幅回升。从综合指数看，2026年10月份全球经贸摩擦指数为103，维持高位，较上月小幅回升。从行业指数看，在监测范围内的13个主要行业中，经贸摩擦措施主要集中在电子、机械设备、化工和运输设备等行业，其中电子行业经贸摩擦指数继续居首，连续70个月处于高位。",
+   "url": "https://flash.jin10.com/detail/20261229111656643800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:22",
-   "ts": "2026-12-29 07:22:34",
-   "title": "【金十数据整理：每日科技要闻速递（12月29日）】网络安全：1. 安全公司称亚马逊AI健康助手在测试中泄露内部信息。2. 奇安信上线“AI攻击风险雷达”，已监测到超40个AI攻击框架。3. 前OpenAI及Anthropic研究人员指控公司为赶进度降低AI安全标准。4. Anthropic旗下Claude桌面版被曝收集键盘、鼠标操作信息，被指是“间谍软件”。5. 法国经济与财政部12月28日披露，官方地籍查询网站在12月23日至24日夜间遭网络入侵其他：1. 摩尔线程：拟发布新产品 尚未形成销售收入。2. 据悉OpenAI的营收增速已经放缓，Q4业绩未达目标。3. 泄密、违规做求职辅导，字节跳",
-   "url": "https://flash.jin10.com/detail/20261229072234984800"
+   "time": "12-29 11:12",
+   "ts": "2026-12-29 11:12:33",
+   "title": "【气温起伏 新一轮寒潮将影响元旦假期】金十数据12月29日讯，中央气象台预计，29日和30日我国大部地区天气将以晴或多云为主，气温回升。从31日起，新一轮寒潮天气将影响我国，中东部大部地区将出现大风降温天气。29日早晨，中东部大部地区气温回升，尤其是江南、华南等地升温明显，福建、湖南、江西等地升温幅度达到8℃至10℃。中央气象台预计，29日和30日，升温仍将是中东部地区天气的主旋律，北方普遍回温2℃至4℃，南方回温4℃至6℃。中央气象台同时预计，12月31日至2027年1月2日，寒潮将影响中东部大部地区，气温普遍下降6℃至8℃，华北西部和北部、内蒙古、东北地区、黄淮东部、江淮、江南、西南地区东",
+   "url": "https://flash.jin10.com/detail/20261229111233838800"
   },
   {
    "source": "金十",
-   "time": "12-29 07:12",
-   "ts": "2026-12-29 07:12:59",
-   "title": "【证券时报：AI催生支付新挑战 银企风控须与时俱进】金十数据12月29日讯，文章称，近日，有地方公安发布风险提醒，有企业报案，对公账户出现数百笔异常资金转出，疑似银企直联端口遭到网络恶意攻击。这并非个别企业、个别软件的偶然遭遇。根据央行及多家银行总行的风险提示，近期已出现多起同类案件，已有企业蒙受千万元级损失。技术本身没有善恶。事实上，不少机构已在用AI捕捉异常登录、反常交易信号，更早发现风险苗头。说到底，行业要把握好创新和安全的天平。银行、支付机构、技术服务商和企业，都要把AI催生的新型风险纳入日常风险管理，及时补齐短板，做到早识别、早预警、早处置，个人用户也应及时做好防护，在数字化转型路上",
-   "url": "https://flash.jin10.com/detail/20261229071259695800"
-  },
-  {
-   "source": "金十",
-   "time": "12-29 07:10",
-   "ts": "2026-12-29 07:10:08",
-   "title": "澳大利亚S&P/ASX200指数12月29日（周二）开盘上涨31.80点，涨幅0.35%，报9058.70点。",
-   "url": "https://flash.jin10.com/detail/20261229071008183800"
-  },
-  {
-   "source": "金十",
-   "time": "12-29 07:09",
-   "ts": "2026-12-29 07:09:04",
-   "title": "【OpenAI暗讽Anthropic违规收集用户信息并宣布重置额度】金十数据12月29日讯，OpenAI Codex负责人Tibo：我们曾考虑部署一些间谍软件，但最终还是决定按原计划在太平洋标准时间下午4点前发布一次Codex额度重置。请尽情享受。",
-   "url": "https://flash.jin10.com/detail/20261229070904187800"
-  },
-  {
-   "source": "金十",
-   "time": "12-29 07:01",
-   "ts": "2026-12-29 07:01:34",
-   "title": "美国突袭古巴并威胁毁灭性打击，古巴宣布断交；特朗普称伊朗已至最后阶段，民主党欲立即限制特朗普战争权力……昨日今晨，全球都发生了哪些大事？",
-   "url": "https://flash.jin10.com/detail/20261229070134701800"
+   "time": "12-29 11:10",
+   "ts": "2026-12-29 11:10:32",
+   "title": "【期货盯盘神器专属文章】市场深谈：巴西大豆还要再熬10天高温干旱，雨回来还能救吗？Ag Weather分析师斯诺格拉斯认为，很多损害可能已经造成。点击阅读。",
+   "url": "https://flash.jin10.com/detail/20261229111032786800"
   },
   {
    "source": "老虎",
    "time": "搜索于 12-29",
-   "ts": "2026-12-28 21:19",
-   "title": "SK海力士美股盘前涨幅收窄至1.3%，此前一度涨近3%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XNkVQeWNoWFI2dktiYXBtX2JlSUU3NGZmSFBzOGF0M3IwTG91YlF6b1ZsNVVBWlRmNHlJY2pZTlJZM0d3SlJDdndIRkxkQmZBNFpBVmln?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-29",
-   "ts": "2026-12-28 18:23",
-   "title": "超威半导体美股盘前跌超3%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uQnMwZWFVN0NVaGhGc3BhSTE3SDhIMGExa0JxUFBrNTRaYUhmSllKRGdwU1VTNU5tM2NjbjI3Y0ZSZTRWU3JNT0tOX1BsWm0tUmlUVlJ3?oc=5"
+   "ts": "2026-12-27 10:18",
+   "title": "SK海力士美股盘前跌超4%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yWUhKcWVBTHVsbUJkU29yckRxR1dZbEs2MHM2TGtxb2dUNGUxUElpSzhBTWhoTUZMS0tlNEg5S0pXM0FiamdaZld2OVNWalQ3d0F3bXp3?oc=5"
   },
   {
    "source": "老虎",
@@ -2551,9 +2523,9 @@
   {
    "source": "老虎",
    "time": "搜索于 12-29",
-   "ts": "2026-12-23 14:00",
-   "title": "瑞思迈美股盘前跌超11%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TSXpvdUVwcjRrT3BFZ2JyTTVsNzA5eGlMdUV4ODlHZjh6dUl4a0JiYU4wYTNUWDNNVGFnM1N3cFVJOVd0cElyTVRyZWNfaEtMSDM3Snp3?oc=5"
+   "ts": "2026-12-22 19:00",
+   "title": "Lumentum控股美股盘前涨超10%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGR3hzQTRyVWtFamQ4c1hyZ19ybXIxYlJncmpPYTlxdmllSF8tVXNwRWV0YUtBSFROMzZ6Tmx2dzMybTJtUXczR2Rna1hLQVhXRkdOQ3h3?oc=5"
   },
   {
    "source": "基金公告",
@@ -2561,6 +2533,13 @@
    "ts": "2026-12-18",
    "title": "摩根基金管理(中国)有限公司关于旗下部分基金调整申购、定期定额投资及转换转入业务限制规则的公告",
    "url": "https://fundf10.eastmoney.com/jjgg_019172.html"
+  },
+  {
+   "source": "老虎",
+   "time": "搜索于 12-29",
+   "ts": "2026-12-17 16:00",
+   "title": "SK海力士美股盘前涨幅收窄至1.3%，此前一度涨近3%",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VMldRUlVjeWVubDhYbWpKSWJUQVBMZzhNUEpLNXVIWTNhZEFCZGEzMW9VYmI0UFloM2llWENLY0FWSFpBUnJTQVJaN0dmQTA?oc=5"
   },
   {
    "source": "基金公告",
