@@ -1,39 +1,39 @@
 {
- "updated_at": "2026-12-30 05:06",
+ "updated_at": "2026-12-30 09:47",
  "errors": [],
  "limits_totals": {
   "agency": 127,
   "direct": 695
  },
  "valuation": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": {
    "纳指100": {
-    "pe": 19.21,
-    "change": -0.07,
-    "earnings_yield": 5.21,
+    "pe": 18.94,
+    "change": -0.27,
+    "earnings_yield": 5.28,
     "median": 24.2,
     "percentile": 4
    },
    "标普500": {
-    "pe": 17.36,
-    "change": -0.02,
-    "earnings_yield": 5.76,
-    "median": 19.87,
-    "percentile": 13
+    "pe": 17.26,
+    "change": -0.1,
+    "earnings_yield": 5.79,
+    "median": 19.86,
+    "percentile": 11
    },
    "半导体": {
-    "pe": 13.49,
-    "change": 0.01,
-    "earnings_yield": 7.41,
+    "pe": 13.23,
+    "change": -0.26,
+    "earnings_yield": 7.56,
     "median": 22.69,
-    "percentile": 3
+    "percentile": 2
    },
    "信息科技": {
-    "pe": 15.72,
-    "change": -0.03,
-    "earnings_yield": 6.36,
-    "median": 25.31,
+    "pe": 15.53,
+    "change": -0.19,
+    "earnings_yield": 6.44,
+    "median": 25.3,
     "percentile": 1
    }
   },
@@ -62,8 +62,8 @@
    "group": "ETF",
    "name": "标普500ETF",
    "code": "SPY",
-   "price": 736.23,
-   "change_pct": -0.32,
+   "price": 736.27,
+   "change_pct": -0.31,
    "date": "2026-12-29"
   },
   {
@@ -94,16 +94,16 @@
    "group": "ETF",
    "name": "信息科技ETF",
    "code": "VGT",
-   "price": 108.11,
-   "change_pct": -0.56,
+   "price": 108.15,
+   "change_pct": -0.52,
    "date": "2026-12-29"
   },
   {
    "group": "ETF",
    "name": "软件ETF",
    "code": "IGV",
-   "price": 104.72,
-   "change_pct": 0.49,
+   "price": 104.66,
+   "change_pct": 0.43,
    "date": "2026-12-29"
   },
   {
@@ -118,16 +118,16 @@
    "group": "ETF",
    "name": "波动率指数",
    "code": "VIX",
-   "price": 15.53,
-   "change_pct": 0.58,
+   "price": 15.56,
+   "change_pct": 0.78,
    "date": "2026-12-30"
   },
   {
    "group": "ETF",
    "name": "黄金ETF",
    "code": "GLD",
-   "price": 324.29,
-   "change_pct": -1.44,
+   "price": 324.24,
+   "change_pct": -1.45,
    "date": "2026-12-29"
   },
   {
@@ -143,7 +143,7 @@
    "name": "红利ETF",
    "code": "SCHD",
    "price": 34.97,
-   "change_pct": 0.1,
+   "change_pct": 0.11,
    "date": "2026-12-29"
   },
   {
@@ -158,7 +158,7 @@
    "group": "ETF",
    "name": "生物科技ETF",
    "code": "XBI",
-   "price": 154.73,
+   "price": 154.72,
    "change_pct": -0.37,
    "date": "2026-12-29"
   },
@@ -270,8 +270,8 @@
    "group": "个股",
    "name": "台积电",
    "code": "TSM",
-   "price": 342.54,
-   "change_pct": -1.58,
+   "price": 342.59,
+   "change_pct": -1.56,
    "date": "2026-12-29"
   },
   {
@@ -334,8 +334,8 @@
    "group": "个股",
    "name": "Bloom Energy",
    "code": "BE",
-   "price": 208.54,
-   "change_pct": -2.62,
+   "price": 208.51,
+   "change_pct": -2.63,
    "date": "2026-12-29"
   },
   {
@@ -350,8 +350,8 @@
    "group": "个股",
    "name": "Salesforce",
    "code": "CRM",
-   "price": 156.23,
-   "change_pct": 0.13,
+   "price": 156.29,
+   "change_pct": 0.17,
    "date": "2026-12-29"
   },
   {
@@ -366,7 +366,7 @@
    "group": "个股",
    "name": "Spotify",
    "code": "SPOT",
-   "price": 624.88,
+   "price": 624.92,
    "change_pct": 0.87,
    "date": "2026-12-29"
   },
@@ -374,24 +374,24 @@
    "group": "个股",
    "name": "联合健康",
    "code": "UNH",
-   "price": 353.9,
-   "change_pct": -0.37,
+   "price": 353.85,
+   "change_pct": -0.38,
    "date": "2026-12-29"
   },
   {
    "group": "个股",
    "name": "礼来",
    "code": "LLY",
-   "price": 1350.68,
-   "change_pct": 0.33,
+   "price": 1350.39,
+   "change_pct": 0.31,
    "date": "2026-12-29"
   },
   {
    "group": "个股",
    "name": "诺和诺德",
    "code": "NVO",
-   "price": 40.3,
-   "change_pct": -0.62,
+   "price": 40.31,
+   "change_pct": -0.59,
    "date": "2026-12-29"
   },
   {
@@ -430,23 +430,23 @@
    "group": "个股",
    "name": "IQVIA",
    "code": "IQV",
-   "price": 276.28,
-   "change_pct": 0.32,
+   "price": 276.31,
+   "change_pct": 0.33,
    "date": "2026-12-29"
   },
   {
    "group": "个股",
    "name": "高盛",
    "code": "GS",
-   "price": 813.52,
-   "change_pct": -0.47,
+   "price": 813.62,
+   "change_pct": -0.46,
    "date": "2026-12-29"
   },
   {
    "group": "个股",
    "name": "摩根大通",
    "code": "JPM",
-   "price": 311.21,
+   "price": 311.19,
    "change_pct": -0.07,
    "date": "2026-12-29"
   },
@@ -462,16 +462,16 @@
    "group": "个股",
    "name": "可口可乐",
    "code": "KO",
-   "price": 94.71,
-   "change_pct": -0.16,
+   "price": 94.7,
+   "change_pct": -0.17,
    "date": "2026-12-29"
   },
   {
    "group": "个股",
    "name": "麦当劳",
    "code": "MCD",
-   "price": 290.0,
-   "change_pct": 0.76,
+   "price": 290.14,
+   "change_pct": 0.81,
    "date": "2026-12-29"
   },
   {
@@ -502,8 +502,8 @@
    "group": "个股",
    "name": "阿里巴巴",
    "code": "BABA",
-   "price": 81.67,
-   "change_pct": -1.91,
+   "price": 81.68,
+   "change_pct": -1.9,
    "date": "2026-12-29"
   },
   {
@@ -519,31 +519,31 @@
    "name": "小鹏汽车",
    "code": "XPEV",
    "price": 9.31,
-   "change_pct": 2.59,
+   "change_pct": 2.65,
    "date": "2026-12-29"
   },
   {
    "group": "个股",
    "name": "法拉利",
    "code": "RACE",
-   "price": 412.04,
-   "change_pct": -0.46,
+   "price": 411.94,
+   "change_pct": -0.48,
    "date": "2026-12-29"
   },
   {
    "group": "个股",
    "name": "丰田",
    "code": "TM",
-   "price": 219.97,
-   "change_pct": 0.41,
+   "price": 219.86,
+   "change_pct": 0.36,
    "date": "2026-12-29"
   },
   {
    "group": "个股",
    "name": "皇家加勒比",
    "code": "RCL",
-   "price": 303.47,
-   "change_pct": 0.38,
+   "price": 303.38,
+   "change_pct": 0.35,
    "date": "2026-12-29"
   }
  ],
@@ -1079,7 +1079,7 @@
    {
     "date": "2026-12-29",
     "value": 109.67,
-    "close": 736.23
+    "close": 736.27
    }
   ],
   "DIA": [
@@ -1612,8 +1612,8 @@
    },
    {
     "date": "2026-12-29",
-    "value": 116.61,
-    "close": 108.11
+    "value": 116.65,
+    "close": 108.15
    }
   ]
  },
@@ -1624,10 +1624,10 @@
    "code": "513390",
    "hold": true,
    "price": 2.434,
-   "change_pct": 0.7,
-   "nav": 2.0917,
+   "change_pct": 0.0,
+   "nav": 2.0785,
    "nav_date": null,
-   "premium": 16.36
+   "premium": 17.1
   },
   {
    "category": "纳指",
@@ -1635,10 +1635,10 @@
    "code": "159513",
    "hold": false,
    "price": 1.791,
-   "change_pct": 0.9,
-   "nav": 1.5514,
+   "change_pct": 0.0,
+   "nav": 1.5421,
    "nav_date": null,
-   "premium": 15.44
+   "premium": 16.14
   },
   {
    "category": "纳指",
@@ -1646,10 +1646,10 @@
    "code": "513300",
    "hold": false,
    "price": 2.739,
-   "change_pct": 0.59,
-   "nav": 2.321,
+   "change_pct": 0.0,
+   "nav": 2.3034,
    "nav_date": null,
-   "premium": 18.01
+   "premium": 18.91
   },
   {
    "category": "纳指",
@@ -1657,10 +1657,10 @@
    "code": "159632",
    "hold": false,
    "price": 2.463,
-   "change_pct": 0.78,
-   "nav": 2.1189,
+   "change_pct": 0.0,
+   "nav": 2.1055,
    "nav_date": null,
-   "premium": 16.24
+   "premium": 16.98
   },
   {
    "category": "纳指",
@@ -1668,10 +1668,10 @@
    "code": "159696",
    "hold": false,
    "price": 2.051,
-   "change_pct": 0.64,
-   "nav": 1.736,
+   "change_pct": 0.0,
+   "nav": 1.7251,
    "nav_date": null,
-   "premium": 18.15
+   "premium": 18.89
   },
   {
    "category": "纳指",
@@ -1679,10 +1679,10 @@
    "code": "513100",
    "hold": false,
    "price": 2.225,
-   "change_pct": 0.77,
-   "nav": 1.8632,
+   "change_pct": 0.0,
+   "nav": 1.8513,
    "nav_date": null,
-   "premium": 19.42
+   "premium": 20.19
   },
   {
    "category": "纳指",
@@ -1690,10 +1690,10 @@
    "code": "159941",
    "hold": false,
    "price": 1.652,
-   "change_pct": 0.67,
-   "nav": 1.3922,
+   "change_pct": 0.0,
+   "nav": 1.3833,
    "nav_date": null,
-   "premium": 18.66
+   "premium": 19.42
   },
   {
    "category": "纳指",
@@ -1701,10 +1701,10 @@
    "code": "159501",
    "hold": false,
    "price": 2.066,
-   "change_pct": 0.93,
-   "nav": 1.7506,
+   "change_pct": 0.0,
+   "nav": 1.7395,
    "nav_date": null,
-   "premium": 18.02
+   "premium": 18.77
   },
   {
    "category": "纳指",
@@ -1712,10 +1712,10 @@
    "code": "513110",
    "hold": false,
    "price": 2.466,
-   "change_pct": 0.78,
-   "nav": 2.1414,
+   "change_pct": 0.0,
+   "nav": 2.1279,
    "nav_date": null,
-   "premium": 15.16
+   "premium": 15.89
   },
   {
    "category": "纳指",
@@ -1723,10 +1723,10 @@
    "code": "159660",
    "hold": false,
    "price": 2.374,
-   "change_pct": 0.76,
-   "nav": 2.0378,
+   "change_pct": 0.0,
+   "nav": 2.0249,
    "nav_date": null,
-   "premium": 16.5
+   "premium": 17.24
   },
   {
    "category": "纳指",
@@ -1734,10 +1734,10 @@
    "code": "513870",
    "hold": false,
    "price": 2.076,
-   "change_pct": 0.73,
-   "nav": 1.7752,
+   "change_pct": 0.0,
+   "nav": 1.7639,
    "nav_date": null,
-   "premium": 16.94
+   "premium": 17.69
   },
   {
    "category": "纳指",
@@ -1745,10 +1745,10 @@
    "code": "159659",
    "hold": false,
    "price": 2.37,
-   "change_pct": 0.51,
-   "nav": 2.0162,
+   "change_pct": 0.0,
+   "nav": 2.0037,
    "nav_date": null,
-   "premium": 17.55
+   "premium": 18.28
   },
   {
    "category": "标普",
@@ -1756,10 +1756,10 @@
    "code": "513500",
    "hold": false,
    "price": 2.6,
-   "change_pct": 0.85,
-   "nav": 2.351,
+   "change_pct": 0.0,
+   "nav": 2.3425,
    "nav_date": null,
-   "premium": 10.59
+   "premium": 10.99
   },
   {
    "category": "标普",
@@ -1767,32 +1767,32 @@
    "code": "159612",
    "hold": false,
    "price": 2.035,
-   "change_pct": 0.05,
-   "nav": 1.8442,
+   "change_pct": 0.0,
+   "nav": 1.8374,
    "nav_date": null,
-   "premium": 10.35
+   "premium": 10.75
   },
   {
    "category": "标普",
    "name": "标普500华夏",
    "code": "159655",
    "hold": false,
-   "price": 1.97,
-   "change_pct": 0.1,
-   "nav": 1.8065,
+   "price": 1.962,
+   "change_pct": -0.41,
+   "nav": 1.7974,
    "nav_date": null,
-   "premium": 9.05
+   "premium": 9.16
   },
   {
    "category": "标普",
    "name": "标普500南方",
    "code": "513650",
    "hold": false,
-   "price": 1.944,
-   "change_pct": 0.05,
-   "nav": 1.7922,
+   "price": 1.931,
+   "change_pct": -0.67,
+   "nav": 1.7855,
    "nav_date": null,
-   "premium": 8.47
+   "premium": 8.15
   },
   {
    "category": "美国50",
@@ -1800,10 +1800,10 @@
    "code": "513850",
    "hold": true,
    "price": 1.819,
-   "change_pct": 0.83,
-   "nav": 1.6513,
+   "change_pct": 0.0,
+   "nav": 1.6427,
    "nav_date": null,
-   "premium": 10.16
+   "premium": 10.73
   },
   {
    "category": "美国50",
@@ -1811,10 +1811,10 @@
    "code": "159577",
    "hold": false,
    "price": 1.632,
-   "change_pct": 0.93,
-   "nav": 1.4818,
+   "change_pct": 0.0,
+   "nav": 1.4739,
    "nav_date": null,
-   "premium": 10.14
+   "premium": 10.73
   },
   {
    "category": "道指",
@@ -1822,10 +1822,10 @@
    "code": "513400",
    "hold": false,
    "price": 1.245,
-   "change_pct": -0.16,
-   "nav": 1.2329,
+   "change_pct": 0.0,
+   "nav": 1.2325,
    "nav_date": null,
-   "premium": 0.98
+   "premium": 1.01
   },
   {
    "category": "纳科",
@@ -1833,10 +1833,10 @@
    "code": "159509",
    "hold": false,
    "price": 2.88,
-   "change_pct": 1.69,
-   "nav": 2.0357,
+   "change_pct": 0.0,
+   "nav": 2.0146,
    "nav_date": null,
-   "premium": 41.47
+   "premium": 42.96
   }
  ],
  "limits": {
@@ -2396,94 +2396,94 @@
  "news": [
   {
    "source": "金十",
-   "time": "12-30 05:01",
-   "ts": "2026-12-30 05:01:30",
-   "title": "【美股收盘：三大股指收跌 金龙指数跌约3.8%】金十数据12月30日讯，美股周二收盘，道指初步收跌0.05%，标普500指数跌0.34%，纳指跌0.61%。Anthropic(ANT.O)跌超2%，英伟达(NVDA.O)跌1.2%，SK海力士(SKHY.O)跌超3%，美国稀土公司(USAR.O)涨5%。纳斯达克中国金龙指数收跌3.79%，阿里巴巴(BABA.N)跌1.9%，京东(JD.O)跌2.6%。",
-   "url": "https://flash.jin10.com/detail/20261230050130321800"
+   "time": "12-30 09:46",
+   "ts": "2026-12-30 09:46:20",
+   "title": "【印度股市投资风向转变，制药与AI硬件板块领跑】金十数据12月30日讯，印度股市投资者正逐步转向传统经济增长主题以外的领域。2026年，制药板块表现突出，印度NSE Nifty制药指数全年上涨近40%，涨幅接近排名第二的私人银行板块的4倍；受全球AI支出热潮推动，硬件制造商也取得显著回报，而软件出口商持续承压。与此同时，印度NSE Nifty 50指数面临中断连续十年年度上涨纪录的风险。未来企业盈利能否持续复苏、外资买入力度能否延续，将决定今年领涨板块能否在2027年保持优势。家族财富管理机构Sahaj Holding创始人帕拉斯·阿德恩瓦拉（Paras Adenwala）表示，印度市场有望扭",
+   "url": "https://flash.jin10.com/detail/20261230094620780800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:50",
-   "ts": "2026-12-30 04:50:43",
-   "title": "【美参议员要求六大科技公司CEO出席AI听证会 批评“为末日做准备”之举】金十数据12月30日讯，即将出任美国参议院卫生、教育、劳工和养老金委员会（HELP）主席的参议员桑德斯致信美科技巨头CEO马斯克（SpaceX）、扎克伯格（Meta）、奥尔特曼（OpenAI）、阿莫代伊（Anthropic）、皮查伊（谷歌）和纳德拉（微软），要求他们出席HELP委员会听证会，就未经监管的AI技术对美国经济、社会及人类生存构成的威胁作出说明。桑德斯警告，如果不加以约束，先进AI系统可能摧毁数千万个就业岗位，侵蚀美国人的隐私权，损害儿童心理健康，并危及工薪家庭和老年人的退休福利。他还援引顶尖科学家的观点称，A",
-   "url": "https://flash.jin10.com/detail/20261230045043766800"
+   "time": "12-30 09:45",
+   "ts": "2026-12-30 09:45:33",
+   "title": "【华泰证券：A股春季行情值得期待】金十数据12月30日讯，华泰证券日前发布研报表示，展望2027年，A股春季行情仍值得期待，1月下旬或成为值得关注的时间窗口。华泰证券梳理发现，2006年以来，中证全指在春节后首周上涨的年份达到17个，平均涨幅为2.3%。春节前市场表现、流动性改善情况及政策预期等，是影响春季行情启动时点和持续性的重要因素。配置方面，该机构建议保持适度均衡，继续发挥红利资产的底仓作用，关注消费板块的中期配置价值。此外，环保设备、金属新材料、通用设备、自动化设备等方向的结构性投资机会值得关注。",
+   "url": "https://flash.jin10.com/detail/20261230094533032800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:43",
-   "ts": "2026-12-30 04:43:51",
-   "title": "据巴林通讯社：巴林签署联合国网络犯罪防治协议。",
-   "url": "https://flash.jin10.com/detail/20261230044351625800"
+   "time": "12-30 09:44",
+   "ts": "2026-12-30 09:44:34",
+   "title": "A股软件开发板块短线走低，永信至诚跌超10%，四维图新、金橙子、麒麟信安、信雅达等跟跌。",
+   "url": "https://flash.jin10.com/detail/20261230094434282800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:43",
-   "ts": "2026-12-30 04:43:09",
-   "title": "布伦特原油跌破89美元/桶，日内跌1.40%。",
-   "url": "https://flash.jin10.com/detail/20261230044309726800"
+   "time": "12-30 09:42",
+   "ts": "2026-12-30 09:42:30",
+   "title": "沙特民防部门发布警告称吉赞地区可能存在威胁。",
+   "url": "https://flash.jin10.com/detail/20261230094230321800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:43",
-   "ts": "2026-12-30 04:43:02",
-   "title": "也门胡塞武装称袭击了阿卜哈国际机场，打击直接命中，导致机场空中交通中断。",
-   "url": "https://flash.jin10.com/detail/20261230044302484800"
+   "time": "12-30 09:40",
+   "ts": "2026-12-30 09:40:28",
+   "title": "【摩根士丹利：汽车补贴政策利好比亚迪、吉利及小鹏，但反弹或难持续】金十数据12月30日讯，摩根士丹利称，中国2027年汽车补贴政策将加速新能源车替代燃油车，但随着春节淡季临近，政策驱动的股价反弹或难持续，维持新能源汽车行业“与大盘一致”评级。燃油车/油电混动车购置补贴的取消大幅拉大了新能源车的相对价格优势，使得纯电动车有望在新增购车中占据更大份额，插电式混动车则有利于替代主流燃油轿车和SUV。比亚迪、吉利及小鹏料受益于燃油车替代，理想和蔚来则更依赖产品周期与利润率复苏。",
+   "url": "https://flash.jin10.com/detail/20261230094028151800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:42",
-   "ts": "2026-12-30 04:42:01",
-   "title": "也门胡塞武装称袭击了延布以东的沙特阿美泵站。",
-   "url": "https://flash.jin10.com/detail/20261230044201362800"
+   "time": "12-30 09:40",
+   "ts": "2026-12-30 09:40:13",
+   "title": "金十图示：2026年12月30日（周三）亚盘市场行情",
+   "url": "https://flash.jin10.com/detail/20261230094013494800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:41",
-   "ts": "2026-12-30 04:41:58",
-   "title": "也门胡塞武装称袭击了沙特阿拉伯奈季兰和吉赞的储能设施。",
-   "url": "https://flash.jin10.com/detail/20261230044158321800"
+   "time": "12-30 09:40",
+   "ts": "2026-12-30 09:40:13",
+   "title": "富时中国A50指数期货涨1%。",
+   "url": "https://flash.jin10.com/detail/20261230094013046800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:36",
-   "ts": "2026-12-30 04:36:21",
-   "title": "【美国调整古巴相关空域飞行限制范围】金十数据12月30日讯，美国联邦航空局29日发布航行通告，不再限制美国民航航班进入包括古巴首都哈瓦那上空在内的部分空域，但对古巴东部部分空域的禁飞令将持续至美国东部时间30日14时（北京时间31日3时）。",
-   "url": "https://flash.jin10.com/detail/20261230043621605800"
+   "time": "12-30 09:39",
+   "ts": "2026-12-30 09:39:22",
+   "title": "招商银行(03968.HK)涨0.92%，报54.9港元，股价创历史新高，总市值13845.70亿港元。",
+   "url": "https://flash.jin10.com/detail/20261230093922941800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:29",
-   "ts": "2026-12-30 04:29:19",
-   "title": "【国际油价29日下跌】金十数据12月30日讯，截至当天收盘，纽约商品交易所2月交货的轻质原油期货价格下跌96美分，收于每桶78.93美元，跌幅为1.2%；2月交货的伦敦布伦特原油期货价格下跌78美分，收于每桶89.37美元，跌幅为0.87%。",
-   "url": "https://flash.jin10.com/detail/20261230042919233800"
+   "time": "12-30 09:38",
+   "ts": "2026-12-30 09:38:09",
+   "title": "【元旦假期临近 中国疾控中心发布健康提示】金十数据12月30日讯，2027年元旦假期人员流动、返乡探亲和聚餐活动增加。中国疾病预防控制中心今天发布元旦假期健康防护提示。中国疾控中心提示，境内出行重点注意流感等急性呼吸道传染病、诺如病毒胃肠炎、食物中毒、一氧化碳中毒，以及低温雨雪、跌倒和慢性病急性加重。出国、出境旅行人员应关注目的地传染病疫情和旅行健康提示，前往热带、亚热带地区，需注意蚊媒及食源性、水源性相关疾病防护。",
+   "url": "https://flash.jin10.com/detail/20261230093809408800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:23",
-   "ts": "2026-12-30 04:23:22",
-   "title": "美国联邦航空管理局（FAA）表示，哈瓦那飞行情报区的航班禁飞令将持续至北京时间12月31日凌晨3:00。",
-   "url": "https://flash.jin10.com/detail/20261230042322554800"
+   "time": "12-30 09:36",
+   "ts": "2026-12-30 09:36:39",
+   "title": "A股中字头概念震荡走高，中铝国际直线涨停，中铁装配涨超10%，中纺标、中成股份、中国交建、中国海诚、中远海能等跟涨。",
+   "url": "https://flash.jin10.com/detail/20261230093639804800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:23",
-   "ts": "2026-12-30 04:23:06",
-   "title": "【芝加哥市议会接近达成176亿美元预算协议 以避免政府停摆】金十数据12月30日讯，据外媒报道，美国第三大城市芝加哥市的议员接近就约176亿美元预算达成协议，以避免出现前所未有的政府停摆。截至当地时间周二下午早些时候，市议会仍在讨论这项2027年支出计划，该计划拟结合增税与削减开支以填补8.82亿美元赤字，距午夜截止期限仅剩数小时，提案似乎有望通过，随后将提交市长布兰登·约翰逊签署或否决。此次谈判的背景是芝加哥经历长达一年的财政动荡：该市已失去三位首席财务官，一般责任债务遭惠誉评级下调两档，降至仅比垃圾级高出一档。即便达成协议，芝加哥仍面临养老金资金不足和结构性赤字带来的财政压力。正在讨论的支",
-   "url": "https://flash.jin10.com/detail/20261230042306921800"
+   "time": "12-30 09:35",
+   "ts": "2026-12-30 09:35:29",
+   "title": "A股半导体设备板块短线走低，强一股份跌超12%，恒运昌、芯源微、矽电股份、托伦斯等跟跌。",
+   "url": "https://flash.jin10.com/detail/20261230093529867800"
   },
   {
    "source": "金十",
-   "time": "12-30 04:16",
-   "ts": "2026-12-30 04:16:13",
-   "title": "【美元指数29日上涨】金十数据12月30日讯，衡量美元对六种主要货币的美元指数当天上涨0.38%，在汇市尾市收于106.807。截至纽约汇市尾市，1欧元兑换1.0624美元，低于前一交易日的1.0671美元；1英镑兑换1.2729美元，低于前一交易日的1.2774美元。1美元兑换162.75日元，高于前一交易日的162.63日元；1美元兑换0.8687瑞士法郎，高于前一交易日的0.8644瑞士法郎；1美元兑换1.4412加元，高于前一交易日的1.4356加元；1美元兑换10.5670瑞典克朗，高于前一交易日的10.5084瑞典克朗。",
-   "url": "https://flash.jin10.com/detail/20261230041613234800"
+   "time": "12-30 09:35",
+   "ts": "2026-12-30 09:35:13",
+   "title": "【MAGI-2.5首发上线京东云灵境AIGC】金十数据12月30日讯，据京东云消息，三呆科技新一代视频生成模型MAGI-2.5于12月30日凌晨发布，京东云灵境AIGC（lingjing.jdcloud.com）同步首发上线该模型。京东云为模型推理提供国产算力，并完成API Day0接入。",
+   "url": "https://flash.jin10.com/detail/20261230093513595800"
   },
   {
-   "source": "金十",
-   "time": "12-30 04:12",
-   "ts": "2026-12-30 04:12:49",
-   "title": "伊拉克“真主党旅”秘书长会见伊拉克总理，会谈取得积极成果。",
-   "url": "https://flash.jin10.com/detail/20261230041249437800"
+   "source": "基金公告",
+   "time": "12-30",
+   "ts": "2026-12-30",
+   "title": "建信基金管理有限责任公司关于建信纳斯达克100指数型证券投资基金(QDII)2027年因境外主要交易市场休市暂停申购、赎回等业务的公告",
+   "url": "https://fundf10.eastmoney.com/jjgg_539001.html"
   },
   {
    "source": "老虎",
@@ -2495,16 +2495,30 @@
   {
    "source": "老虎",
    "time": "搜索于 12-30",
-   "ts": "2026-12-29 09:15",
-   "title": "谷歌C美股盘前跌超2%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JeGR5eVJsWHRsV3ZSTFppVm52TkJ2ejJjeFZIOTZKaXdjMUF6VFVCRXpCUjlQMFlfTTN0RnhRYUZ3Mmx2QzJsWXFJRVZnV0lUN0J0RVZ3?oc=5"
+   "ts": "2026-12-29 08:38",
+   "title": "美股盘前要闻速递",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEZGJQLVk4dnBHMEd0S3MzanZaaS1MTlZ3WTlBZ1IyRzRwdjYyUzB6ZEhaV2RSNjdCQ0Y3Sjd2dTNUeGE3TDZNcldyanY2c0E?oc=5"
   },
   {
    "source": "老虎",
    "time": "搜索于 12-30",
-   "ts": "2026-12-27 10:18",
-   "title": "SK海力士美股盘前跌超4%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yWUhKcWVBTHVsbUJkU29yckRxR1dZbEs2MHM2TGtxb2dUNGUxUElpSzhBTWhoTUZMS0tlNEg5S0pXM0FiamdaZld2OVNWalQ3d0F3bXp3?oc=5"
+   "ts": "2026-12-28 22:34",
+   "title": "耐克(NKE.US)美股盘前跌约1%，此前贝伦贝格将其评级下调至“卖出”。",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZX3pDS1V0Q1IxSUJzMGhRbkIxZXhJSnlpNmU5SnI2NVZOMVRqRWcxVEZrOEFWMWxuaGpocUJyeVp6MmdBdjFzS2g3bFRBUVgyV2xIdkl3?oc=5"
+  },
+  {
+   "source": "老虎",
+   "time": "搜索于 12-30",
+   "ts": "2026-12-28 18:23",
+   "title": "超威半导体美股盘前跌超3%",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uQnMwZWFVN0NVaGhGc3BhSTE3SDhIMGExa0JxUFBrNTRaYUhmSllKRGdwU1VTNU5tM2NjbjI3Y0ZSZTRWU3JNT0tOX1BsWm0tUmlUVlJ3?oc=5"
+  },
+  {
+   "source": "老虎",
+   "time": "搜索于 12-30",
+   "ts": "2026-12-27 04:29",
+   "title": "达美航空美股盘前跌近4%，公司第三季度调整后营收为175.9亿美元，预期为176.6亿美元；调整后每股收益为1.72美元",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XY203eEhFWmpvSGlUVnV3MURHUWdSU1A1SWcxbkxiSndnTi1uUk5HOWV1cjVKOWo2RzE5UFdxSGZFaUpDM2tiVWQ1YkFkOE0?oc=5"
   },
   {
    "source": "老虎",
@@ -2519,20 +2533,6 @@
    "ts": "2026-12-25 14:04",
    "title": "华纳音乐美股盘前涨超10%",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wWndEbV95U3VNSWFWWE9ReklWR2FTWnF5R1NLMElVdFdSTHR1ZjFpZFJFdGV3alNaY3N6TTA0NW9vUkVXaURtenNsaUxRQkk?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-30",
-   "ts": "2026-12-24 16:00",
-   "title": "美股盘前加密概念股普涨，微策略涨 4.4%，Circle 涨 3.7%",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xX1MzYTA5dkNiOHota1o5dWNENGdCSVNJR3otLUR0dFUtNWUzSWxfNTlwYkNYTmhSeU5PWXYxX0prS3lnRGdGUGtDai1WVlk?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 12-30",
-   "ts": "2026-12-23 14:00",
-   "title": "瑞思迈美股盘前跌超11%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TSXpvdUVwcjRrT3BFZ2JyTTVsNzA5eGlMdUV4ODlHZjh6dUl4a0JiYU4wYTNUWDNNVGFnM1N3cFVJOVd0cElyTVRyZWNfaEtMSDM3Snp3?oc=5"
   },
   {
    "source": "基金公告",
