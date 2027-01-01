@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01 20:12",
+ "updated_at": "2027-01-02 01:04",
  "errors": [],
  "limits_totals": {
   "agency": 91,
@@ -2396,98 +2396,105 @@
  "news": [
   {
    "source": "金十",
-   "time": "01-01 20:11",
-   "ts": "2027-01-01 20:11:34",
-   "title": "挪威外交大臣：拟将乌克兰问题继续列为欧安组织核心议题。",
-   "url": "https://flash.jin10.com/detail/20270101201134552800"
+   "time": "01-02 01:01",
+   "ts": "2027-01-02 01:01:54",
+   "title": "初步报道称，纽约曼哈顿一辆厢式货车发生爆炸，造成多人受伤，另有人员被困。",
+   "url": "https://flash.jin10.com/detail/20270102010154583800"
   },
   {
    "source": "金十",
-   "time": "01-01 20:09",
-   "ts": "2027-01-01 20:09:56",
-   "title": "特斯拉连续第六年位居挪威新车注册量榜首，2026年市场份额为15.9%，低于2025年的19.1%。",
-   "url": "https://flash.jin10.com/detail/20270101200956477800"
+   "time": "01-02 00:50",
+   "ts": "2027-01-02 00:50:05",
+   "title": "据伊朗媒体FarsNews：初步报告显示，一架直升机在伊朗亚兹德省梅赫里兹偏远山区失踪。知情人士称，这架直升机的通讯在几小时前已中断，救援人员正在进行搜寻。",
+   "url": "https://flash.jin10.com/detail/20270102005005106800"
   },
   {
    "source": "金十",
-   "time": "01-01 20:09",
-   "ts": "2027-01-01 20:09:51",
-   "title": "沙特军方称，胡塞武装正在红海南部这一关键石油运输通道布雷，并将其行动定性为海上恐怖主义。分析人士则对主航道是否受到威胁持保留态度。点击查看...",
-   "url": "https://flash.jin10.com/detail/20270101200951363800"
+   "time": "01-02 00:40",
+   "ts": "2027-01-02 00:40:27",
+   "title": "据华尔街日报：美国加州最高法院驳回州长纽森提出的减刑请求。该请求涉及数百名拥有两项或以上重罪定罪记录的死刑犯。此举打击了纽森在离任前废除所有死刑判决的计划。",
+   "url": "https://flash.jin10.com/detail/20270102004027930800"
   },
   {
    "source": "金十",
-   "time": "01-01 20:01",
-   "ts": "2027-01-01 20:01:52",
-   "title": "印度2026年12月煤炭产量增长9.48%，达到1.1122亿吨。",
-   "url": "https://flash.jin10.com/detail/20270101200152253800"
+   "time": "01-02 00:31",
+   "ts": "2027-01-02 00:31:30",
+   "title": "【马斯克：机器人AI真正难题在于海量视觉信息的实时处理】金十数据1月2日讯，马斯克回应图灵奖得主、Meta前首席AI科学家杨立昆有关Optimus机器人AI架构的讨论时表示，大型模型难以在足够低的功耗和延迟下实现机器人实时控制。真正的技术难题在于对海量视频信息进行语义压缩，并每隔约50毫秒处理一次，以生成足够复杂的指令，协调人形机器人的各项动作。杨立昆此前质疑以大语言模型为核心的机器人技术路线，认为世界模型、JEPA及规划技术更适合机器人。",
+   "url": "https://flash.jin10.com/detail/20270102003130634800"
   },
   {
    "source": "金十",
-   "time": "01-01 20:00",
-   "ts": "2027-01-01 20:00:53",
-   "title": "印度2026年12月煤炭发运量增长16.46%，达到1.0495亿吨。",
-   "url": "https://flash.jin10.com/detail/20270101200053358800"
+   "time": "01-02 00:19",
+   "ts": "2027-01-02 00:19:10",
+   "title": "【候任美众院议长呼吁暂停先进AI模型开发】金十数据1月2日讯，据英国金融时报报道，美国众议院民主党领袖、下一任众议院议长杰弗瑞斯在接受采访时表示：“我们需要放缓这些先进模型的开发，并暂停研发，直到能够将美国人民和全人类的安全置于核心位置。”杰弗瑞斯还表示，他正密切关注市场正在形成的“AI泡沫”风险。谈及AI企业可能引发的市场崩盘及更广泛的经济放缓风险时，杰弗瑞斯表示：“我们必须确保，普通美国民众不会因国内一些企业的不负责任行为引发的经济下行而受到伤害。这些企业只顾自身利益，而不是美国人民的福祉。”",
+   "url": "https://flash.jin10.com/detail/20270102001910853800"
   },
   {
    "source": "金十",
-   "time": "01-01 20:00",
-   "ts": "2027-01-01 20:00:44",
-   "title": "俄国防部：停火前一周乌军在集群负责战区损失超过595名武装分子。",
-   "url": "https://flash.jin10.com/detail/20270101200044847800"
+   "time": "01-01 23:59",
+   "ts": "2027-01-01 23:59:55",
+   "title": "土耳其国防部：采用国产自主技术研发、部署于多用途两栖攻击舰阿纳多卢号上的拜拉克塔尔TB-3，于2026年12月21日至25日在阿克萨兹附近海域进行了测试和试验。",
+   "url": "https://flash.jin10.com/detail/20270101235955576800"
   },
   {
    "source": "金十",
-   "time": "01-01 19:59",
-   "ts": "2027-01-01 19:59:53",
-   "title": "【海底捞正式上线婚宴预订服务】金十数据1月1日讯，海底捞正式上线婚宴预订服务，消费者可通过海底捞小程序提交需求，提前45天预约，通常48小时内将有专人与新人联系。据了解，海底捞此前已在多地门店积累婚宴接待经验，婚宴服务以个性化定制为主，可根据新人需求和宾客情况，在菜品搭配、桌位安排、现场布置及互动环节等方面进行调整。",
-   "url": "https://flash.jin10.com/detail/20270101195953699800"
+   "time": "01-01 23:45",
+   "ts": "2027-01-01 23:45:03",
+   "title": "特朗普高级顾问库什纳：2027年仍有大量工作要做，以巩固这一进展，使其成为持久成果，并共同建设一个未来，让以色列和巴勒斯坦儿童都能在没有恐惧的环境中成长，并拥有充分实现自身潜力的机会。",
+   "url": "https://flash.jin10.com/detail/20270101234503762800"
   },
   {
    "source": "金十",
-   "time": "01-01 19:53",
-   "ts": "2027-01-01 19:53:45",
-   "title": "据CNN：接近内塔尼亚胡的消息人士称，内塔尼亚胡正谋划推动埃森科特政府下台。",
-   "url": "https://flash.jin10.com/detail/20270101195345442800"
+   "time": "01-01 23:44",
+   "ts": "2027-01-01 23:44:59",
+   "title": "特朗普高级顾问库什纳：25年多来，首次出现加沙全年没有一枚火箭弹越境进入以色列的情况。这是经历多年苦难后取得的一项令人鼓舞的阶段性成果。",
+   "url": "https://flash.jin10.com/detail/20270101234459380800"
   },
   {
    "source": "金十",
-   "time": "01-01 19:49",
-   "ts": "2027-01-01 19:49:36",
-   "title": "古巴国家主席：誓死保卫祖国！我们必将永远胜利！",
-   "url": "https://flash.jin10.com/detail/20270101194936298800"
+   "time": "01-01 23:34",
+   "ts": "2027-01-01 23:34:46",
+   "title": "【美国解密涉古巴情报 无人机项目成为关注焦点】金十数据1月1日讯，据AXIOS：美国四大情报机构负责人在12月31日致国会的一封信中披露了古巴相关情报，称古巴一直在发展其军事无人机能力，并加强与美国对手国家的安全合作，为可能发生的美国军事行动做准备。这封信是在美国对古巴发动袭击数日后发出的。当时，民主党人正强烈批评特朗普政府的相关行动。多名民主党议员质疑，古巴是否真的拥有足以威胁美国、并构成发动军事打击理由的大规模攻击型无人机项目。 这封信似乎是对上述质疑的回应。信中指出，美国情报界评估认为，古巴不断增强的无人系统能力可能对美国利益构成威胁，尤其是在古巴领导层认为自身执政地位受到威胁的情况下。",
+   "url": "https://flash.jin10.com/detail/20270101233446873800"
   },
   {
    "source": "金十",
-   "time": "01-01 19:45",
-   "ts": "2027-01-01 19:45:18",
-   "title": "伊朗禁毒总部国际事务办公室主任表示，2026年9个月内，伊朗共查获超过320吨各类毒品及30吨冰毒，相关毒品均来自阿富汗。上述缉毒行动是在伊朗遭受美国和以色列政权军事侵略的背景下开展的。",
-   "url": "https://flash.jin10.com/detail/20270101194518216800"
+   "time": "01-01 23:31",
+   "ts": "2027-01-01 23:31:00",
+   "title": "美国解密的一份无人机情报评估报告称，古巴很可能已测试无人水面艇和无人潜航器超过一年。",
+   "url": "https://flash.jin10.com/detail/20270101233100433800"
   },
   {
    "source": "金十",
-   "time": "01-01 19:35",
-   "ts": "2027-01-01 19:35:18",
-   "title": "伊朗外交部发言人巴加埃：此次访问是伊朗与埃及双方外交磋商的一部分，旨在加强双边关系，并就两国共同关心的问题交换意见。",
-   "url": "https://flash.jin10.com/detail/20270101193518739800"
+   "time": "01-01 23:26",
+   "ts": "2027-01-01 23:26:45",
+   "title": "据路透社：古巴官员证实，美国政府流传的无人机照片属实。被美国炸弹摧毁的建筑中至少有一栋用于制造无人机，但无人机严格用于防御目的。",
+   "url": "https://flash.jin10.com/detail/20270101232645770800"
   },
   {
    "source": "金十",
-   "time": "01-01 19:35",
-   "ts": "2027-01-01 19:35:05",
-   "title": "伊朗外交部发言人巴加埃：埃及外交部长巴德尔·阿卜杜勒阿提将于1月2日访问德黑兰。",
-   "url": "https://flash.jin10.com/detail/20270101193505787800"
+   "time": "01-01 23:25",
+   "ts": "2027-01-01 23:25:08",
+   "title": "古巴外交部：古巴永远不会放弃捍卫独立和主权的权利。",
+   "url": "https://flash.jin10.com/detail/20270101232508532800"
   },
   {
    "source": "金十",
-   "time": "01-01 19:30",
-   "ts": "2027-01-01 19:30:28",
-   "title": "高盛预计，2027年通胀压力将逐步缓和，美联储最终会从加息转向降息。年末油价急涨，美国又宣布对精炼铜进口加征关税，过去两年的通胀冲击能否逐渐消退，成了预测关键。",
-   "url": "https://flash.jin10.com/detail/20270101193028804800"
+   "time": "01-01 23:20",
+   "ts": "2027-01-01 23:20:12",
+   "title": "据伊朗媒体报道，伊朗萨韦市逮捕33名涉嫌参与2023年12月骚乱的人员。",
+   "url": "https://flash.jin10.com/detail/20270101232012085800"
+  },
+  {
+   "source": "金十",
+   "time": "01-01 23:13",
+   "ts": "2027-01-01 23:13:18",
+   "title": "法国总理：下届总统任期或面临史上最严峻执政环境。",
+   "url": "https://flash.jin10.com/detail/20270101231318222800"
   },
   {
    "source": "老虎",
-   "time": "搜索于 01-01",
+   "time": "搜索于 01-02",
    "ts": "2026-12-31 05:15",
    "title": "美股盘前丨股指期货齐涨 市场静待美联储会议纪要",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWdUtuUzVzS1pFd2l1VUZiTFRrNmdaZWJQYXF2R1d5Yy1nR0lVMHRZT0YyOU1FU3IzZURnTm5fRjhhUlkwajhqNTBLTkNpYnc?oc=5"
@@ -2515,42 +2522,42 @@
   },
   {
    "source": "老虎",
-   "time": "搜索于 01-01",
+   "time": "搜索于 01-02",
    "ts": "2026-12-29 14:06",
    "title": "美股盘前要点｜高通手机业务持续承压，盘前跌超10%！Meta欧元债获620亿创纪录认购",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZkxzWE9ZMk9hS0xFZDFDV3dnclNHN0twbFcxVEJvU3ZDZXBqSVlJZ3JHVzlGeEhZbXlQd2RDNWl2cWNmWWg5QVNZWEJubFhNYzNDSDln?oc=5"
   },
   {
    "source": "老虎",
-   "time": "搜索于 01-01",
+   "time": "搜索于 01-02",
    "ts": "2026-12-29 09:15",
    "title": "欧文斯科宁美股盘前涨超13%",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91VmJpWi1ETjZiVUdKZWRTbmtWOEVzTG9reEJlaUFfNF91dVpjMGNERlV6VWYxdTQtWVgzMHQ0YU5UWUM2WFM5cFY2c2NjQjI5WGVLS2pB?oc=5"
   },
   {
    "source": "老虎",
-   "time": "搜索于 01-01",
+   "time": "搜索于 01-02",
    "ts": "2026-12-29 03:21",
    "title": "美股盘前要闻速递",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wS2UzNHV3TDMxQkowcXJCbE1uOVhOTzgtcnBaQWtoRFJsa2MzNzBPajB4VUJDSXZPSExWN2ZRSXJuZ3M4SUtlTkpXdDVWaFByRWVfQW9n?oc=5"
   },
   {
    "source": "老虎",
-   "time": "搜索于 01-01",
+   "time": "搜索于 01-02",
    "ts": "2026-12-28 18:23",
    "title": "超威半导体美股盘前跌超3%",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uQnMwZWFVN0NVaGhGc3BhSTE3SDhIMGExa0JxUFBrNTRaYUhmSllKRGdwU1VTNU5tM2NjbjI3Y0ZSZTRWU3JNT0tOX1BsWm0tUmlUVlJ3?oc=5"
   },
   {
    "source": "老虎",
-   "time": "搜索于 01-01",
+   "time": "搜索于 01-02",
    "ts": "2026-12-27 10:18",
    "title": "SK海力士美股盘前跌超4%",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yWUhKcWVBTHVsbUJkU29yckRxR1dZbEs2MHM2TGtxb2dUNGUxUElpSzhBTWhoTUZMS0tlNEg5S0pXM0FiamdaZld2OVNWalQ3d0F3bXp3?oc=5"
   },
   {
    "source": "老虎",
-   "time": "搜索于 01-01",
+   "time": "搜索于 01-02",
    "ts": "2026-12-25 11:45",
    "title": "华纳音乐美股盘前涨超10%",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydTRESS1xSkpHYzBQLWhNVENtZFY3VHVrYW1IdUFZd0F1RVNVQU9KTTR4dllsZ1FSc3JIalBXa211QWFHeHBDTDMtMzV5TklvWi1fdHVR?oc=5"
@@ -2564,7 +2571,7 @@
   },
   {
    "source": "老虎",
-   "time": "搜索于 01-01",
+   "time": "搜索于 01-02",
    "ts": "2026-12-17 16:00",
    "title": "SK海力士美股盘前涨幅收窄至1.3%，此前一度涨近3%",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VMldRUlVjeWVubDhYbWpKSWJUQVBMZzhNUEpLNXVIWTNhZEFCZGEzMW9VYmI0UFloM2llWENLY0FWSFpBUnJTQVJaN0dmQTA?oc=5"
