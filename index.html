@@ -249,7 +249,7 @@ h1,h2,.title{font-family:"Smiley Sans","得意黑","Microsoft YaHei","PingFang S
 /* 同行卡片等高对齐，列表填满 */
 @media(min-width:900px){
  .grid{align-items:stretch}
- .grid>.card:nth-child(3),.grid>.card:nth-child(4){height:640px}
+ .grid>.card:nth-child(3),.grid>.card:nth-child(4){height:720px}
  .grid>.card:nth-child(5){height:660px}
  .grid>.card:nth-child(7){height:640px}
  .card .scroll-wrap{flex:1;min-height:0;display:flex;flex-direction:column}
@@ -275,6 +275,13 @@ h1,h2,.title{font-family:"Smiley Sans","得意黑","Microsoft YaHei","PingFang S
 /* 恢复可见细滚动条 */
 .scroll,.card.rules{scrollbar-width:thin}
 .scroll::-webkit-scrollbar,.card.rules::-webkit-scrollbar{width:6px;display:block}
+
+/* 深色滚动条柔和灰，不刺眼 */
+[data-theme="dark"]{--scroll-thumb:#4a5563;--scroll-thumb-hover:#5d6b7a;--scroll-track:rgba(232,236,240,.06)}
+[data-theme="light"]{--scroll-thumb:#b8b4a8;--scroll-thumb-hover:#9d998d}
+.scroll::-webkit-scrollbar-thumb,#newsList::-webkit-scrollbar-thumb,#limitList::-webkit-scrollbar-thumb,#premList::-webkit-scrollbar-thumb,#watchList::-webkit-scrollbar-thumb{background:var(--scroll-thumb)!important;border:none!important;background-clip:border-box!important}
+.scroll::-webkit-scrollbar-track,#newsList::-webkit-scrollbar-track{background:var(--scroll-track)!important}
+.scroll{scrollbar-color:var(--scroll-thumb) var(--scroll-track)}
 </style>
 </head>
 <body>
