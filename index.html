@@ -203,6 +203,14 @@ select:hover{transform:none;opacity:1}
 /* 长列表封顶：内部滚动+底部渐隐 */
 #limitList,#watchList,#premList,#newsList{max-height:540px;overflow-y:auto;scrollbar-width:thin;padding-right:6px;
  -webkit-mask-image:linear-gradient(#000 92%,transparent);mask-image:linear-gradient(#000 92%,transparent)}
+
+/* 搜索框占位字不被切 */
+input[type=search]{padding:10px 30px 10px 16px;font-size:14.5px}
+.search-wrap{min-width:170px}
+/* 字体：正文微软雅黑，标题得意黑 */
+body,button,input,select,.num,.amt-pill{font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif}
+.num,.amt-pill{font-variant-numeric:tabular-nums}
+h1,h2,.title{font-family:"Smiley Sans","得意黑","Microsoft YaHei","PingFang SC",sans-serif}
 </style>
 </head>
 <body>
@@ -221,7 +229,7 @@ select:hover{transform:none;opacity:1}
 <script>
 let D=null,sectionTime={};
 const $=s=>document.querySelector(s);
-const REFRESH_SVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 8.6A8.6 8.6 0 1 0 21 13.5"/><path d="M21 3.5v5h-5"/></svg>';
+const REFRESH_SVG='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.65 6.35A8 8 0 1 0 19.73 14h-2.08a6 6 0 1 1-1.41-6.24L13 11h7V4z"/></svg>';
 $("#reloadBtn").innerHTML=REFRESH_SVG;
 const fmtDate=s=>{if(!s)return"";const m=String(s).match(/(\d{4})-(\d{2})-(\d{2})/);if(m)return`${+m[2]}.${m[3]}`;
   const m2=String(s).match(/(\d{2})-(\d{2})/);return m2?`${+m2[1]}.${m2[2]}`:s};
@@ -344,7 +352,7 @@ function render(ok=true){
       <button class="pill" id="limitReset" style="display:none" title="恢复全部">✕</button></div>
     <div class="controls">${searchBox("limitSearch","搜名称/代码")}
       <select id="limitSort"><option value="max">筛选</option><option value="agency">支付宝高→低</option><option value="direct">直销高→低</option></select>
-      <span>注意事项</span><button class="info-btn" onclick="openModal('<h3>注意事项</h3><p>只包含普通人可用人民币申购的纯指数份额，不包含投顾专用T类、美元份额、等权等风味基金。支付宝为代销口径，个别基金未在支付宝上架或另有限额。</p>',event)">i</button></div>
+      <span>注意</span><button class="info-btn" onclick="openModal('<h3>注意事项</h3><p>只包含普通人可用人民币申购的纯指数份额，不包含投顾专用T类、美元份额、等权等风味基金。支付宝为代销口径，个别基金未在支付宝上架或另有限额。</p>',event)">i</button></div>
     <div class="limit-head"><span id="limitCount">基金</span><span>支付宝</span><span>直销</span><span></span></div>
     <div class="scroll-wrap"><div class="scroll" id="limitList" ></div></div>`,"limits");
   html+=card("近一年走势",`<canvas id="trend"></canvas>
@@ -410,7 +418,7 @@ function bindLimits(){
       :Math.max(b.agency||0,b.direct||0)-Math.max(a.agency||0,a.direct||0)||(b.agency||0)-(a.agency||0));
     $("#limitCount").textContent=`基金 ${items.length} 只`;
     $("#limitList").innerHTML=items.map((i,idx)=>`<div class="limit-row">
-      <div style="min-width:0"><div class="fund-name">${i.name}</div><div class="code num">${i.code}</div></div>
+      <div style="min-width:0"><div class="fund-name">${NAME_FIX[i.name]||i.name}</div><div class="code num">${i.code}</div></div>
       <div class="amt">${chan==="direct"?"—":amt(i.agency)}</div>
       <div class="amt">${chan==="agency"?"—":amt(i.direct,true)}</div>
       <button class="info-btn" data-i="${idx}">i</button></div>`).join("")||"<p>暂无</p>";
@@ -430,13 +438,14 @@ function bindLimits(){
     $("#limitReset").style.display="none";draw()};
   $("#limitSearch").oninput=draw;$("#limitSort").onchange=draw;
 }
+const NAME_FIX={'再生元':'再生元制药','赛诺菲':'赛诺菲安万特','小盘股ETF':'罗素2000ETF','生物科技ETF':'标普生物科技ETF'};
 function bindWatch(){
   let group="ETF",sorted=false;
   const draw=()=>{const q=$("#watchSearch").value.toLowerCase();
     let items=(D.watchlist||[]).filter(i=>i.group===group&&(i.name.includes(q)||i.code.toLowerCase().includes(q)));
     if(sorted)items=[...items].sort((a,b)=>(b.change_pct??-99)-(a.change_pct??-99));
     $("#watchList").innerHTML=items.map(i=>`<div class="row">
-      <div style="flex:1"><div class="fund-name">${i.name}</div><div class="code num">${i.code}</div></div>
+      <div style="flex:1"><div class="fund-name">${NAME_FIX[i.name]||i.name}</div><div class="code num">${i.code}</div></div>
       <span class="num" style="width:90px;text-align:right">${i.price??"暂无数据"}</span>
       <span class="num ${cls(i.change_pct)}" style="width:84px;text-align:right">${sign(i.change_pct)}</span></div>`).join("")||"<p>暂无</p>"};
   draw();
