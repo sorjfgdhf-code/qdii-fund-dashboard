@@ -136,7 +136,7 @@ def tencent_kline(code):
     pts = [(r[0], float(r[2])) for r in rows if len(r) > 2 and float(r[2]) > 0]
     if len(pts) < 60:
         raise ValueError(f"腾讯日线仅 {len(pts)} 点")
-    sampled = pts[-261::5]  # 约 52 周、53 点，基期约一年前
+    sampled = pts[-253::5]  # 252 个交易日=近一年，周采样约 51 点
     if sampled[-1] != pts[-1]:
         sampled.append(pts[-1])
     return sampled[-54:]
@@ -149,7 +149,7 @@ def fetch_trend(errors):
         if not pts:
             def _f(c=code):
                 p, _ = yahoo_chart(c, "2y", "1wk")
-                return p[-55:]
+                return p[-52:]
             pts = safe(_f, f"Yahoo走势{code}", errors)
         if pts:
             base = pts[0][1]
