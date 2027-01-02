@@ -204,13 +204,77 @@ select:hover{transform:none;opacity:1}
 #limitList,#watchList,#premList,#newsList{max-height:540px;overflow-y:auto;scrollbar-width:thin;padding-right:6px;
  -webkit-mask-image:linear-gradient(#000 92%,transparent);mask-image:linear-gradient(#000 92%,transparent)}
 
-/* 搜索框占位字不被切 */
+/* 搜索框占位字不被切：右内边距让给清除钮但不过量 */
 input[type=search]{padding:10px 30px 10px 16px;font-size:14.5px}
 .search-wrap{min-width:170px}
-/* 字体：正文微软雅黑，标题得意黑 */
+
+/* 字体：正文微软雅黑，标题得意黑，数字不再用 JetBrains Mono */
 body,button,input,select,.num,.amt-pill{font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif}
 .num,.amt-pill{font-variant-numeric:tabular-nums}
 h1,h2,.title{font-family:"Smiley Sans","得意黑","Microsoft YaHei","PingFang SC",sans-serif}
+
+/* 筛选/注意留白 */
+.controls{gap:14px}
+.controls select{padding:10px 34px 10px 18px;min-width:118px}
+.controls .info-btn{margin-left:2px}
+
+/* 大厂规范：8pt间距、控件高40、圆角12、触控区≥40 */
+.controls{gap:12px;align-items:center}
+.controls select,.controls input[type=search]{height:40px;border-radius:12px;box-sizing:border-box}
+.controls select{padding:0 36px 0 16px;min-width:124px;font-size:14px}
+.controls input[type=search]{padding:0 32px 0 16px}
+.info-btn{width:32px;height:32px;min-width:32px}
+
+/* 控件行与下方分隔线留白 */
+.controls{margin-bottom:16px}
+.limit-head{padding-top:4px}
+
+/* 大数字按标题权重：得意黑 */
+.val-big,.val-card .num{font-family:"Smiley Sans","得意黑","Microsoft YaHei",sans-serif;font-weight:400}
+
+/* i 按钮缩小加粗，i 用得意黑 */
+.info-btn{width:22px;height:22px;min-width:22px;border-width:1.5px;font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-weight:700;font-size:13px;font-style:normal;line-height:1}
+
+/* 新闻条目悬停圆角与卡片呼应，深浅两模式 */
+.news-item{border-radius:16px;margin:2px 0}
+.news-item:hover{background:var(--hover);border-radius:16px}
+#newsList{border-radius:16px}
+
+/* 估值小卡悬停交互 + 底部留白 */
+.val-card{transition:background .2s,transform .2s,box-shadow .2s}
+.val-card:hover{background:var(--hover);transform:translateY(-2px);box-shadow:0 8px 24px -12px rgba(0,0,0,.25)}
+.val-cards{margin-bottom:24px}
+@media (prefers-reduced-motion:reduce){.val-card{transition:none}.val-card:hover{transform:none}}
+
+/* 同行卡片等高对齐，列表填满 */
+@media(min-width:900px){
+ .grid{align-items:stretch}
+ .grid>.card:nth-child(3),.grid>.card:nth-child(4){height:640px}
+ .grid>.card:nth-child(5){height:660px}
+ .grid>.card:nth-child(7){height:640px}
+ .card .scroll-wrap{flex:1;min-height:0;display:flex;flex-direction:column}
+ .card .scroll{flex:1;min-height:0;overflow-y:auto}
+ #limitList,#watchList,#premList,#newsList{max-height:none;height:100%;overflow-y:auto}
+}
+
+/* 滚动条细圆角 */
+.scroll::-webkit-scrollbar,#limitList::-webkit-scrollbar,#watchList::-webkit-scrollbar,#premList::-webkit-scrollbar,#newsList::-webkit-scrollbar{width:6px}
+.scroll::-webkit-scrollbar-thumb,#limitList::-webkit-scrollbar-thumb,#watchList::-webkit-scrollbar-thumb,#premList::-webkit-scrollbar-thumb,#newsList::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border-radius:999px}
+.scroll::-webkit-scrollbar-track,#limitList::-webkit-scrollbar-track,#watchList::-webkit-scrollbar-track,#premList::-webkit-scrollbar-track,#newsList::-webkit-scrollbar-track{background:transparent}
+
+*::-webkit-scrollbar-button{display:none!important;width:0!important;height:0!important;background:transparent!important}
+*::-webkit-scrollbar{width:6px;height:6px}
+*::-webkit-scrollbar-thumb{border-radius:999px}
+*::-webkit-scrollbar-track{background:transparent}
+
+/* 解除标准滚动条锁定，让自定义细条生效 */
+.scroll,.card.rules,.modal{scrollbar-width:thin;scrollbar-color:auto}
+.scroll::-webkit-scrollbar{width:6px}
+.scroll::-webkit-scrollbar-button{display:none}
+
+/* 恢复可见细滚动条 */
+.scroll,.card.rules{scrollbar-width:thin}
+.scroll::-webkit-scrollbar,.card.rules::-webkit-scrollbar{width:6px;display:block}
 </style>
 </head>
 <body>
@@ -335,9 +399,6 @@ function render(ok=true){
       <div>中位 <span class="num">${i.median.toFixed(2)}×</span></div></div>`}).join("")}</div>
     <div class="foot">什么是远期市盈率 <button class="info-btn" onclick="openModal('<h3>什么是远期市盈率</h3><p>股价除以未来12个月预期盈利。越低越便宜；5年分位越低，越处在近五年低位。半导体为 SOXX 口径，信息科技为板块口径（不是 VGT）。</p>',event)">i</button></div>`
     :"<p>暂无数据</p>","valuation");
-  html+=card("新闻",`<div class="controls" id="newsTabs">${["重要","全部","金十","基金公告"].map((t,i)=>
-    `<button class="pill ${i==0?"on":""}" data-src="${t}">${t}</button>`).join("")}</div>
-    <div class="scroll-wrap"><div class="scroll" id="newsList"></div></div>`,"news");
   html+=card("QDII 场内溢价排行",`<div class="controls" id="premCats" style="flex-wrap:wrap">
     ${["纳指","标普","美国50","道指","纳科"].map((t,i)=>`<button class="pill ${i==0?"on":""}" data-cat="${t}" style="flex:1">${t}</button>`).join("")}</div>
     <div class="controls">${searchBox("premSearch","搜名称/代码")}
@@ -355,6 +416,9 @@ function render(ok=true){
       <span>注意</span><button class="info-btn" onclick="openModal('<h3>注意事项</h3><p>只包含普通人可用人民币申购的纯指数份额，不包含投顾专用T类、美元份额、等权等风味基金。支付宝为代销口径，个别基金未在支付宝上架或另有限额。</p>',event)">i</button></div>
     <div class="limit-head"><span id="limitCount">基金</span><span>支付宝</span><span>直销</span><span></span></div>
     <div class="scroll-wrap"><div class="scroll" id="limitList" ></div></div>`,"limits");
+  html+=card("新闻",`<div class="controls" id="newsTabs">${["重要","全部","金十","基金公告"].map((t,i)=>
+    `<button class="pill ${i==0?"on":""}" data-src="${t}">${t}</button>`).join("")}</div>
+    <div class="scroll-wrap"><div class="scroll" id="newsList"></div></div>`,"news");
   html+=card("近一年走势",`<canvas id="trend"></canvas>
     <div class="legend"><span>● QQQ</span><span style="color:#9ca3af">● SPY</span>
     <span style="color:#f59e0b">● DIA</span><span style="color:#38bdf8">● VGT</span></div>
