@@ -8,7 +8,7 @@
 - 近一年走势: 腾讯 usfqkline 日线周采样（Yahoo 兜底）
 - QDII 场内溢价: 腾讯f78 IOPV参考净值为主源（东财push2在Actions上全线502，作补抓）；勿用公布净值
 - 场外申购额度: QDII额度日报归档页（anxinletech）逐只解析，过滤等权/T类/美元份额
-- 新闻: 金十快讯接口；老虎无公开接口，如实标注缺失；基金公告取额度日报变动
+- 新闻: 金十快讯接口；基金公告取额度日报变动
 输出: 同目录 data.json
 """
 import html as _html, json, re, sys, time, urllib.parse, urllib.request, urllib.error
@@ -427,49 +427,40 @@ def fetch_limits(errors):
 def fetch_news(errors):
     items = []
     def _jin10():
-        txt = get("https://flash-api.jin10.com/get_flash_list?channel=-8200&vip=1",
-                  headers={"x-app-id": "bVBF4FyRTn5NJF5n", "x-version": "1.0.0"})
-        d = json.loads(txt)
-        for it in d.get("data", [])[:15]:
-            content = re.sub(r"<[^>]+>", "", it.get("data", {}).get("content", "")).strip()
-            if content:
-                items.append({"source": "金十", "time": it.get("time", "")[5:16],
-                              "ts": it.get("time", ""), "title": content[:300],
-                              "url": f"https://flash.jin10.com/detail/{it.get('id','')}"})
-
-    def _tiger():
-        # 老虎无公开列表接口：Google News 搜索聚合 itiger.com，标注搜索日期
-        q = urllib.parse.quote("site:itiger.com 美股盘前")
-        txt = None
-        for attempt in range(3):
-            try:
-                txt = get(f"https://news.google.com/rss/search?q={q}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans")
+        # 金十快讯：翻页累积 important=1 重要新闻至 6 条，同时保留最新快讯
+        headers = {"x-app-id": "bVBF4FyRTn5NJF5n", "x-version": "1.0.0",
+                   "Origin": "https://www.jin10.com", "Referer": "https://www.jin10.com/"}
+        seen, important, latest, max_time = set(), [], [], ""
+        for _ in range(12):  # 最多翻 12 页（约 240 条）凑重要新闻
+            url = "https://flash-api.jin10.com/get_flash_list?channel=-8200&vip=1"
+            if max_time:
+                url += "&max_time=" + urllib.parse.quote(max_time)
+            d = json.loads(get(url, headers=headers))
+            rows = d.get("data", [])
+            if not rows:
                 break
-            except Exception:
-                if attempt == 2: raise
-                time.sleep(1 + attempt)
-        today = datetime.now(CST).strftime("%m-%d")
-        seen = set()
-        for it in re.findall(r"<item>(.*?)</item>", txt, re.S):
-            tm = re.search(r"<title>(.*?)</title>", it, re.S)
-            lm = re.search(r"<link>(.*?)</link>", it, re.S)
-            dm = re.search(r"<pubDate>(.*?)</pubDate>", it, re.S)
-            ts = ""
-            if dm:
-                try:
-                    from email.utils import parsedate_to_datetime
-                    ts = parsedate_to_datetime(dm.group(1)).astimezone(CST).strftime("%Y-%m-%d %H:%M")
-                except Exception:
-                    pass
-            if not tm: continue
-            title = _html.unescape(re.sub(r"<[^>]+>", "", tm.group(1))).strip()
-            title = re.sub(r"\s*-\s*(老虎证券\s*-\s*)?Tiger Brokers$", "", title)
-            if title in seen or len(title) < 6: continue
-            seen.add(title)
-            items.append({"source": "老虎", "time": f"搜索于 {today}", "ts": ts, "title": title,
-                          "url": _html.unescape(lm.group(1)) if lm else "https://www.itiger.com/hans/news"})
-            if len(seen) >= 8: break
-        if not seen: raise ValueError("搜索聚合无条目")
+            for it in rows:
+                if it.get("id") in seen:
+                    continue
+                seen.add(it.get("id"))
+                content = re.sub(r"<[^>]+>", "", it.get("data", {}).get("content", "")).strip()
+                if not content:  # PLUS 锁定条目正文为空，跳过
+                    continue
+                item = {"source": "金十", "time": it.get("time", "")[5:16],
+                        "ts": it.get("time", ""), "title": content[:300],
+                        "important": bool(it.get("important")),
+                        "url": f"https://flash.jin10.com/detail/{it.get('id','')}"}
+                if len(latest) < 15:
+                    latest.append(item)
+                if item["important"] and len(important) < 6:
+                    important.append(item)
+            max_time = rows[-1].get("time", "")
+            if len(important) >= 6:
+                break
+        merged = {i["url"]: i for i in latest + important}
+        items.extend(merged.values())
+        if not merged:
+            raise ValueError("金十快讯无条目")
 
     def _announcements():
         # 天天基金公告接口：代表性 QDII 基金最新申购限额相关公告
@@ -507,9 +498,9 @@ def fetch_news(errors):
         found.sort(key=lambda x: x["ts"], reverse=True)
         items.extend(found[:8])
         if not found: raise ValueError("公告接口无条目")
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(2) as ex:
         list(ex.map(lambda f: safe(f[0], f[1], errors),
-                    [(_jin10, "金十快讯"), (_tiger, "老虎新闻搜索聚合"), (_announcements, "基金公告")]))
+                    [(_jin10, "金十快讯"), (_announcements, "基金公告")]))
     items.sort(key=lambda x: x.get("ts", ""), reverse=True)  # 时间倒序，越新鲜越靠前
     return items
 

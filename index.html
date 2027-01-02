@@ -74,7 +74,7 @@ select:hover{transform:scale(1.04);opacity:.85}
 .premium{color:var(--yellow);font-weight:700;font-size:17px}
 .rank{width:26px;text-align:center;opacity:.9;flex:none}
 .src-pill{font-size:12px;padding:3px 11px;border-radius:999px;color:#000;font-weight:500}
-.src-金十{background:#a8d8f0}.src-老虎{background:#f5c542}.src-基金公告{background:#d4d4d4}
+.src-金十{background:#a8d8f0}.src-基金公告{background:#d4d4d4}
 .news-item{padding:12px 10px;border-bottom:1px solid var(--border);border-radius:14px;transition:background .2s;animation:fadeSlide .35s}
 .news-item:hover{background:var(--hover)}
 @keyframes fadeSlide{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -278,7 +278,7 @@ function render(ok=true){
       <div>中位 <span class="num">${i.median.toFixed(2)}×</span></div></div>`}).join("")}</div>
     <div class="foot">什么是远期市盈率 <button class="info-btn" onclick="openModal('<h3>什么是远期市盈率</h3><p>股价除以未来12个月预期盈利。越低越便宜；5年分位越低，越处在近五年低位。半导体为 SOXX 口径，信息科技为板块口径（不是 VGT）。</p>',event)">i</button></div>`
     :"<p>暂无数据</p>","valuation");
-  html+=card("新闻",`<div class="controls" id="newsTabs">${["全部","金十","老虎","基金公告"].map((t,i)=>
+  html+=card("新闻",`<div class="controls" id="newsTabs">${["重要","全部","金十","基金公告"].map((t,i)=>
     `<button class="pill ${i==0?"on":""}" data-src="${t}">${t}</button>`).join("")}</div>
     <div class="scroll-wrap"><div class="scroll" id="newsList"></div></div>`,"news");
   html+=card("QDII 场内溢价排行",`<div class="controls" id="premCats" style="flex-wrap:wrap">
@@ -312,7 +312,7 @@ function render(ok=true){
        "新钱只买场外限额基金；已有场内仓位不卖——溢价是结构性的，卖了难低溢价买回，持有的是稀缺通道。",
        "估值分位、溢价、恐慌指数只作定投节奏参考，不做短线买卖信号。"]
       .map((r,i)=>`<div class="rule"><span class="no">${i+1}</span><span>${r}</span></div>`).join("")}
-    <p class="source-note">数据来源：Dollar Liquidity（估值）、CNN（恐慌贪婪）、腾讯行情与天天基金（QDII 场内价与净值）、QDII额度日报（场外代销/直销额度）、金十数据与老虎证券（新闻）。仅供参考，不构成投资建议。</p>
+    <p class="source-note">数据来源：Dollar Liquidity（估值）、CNN（恐慌贪婪）、腾讯行情与天天基金（QDII 场内价与净值）、QDII额度日报（场外代销/直销额度）、金十数据（重要新闻与快讯）、天天基金（基金公告）。仅供参考，不构成投资建议。</p>
     ${D.errors?.length?`<p class="source-note">本次缺失：${D.errors.join("；")}</p>`:""}</section>`;
   $("#grid").innerHTML=html;
   document.querySelectorAll("[data-refresh]").forEach(b=>b.onclick=()=>refreshWithOverlay(b.dataset.refresh));
@@ -324,17 +324,17 @@ function bindTabs(id,fn){document.querySelectorAll(`#${id} .pill[data-src],#${id
   b.classList.add("on");fn(b)})}
 function bindNews(){
   const draw=src=>{
-    const items=(D.news||[]).filter(n=>src==="全部"||n.source===src)
+    const items=(D.news||[]).filter(n=>src==="全部"||(src==="重要"?n.important:n.source===src))
       .sort((a,b)=>(b.ts||"").localeCompare(a.ts||""));
-    $("#newsList").innerHTML=items.map((n,i)=>`<div class="news-item">
-      <span class="src-pill src-${n.source}">${n.source}</span>
+    $("#newsList").innerHTML=items.map((n,i)=>`<div class="news-item" style="cursor:pointer" onclick="if(!event.target.closest('.expand-btn'))window.open('${n.url}','_blank','noopener')">
+      <span class="src-pill src-${n.source}">${n.source}</span>${n.important?'<span class="src-pill" style="margin-left:6px;background:#b91c1c;color:#fff">重要</span>':""}
       <span class="num" style="margin-left:8px">${n.time?.startsWith("搜索")?n.time.replace(/(\d+)-(\d+)/,(m,a,b)=>`${+a}.${b}`):fmtDate(n.time)+(n.time?.length>10?" "+n.time.slice(11,16):"")}</span>
       <div class="news-title"><a href="${n.url}" target="_blank" rel="noopener" style="text-decoration:none">${n.title.length>90?n.title.slice(0,90)+"…":n.title}</a></div>
       ${n.title.length>90?`<button class="expand-btn" data-i="${i}">▸ 展开</button>`:""}</div>`).join("")||"<p>暂无</p>";
     document.querySelectorAll(".expand-btn").forEach(b=>b.onclick=()=>{
       const n=items[+b.dataset.i],box=b.previousElementSibling,open=b.textContent.includes("收起");
       box.textContent=open?n.title.slice(0,90)+"…":n.title;b.textContent=open?"▸ 展开":"▾ 收起"})};
-  draw("全部");bindTabs("newsTabs",b=>draw(b.dataset.src));
+  draw("重要");bindTabs("newsTabs",b=>draw(b.dataset.src));
 }
 function bindPremium(){
   let cat="纳指";
