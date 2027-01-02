@@ -1,39 +1,39 @@
 {
- "updated_at": "2027-01-02 09:50",
+ "updated_at": "2027-01-02 13:54",
  "errors": [],
  "limits_totals": {
   "agency": 91,
   "direct": 499
  },
  "valuation": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": {
    "纳指100": {
-    "pe": 18.59,
-    "change": -0.24,
-    "earnings_yield": 5.38,
-    "median": 24.19,
+    "pe": 18.71,
+    "change": 0.12,
+    "earnings_yield": 5.34,
+    "median": 24.18,
     "percentile": 3
    },
    "标普500": {
-    "pe": 16.98,
-    "change": -0.13,
+    "pe": 16.97,
+    "change": -0.01,
     "earnings_yield": 5.89,
     "median": 19.86,
     "percentile": 9
    },
    "半导体": {
-    "pe": 12.84,
-    "change": -0.23,
-    "earnings_yield": 7.79,
+    "pe": 12.86,
+    "change": 0.02,
+    "earnings_yield": 7.78,
     "median": 22.69,
     "percentile": 1
    },
    "信息科技": {
-    "pe": 15.29,
-    "change": -0.16,
+    "pe": 15.28,
+    "change": -0.01,
     "earnings_yield": 6.54,
-    "median": 25.28,
+    "median": 25.26,
     "percentile": 1
    }
   },
@@ -2396,101 +2396,163 @@
  "news": [
   {
    "source": "金十",
-   "time": "01-02 09:50",
-   "ts": "2027-01-02 09:50:26",
-   "title": "【伊朗无人机袭击美军基地】金十数据1月2日讯，当地时间1月2日凌晨，伊朗军队发表公告称，针对该地区美军基地的无人机行动已于稍早前展开。公告称，鉴于美以对伊朗领土的公然侵略，伊朗军队已于此前发起了无人机行动。此次行动动用了自杀式攻击无人机，目标直指美国在该地区的军事基地。伊朗军队重申，伊朗拥有捍卫领土完整、独立和国家安全的合法权利。在威胁被彻底消除、侵略者受到惩罚之前，伊朗军队将全力以赴继续针对侵略者采取行动，让美以敌人付出惨痛代价，并给予他们终生难忘的教训。伊朗军队表示，任何针对伊朗的侵略行径，不仅无法动摇伊朗武装部队的决心，反而会让敌人因其误判和侵略行为付出沉重代价，伊朗武装部队将给予敌人毁",
-   "url": "https://flash.jin10.com/detail/20270102095026753800"
+   "time": "01-02 13:54",
+   "ts": "2027-01-02 13:54:03",
+   "title": "【伊朗伊斯法罕省9个县遭袭，造成1人死亡】金十数据1月2日讯，据伊通社（IRNA）报道，伊朗伊斯法罕省政府安全与执法事务副省长阿克巴尔·萨利希表示，伊斯法罕省遭到美以袭击，造成一名当地居民死亡。萨利希称，袭击波及该省9个县，包括纳杰法巴德、伊斯法罕、卡尚、纳坦兹、阿尔达斯坦、法拉瓦尔詹、法里丹、穆巴拉克和沙欣沙赫尔。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102135403240800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:49",
-   "ts": "2027-01-02 09:49:50",
-   "title": "【美媒披露幕后情况：多国领导人游说特朗普暂缓行动未能成功】金十数据1月2日讯，一名美国官员表示，特朗普于周四晚间决定恢复对伊朗的军事行动。但在过去24小时的内部磋商中，特朗普的几名助手曾试图说服他改变主意，并一度希望他最终会放弃恢复军事行动的决定。多国领导人也曾游说特朗普暂缓行动。袭击发生前数小时，沙特王储穆罕默德·本·萨勒曼致电特朗普，试图劝阻其发动袭击，并建议通过对话解决问题。英国首相安迪·伯纳姆也在周五袭击发生前与特朗普通话。英国政府发言人表示，伯纳姆“敦促各方考虑该地区所有军事行动以外的替代方案，并重申伊朗有必要开展有意义的外交对话”。",
-   "url": "https://flash.jin10.com/detail/20270102094950985800"
+   "time": "01-02 13:51",
+   "ts": "2027-01-02 13:51:57",
+   "title": "以色列后方司令部：包括加沙地带周边和亚实基伦及其周边在内的以色列南部地区警报结束。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102135157899800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:48",
-   "ts": "2027-01-02 09:48:42",
-   "title": "伊朗外交部呼吁所有地区国家和邻国不要向美国和以色列提供任何形式的协助。",
-   "url": "https://flash.jin10.com/detail/20270102094842387800"
+   "time": "01-02 13:51",
+   "ts": "2027-01-02 13:51:24",
+   "title": "据伊朗塔斯尼姆通讯社：约旦传出爆炸声。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102135124973800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:48",
-   "ts": "2027-01-02 09:48:36",
-   "title": "据伊朗国家电视台：伊朗军方表示，已开始对该地区美军基地发动无人机行动。",
-   "url": "https://flash.jin10.com/detail/20270102094836541800"
+   "time": "01-02 13:48",
+   "ts": "2027-01-02 13:48:25",
+   "title": "据沙特国家新闻社：沙特阿拉伯拦截了两枚飞向阿尔哈吉的伊朗弹道导弹。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102134825594800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:47",
-   "ts": "2027-01-02 09:47:49",
-   "title": "沙特国防部：成功拦截并摧毁5枚从伊朗发射、飞向沙特利雅得省海尔季地区的弹道导弹。",
-   "url": "https://flash.jin10.com/detail/20270102094749751800"
+   "time": "01-02 13:46",
+   "ts": "2027-01-02 13:46:19",
+   "title": "据伊朗塔斯尼姆通讯社：有消息称，伊拉克北部库尔德自治区首府埃尔比勒遭到无人机袭击。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102134619648800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:47",
-   "ts": "2027-01-02 09:47:29",
-   "title": "【AXIOS：美以此次行动代号为“真正联盟行动”】金十数据1月2日讯，据AXIOS网站报道，美国和以色列军方周五对伊朗境内多个目标发动袭击。据一名以色列官员透露，此次行动代号为“真正联盟行动”（Operation True Alliance）。伊朗官方媒体报道称，袭击发生在德黑兰、库姆、伊斯法罕、卡拉季以及其他多个城市。此次袭击发生在特朗普周五与国家安全团队举行会议之后，距离新一届由民主党控制的国会召开不到48小时。民主党领导人表示，他们将推动结束对伊朗的战争。一名美国国防官员表示，为参与此次打击行动，B-1战略轰炸机从美国本土秘密起飞，飞行时间超过15小时。",
-   "url": "https://flash.jin10.com/detail/20270102094729930800"
+   "time": "01-02 13:45",
+   "ts": "2027-01-02 13:45:35",
+   "title": "【伊朗军队称出动大量无人机打击阿联酋明哈德空军基地】金十数据1月2日讯，伊朗军队2日发表声明说，在其代号为“黎明”的军事行动第二阶段，伊朗军队出动大量自杀式无人机，对位于阿联酋明哈德空军基地内的美以雷达及其他设施实施打击。声明强调，伊朗军队已更新打击目标清单，正按照作战计划，使用无人机和导弹打击位于对伊朗构成威胁的国家境内的美以军事基地相关目标。声明说，伊朗军队正同其他武装力量一道，全力捍卫国家独立、安全和尊严。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102134535859800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:43",
-   "ts": "2027-01-02 09:43:42",
-   "title": "以色列军方：已第七次识别到从伊朗发射的导弹。",
-   "url": "https://flash.jin10.com/detail/20270102094342430800"
+   "time": "01-02 13:44",
+   "ts": "2027-01-02 13:44:24",
+   "title": "据以色列时报：伊朗最新一轮冲突爆发以来，以色列南部地区首次响起防空警报。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102134424443800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:37",
-   "ts": "2027-01-02 09:37:31",
-   "title": "据华尔街日报：以色列官员表示，伊朗行动的目标不是政权更迭。",
-   "url": "https://flash.jin10.com/detail/20270102093731338800"
+   "time": "01-02 13:41",
+   "ts": "2027-01-02 13:41:43",
+   "title": "伊朗农业部长：众无需担心食品供应问题，政府将在任何情况下保障民众所需食品的供应。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102134143285800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:36",
-   "ts": "2027-01-02 09:36:20",
-   "title": "科威特防空警报已经响起，当地居民报告称听到远处传来爆炸声。",
-   "url": "https://flash.jin10.com/detail/20270102093620292800"
+   "time": "01-02 13:36",
+   "ts": "2027-01-02 13:36:15",
+   "title": "据沙特阿拉比亚电视台：在探测到来自伊朗的导弹后，特拉维夫及其周边和约旦河西岸北部响起警报。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102133615364800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:35",
-   "ts": "2027-01-02 09:35:47",
-   "title": "科威特方面表示，目前正在应对伊朗袭击引发的导弹威胁。",
-   "url": "https://flash.jin10.com/detail/20270102093547550800"
+   "time": "01-02 13:32",
+   "ts": "2027-01-02 13:32:55",
+   "title": "伊朗革命卫队航空航天部队指挥官赛义德·马吉德·穆萨维：你们终将迎来可悲的下场。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102133255186800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:35",
-   "ts": "2027-01-02 09:35:40",
-   "title": "伊拉克武装部队：一处位于鲁特拜地区阿比莱（Abila）区域的设施遭到空袭。",
-   "url": "https://flash.jin10.com/detail/20270102093540952800"
+   "time": "01-02 13:32",
+   "ts": "2027-01-02 13:32:43",
+   "title": "伊朗革命卫队航空航天部队指挥官赛义德·马吉德·穆萨维：特朗普在新年的第一天，就给美国人民及其盟友国家送上了一份充满苦难与毁灭的新年大礼。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102133243955800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:35",
-   "ts": "2027-01-02 09:35:33",
-   "title": "以色列国土防卫司令部：在探测到伊朗发射导弹后，以色列北部城市海法和阿卡拉响防空警报。",
-   "url": "https://flash.jin10.com/detail/20270102093533567800"
+   "time": "01-02 13:31",
+   "ts": "2027-01-02 13:31:07",
+   "title": "伊朗伊斯兰革命卫队海军司令部：从现在起，我们将不再需要追踪违反规定的船只并对其违规行为进行处置，而是直接打击这些违规船只的装货地点。",
+   "important": true,
+   "url": "https://flash.jin10.com/detail/20270102133107840800"
   },
   {
    "source": "金十",
-   "time": "01-02 09:34",
-   "ts": "2027-01-02 09:34:27",
-   "title": "【以色列媒体称美军打击伊朗镐山】金十数据1月2日讯，以色列媒体2日称，美军打击了伊朗镐山。镐山位于伊朗中部伊斯法罕省纳坦兹核设施附近，被认为是伊朗最坚固的地下核设施之一。特朗普此前已多次威胁要对镐山地下核设施发动打击。",
-   "url": "https://flash.jin10.com/detail/20270102093427730800"
+   "time": "01-02 13:29",
+   "ts": "2027-01-02 13:29:31",
+   "title": "据以色列i24News：初步报告显示，塞浦路斯阿克罗提里的英国空军基地响起了警报。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102132931081800"
   },
   {
-   "source": "老虎",
-   "time": "搜索于 01-02",
-   "ts": "2026-12-31 05:15",
-   "title": "美股盘前丨股指期货齐涨 市场静待美联储会议纪要",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWdUtuUzVzS1pFd2l1VUZiTFRrNmdaZWJQYXF2R1d5Yy1nR0lVMHRZT0YyOU1FU3IzZURnTm5fRjhhUlkwajhqNTBLTkNpYnc?oc=5"
+   "source": "金十",
+   "time": "01-02 13:27",
+   "ts": "2027-01-02 13:27:04",
+   "title": "【英国海上贸易行动办公室发布霍尔木兹海峡航行安全警告】金十数据1月2日讯，当地时间1月2日，英国海上贸易行动办公室发布安全通告称，霍尔木兹海峡目前存在重大军事活动，可能引发包括船舶自动识别系统在内的导航及通信系统电子干扰（通告地图以绿色区域标示出海峡周边重点海域）。英国海上贸易行动办公室提醒海员对该区域保持高度关注、谨慎通行，并报告任何可疑活动、军事行动或电子干扰情况。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102132704426800"
+  },
+  {
+   "source": "金十",
+   "time": "01-02 13:26",
+   "ts": "2027-01-02 13:26:44",
+   "title": "据伊朗国家媒体：伊朗军方表示，已出动无人机袭击阿联酋明哈德空军基地的雷达系统及相关设施。",
+   "important": false,
+   "url": "https://flash.jin10.com/detail/20270102132644955800"
+  },
+  {
+   "source": "金十",
+   "time": "01-02 13:12",
+   "ts": "2027-01-02 13:12:32",
+   "title": "伊朗最高国家安全委员会秘书雷扎伊：伊朗武装部队已识别敌方所有弱点，并更新了针对敌方的打击目标清单。",
+   "important": true,
+   "url": "https://flash.jin10.com/detail/20270102131232142800"
+  },
+  {
+   "source": "金十",
+   "time": "01-02 13:07",
+   "ts": "2027-01-02 13:07:01",
+   "title": "伊朗最高国家安全委员会秘书雷扎伊：我们将给予敌人沉重打击，其程度将是历史上前所未见的。在当前形势下，维护团结与凝聚力是最重要的事情。",
+   "important": true,
+   "url": "https://flash.jin10.com/detail/20270102130701322800"
+  },
+  {
+   "source": "金十",
+   "time": "01-02 13:02",
+   "ts": "2027-01-02 13:02:16",
+   "title": "以色列军方：开始对伊朗政权的弹道导弹阵列和防空系统发动一波打击。",
+   "important": true,
+   "url": "https://flash.jin10.com/detail/20270102130216285800"
+  },
+  {
+   "source": "金十",
+   "time": "01-02 12:58",
+   "ts": "2027-01-02 12:58:12",
+   "title": "【伊朗革命卫队宣布禁止油轮停靠波斯湾及阿曼湾石油码头，违规码头将成打击目标】金十数据1月2日讯，伊朗伊斯兰革命卫队发表声明称，自当天德黑兰时间17时（北京时间21:30）起，禁止油轮停靠波斯湾和阿曼湾的石油码头，任何违反禁令的石油码头都将成为伊朗的“合法打击目标”。声明称，美国和以色列在前一夜的袭击中，将伊朗科学界和政界人士以及桥梁、变电站等民用基础设施作为打击目标。革命卫队表示，伊朗有权依据对等反击原则打击基础设施，并警告称，如果针对民用基础设施和非军事人物的袭击持续，伊朗下一步将把打击目标扩大至基础设施。",
+   "important": true,
+   "url": "https://flash.jin10.com/detail/20270102125812941800"
+  },
+  {
+   "source": "金十",
+   "time": "01-02 12:53",
+   "ts": "2027-01-02 12:53:39",
+   "title": "据伊朗迈赫尔通讯社：伊朗最高国家安全委员会秘书致伊朗民众的视频讲话将于几分钟后发布。",
+   "important": true,
+   "url": "https://flash.jin10.com/detail/20270102125339692800"
   },
   {
    "source": "基金公告",
@@ -2498,13 +2560,6 @@
    "ts": "2026-12-31",
    "title": "关于大成纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)调整大额申购(含定期定额申购)的公告",
    "url": "https://fundf10.eastmoney.com/jjgg_000834.html"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 01-02",
-   "ts": "2026-12-30 23:12",
-   "title": "美股盘前｜三大期指小幅走高，网络安全股活跃，苹果内存采购成本上升",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBMjBGZTZ3dDlqSlJmUlZXTkFVaVZ2anVZYXdqTzk5UGp3TWxKZ05KTXBDNV9zTWRoLS1DMmZ5Vnh4OVRhX0NJTEhBQWdwN1l1NmhySVBn?oc=5"
   },
   {
    "source": "基金公告",
@@ -2521,53 +2576,11 @@
    "url": "https://fundf10.eastmoney.com/jjgg_021000.html"
   },
   {
-   "source": "老虎",
-   "time": "搜索于 01-02",
-   "ts": "2026-12-29 14:06",
-   "title": "美股盘前要点｜高通手机业务持续承压，盘前跌超10%！Meta欧元债获620亿创纪录认购",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZkxzWE9ZMk9hS0xFZDFDV3dnclNHN0twbFcxVEJvU3ZDZXBqSVlJZ3JHVzlGeEhZbXlQd2RDNWl2cWNmWWg5QVNZWEJubFhNYzNDSDln?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 01-02",
-   "ts": "2026-12-29 09:15",
-   "title": "欧文斯科宁美股盘前涨超13%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91VmJpWi1ETjZiVUdKZWRTbmtWOEVzTG9reEJlaUFfNF91dVpjMGNERlV6VWYxdTQtWVgzMHQ0YU5UWUM2WFM5cFY2c2NjQjI5WGVLS2pB?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 01-02",
-   "ts": "2026-12-29 03:21",
-   "title": "美股盘前要闻速递",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wS2UzNHV3TDMxQkowcXJCbE1uOVhOTzgtcnBaQWtoRFJsa2MzNzBPajB4VUJDSXZPSExWN2ZRSXJuZ3M4SUtlTkpXdDVWaFByRWVfQW9n?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 01-02",
-   "ts": "2026-12-28 18:23",
-   "title": "超威半导体美股盘前跌超3%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uQnMwZWFVN0NVaGhGc3BhSTE3SDhIMGExa0JxUFBrNTRaYUhmSllKRGdwU1VTNU5tM2NjbjI3Y0ZSZTRWU3JNT0tOX1BsWm0tUmlUVlJ3?oc=5"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 01-02",
-   "ts": "2026-12-25 11:45",
-   "title": "华纳音乐美股盘前涨超10%",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ydTRESS1xSkpHYzBQLWhNVENtZFY3VHVrYW1IdUFZd0F1RVNVQU9KTTR4dllsZ1FSc3JIalBXa211QWFHeHBDTDMtMzV5TklvWi1fdHVR?oc=5"
-  },
-  {
    "source": "基金公告",
    "time": "12-18",
    "ts": "2026-12-18",
    "title": "摩根基金管理(中国)有限公司关于旗下部分基金调整申购、定期定额投资及转换转入业务限制规则的公告",
    "url": "https://fundf10.eastmoney.com/jjgg_019172.html"
-  },
-  {
-   "source": "老虎",
-   "time": "搜索于 01-02",
-   "ts": "2026-12-17 16:00",
-   "title": "SK海力士美股盘前涨幅收窄至1.3%，此前一度涨近3%",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VMldRUlVjeWVubDhYbWpKSWJUQVBMZzhNUEpLNXVIWTNhZEFCZGEzMW9VYmI0UFloM2llWENLY0FWSFpBUnJTQVJaN0dmQTA?oc=5"
   },
   {
    "source": "基金公告",
