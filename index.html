@@ -279,9 +279,31 @@ h1,h2,.title{font-family:"Smiley Sans","得意黑","Microsoft YaHei","PingFang S
 /* 深色滚动条柔和灰，不刺眼 */
 [data-theme="dark"]{--scroll-thumb:#4a5563;--scroll-thumb-hover:#5d6b7a;--scroll-track:rgba(232,236,240,.06)}
 [data-theme="light"]{--scroll-thumb:#b8b4a8;--scroll-thumb-hover:#9d998d}
-.scroll::-webkit-scrollbar-thumb,#newsList::-webkit-scrollbar-thumb,#limitList::-webkit-scrollbar-thumb,#premList::-webkit-scrollbar-thumb,#watchList::-webkit-scrollbar-thumb{background:var(--scroll-thumb)!important;border:none!important;background-clip:border-box!important}
+
+/* 所有滚动区滑块统一柔和色 */
+.scroll::-webkit-scrollbar-thumb,#newsList::-webkit-scrollbar-thumb,#limitList::-webkit-scrollbar-thumb,#premList::-webkit-scrollbar-thumb,#watchList::-webkit-scrollbar-thumb{background:var(--scroll-thumb)!important;border:none!important}
 .scroll::-webkit-scrollbar-track,#newsList::-webkit-scrollbar-track{background:var(--scroll-track)!important}
-.scroll{scrollbar-color:var(--scroll-thumb) var(--scroll-track)}
+
+/* 自绘滚动条：隐藏原生（含三角），JS画柔和灰滑块 */
+.scroll{scrollbar-width:none}
+.scroll::-webkit-scrollbar{width:0;display:none}
+.scroll-wrap{position:relative}
+.custom-thumb{position:absolute;right:2px;width:8px;border-radius:999px;background:var(--scroll-thumb);opacity:.9;pointer-events:auto;cursor:grab;z-index:5;touch-action:none}
+
+#limitList,#watchList,#premList,#newsList{scrollbar-width:none}
+#limitList::-webkit-scrollbar,#watchList::-webkit-scrollbar,#premList::-webkit-scrollbar,#newsList::-webkit-scrollbar{width:0!important;display:none!important}
+.custom-thumb{background:#4a5563;opacity:1}
+[data-theme="light"] .custom-thumb{background:#b8b4a8}
+
+.scroll{padding-right:20px}
+.custom-thumb{right:4px}
+
+.scroll>*{margin-right:16px}
+
+.row,.limit-row,.watch-row,.prem-row{border-radius:16px}
+.row:hover,.limit-row:hover,.watch-row:hover,.prem-row:hover{background:var(--hover);border-radius:16px}
+
+.controls{margin-bottom:20px;padding-bottom:16px}
 </style>
 </head>
 <body>
@@ -456,7 +478,7 @@ function bindNews(){
       .sort((a,b)=>(b.ts||"").localeCompare(a.ts||""));
     $("#newsList").innerHTML=items.map((n,i)=>`<div class="news-item" style="cursor:pointer" onclick="if(!event.target.closest('.expand-btn'))window.open('${n.url}','_blank','noopener')">
       <span class="src-pill src-${n.source}">${n.source}</span>${n.important?'<span class="src-pill" style="margin-left:6px;background:#b91c1c;color:#fff">重要</span>':""}
-      <span class="num" style="margin-left:8px">${n.time?.startsWith("搜索")?n.time.replace(/(\d+)-(\d+)/,(m,a,b)=>`${+a}.${b}`):fmtDate(n.time)+(n.time?.length>10?" "+n.time.slice(11,16):"")}</span>
+      <span class="num" style="margin-left:8px">${n.time?.startsWith("搜索")?n.time.replace(/(\d+)-(\d+)/,(m,a,b)=>`${+a}.${b}`):fmtDate(n.time)+(n.time?.length>=11?" "+n.time.slice(6,11):"")}</span>
       <div class="news-title"><a href="${n.url}" target="_blank" rel="noopener" style="text-decoration:none">${n.title.length>90?n.title.slice(0,90)+"…":n.title}</a></div>
       ${n.title.length>90?`<button class="expand-btn" data-i="${i}">▸ 展开</button>`:""}</div>`).join("")||"<p>暂无</p>";
     document.querySelectorAll(".expand-btn").forEach(b=>b.onclick=()=>{
@@ -624,5 +646,8 @@ async function load(){
 }
 load();
 </script>
-</body>
+<script>
+function paintThumbs(){document.querySelectorAll('.scroll-wrap').forEach(w=>{const sc=w.querySelector('.scroll');if(!sc)return;let t=w.querySelector('.custom-thumb');if(!t){t=document.createElement('div');t.className='custom-thumb';w.appendChild(t);sc.addEventListener('scroll',paintThumbs,{passive:true});t.addEventListener('pointerdown',e=>{e.preventDefault();t.setPointerCapture(e.pointerId);const y0=e.clientY,top0=sc.scrollTop,ratio=(sc.scrollHeight-sc.clientHeight)/Math.max(1,sc.clientHeight-t.offsetHeight);const mv=ev=>{sc.scrollTop=top0+(ev.clientY-y0)*ratio};const up=()=>{t.removeEventListener('pointermove',mv);t.removeEventListener('pointerup',up)};t.addEventListener('pointermove',mv);t.addEventListener('pointerup',up)})}const h=sc.clientHeight,sh=sc.scrollHeight;if(sh<=h){t.style.display='none';return}t.style.display='block';const th=Math.max(36,h*h/sh);t.style.height=th+'px';t.style.top=(sc.offsetTop+(h-th)*sc.scrollTop/(sh-h))+'px'})}
+window.addEventListener('resize',paintThumbs);setInterval(paintThumbs,800);paintThumbs();
+</script></body>
 </html>
