@@ -658,7 +658,7 @@ function drawTrend(){
     <tr><td>近一年</td>${stats.map(s=>`<td class="num ${cls(s.y1)}">${s.y1>=0?"+":""}${s.y1.toFixed(1)}%</td>`).join("")}</tr>
     <tr><td>年初至今</td>${stats.map(s=>`<td class="num ${cls(s.ytd)}">${s.ytd>=0?"+":""}${s.ytd.toFixed(1)}%</td>`).join("")}</tr></table>`;
   const first=series[codes[0]][0],last=series[codes[0]][series[codes[0]].length-1];
-  $("#trendFoot").textContent=`${fmtDate(first.date)} 至 ${fmtDate(last.date)} · 周线 · 双指缩放 · 拖动查看`;
+  $("#trendFoot").textContent=`${first.date.replaceAll("-",".")} - ${last.date.replaceAll("-",".")} · 周线 · 双指缩放 · 拖动查看`;
 }
 function initTrend(){
   const c=$("#trend");let drag=null,pinch=null,vel=0,lastX=0,momentum=null;
